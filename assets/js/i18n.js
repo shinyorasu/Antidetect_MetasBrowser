@@ -96,14 +96,13 @@ window.METAS_I18N = {
     "home.mock.ready": "Остановлен",
     "home.mock.footer.profiles": "5 профилей",
     "home.mock.footer.running": "3 запущено",
-    "home.how.eyebrow": "Как это работает",
     "home.how.title": "Как запустить профиль",
     "home.step1.title": "Создайте профиль",
     "home.step1.desc":
       "Укажите имя, группу, экран и локаль: движок соберёт отпечаток из seed.",
     "home.step2.title": "Подключите прокси при необходимости",
     "home.step2.desc":
-      "Приложение работает и без прокси. Если нужен другой IP, вставьте API key и готово.",
+      "Приложение работает и без прокси. Если нужен другой IP, введите API key и готово.",
     "home.step3.title": "Нажмите «Старт»",
     "home.step3.desc": "Браузер откроется с данными выбранного профиля.",
 
@@ -114,7 +113,6 @@ window.METAS_I18N = {
     "cta.band.button": "Скачать для Windows",
 
     /* Возможности ------------------------------------------------------ */
-    "features.eyebrow": "Возможности",
     "features.title": "Что умеет MetasBrowser",
     "features.lead":
       "Сборка для Windows 10/11 x64 на движке Firefox 159. Вот что в ней есть.",
@@ -136,7 +134,6 @@ window.METAS_I18N = {
     "features.f6.title": "Данные на диске",
     "features.f6.desc":
       "Облачный аккаунт не нужен: профили и настройки лежат в папке приложения на вашем диске.",
-    "features.engine.eyebrow": "Движок",
     "features.engine.title": "Пропатченный Firefox 159",
     "features.engine.desc":
       "Под интерфейсом работает пропатченный Firefox 159 с нативным слоем отпечатков. При запуске движок читает настройки профиля и открывает обычное окно браузера.",
@@ -172,7 +169,6 @@ window.METAS_I18N = {
     "download.vt.aria": "Открыть VirusTotal",
 
     /* FAQ -------------------------------------------------------------- */
-    "faq.eyebrow": "FAQ",
     "faq.title": "Частые вопросы",
     "faq.lead": "Что стоит знать до первого запуска.",
     "faq.q1": "Что такое MetasBrowser?",
@@ -320,14 +316,13 @@ window.METAS_I18N = {
     "home.mock.ready": "Stopped",
     "home.mock.footer.profiles": "5 profiles",
     "home.mock.footer.running": "3 running",
-    "home.how.eyebrow": "How it works",
     "home.how.title": "How to start a profile",
     "home.step1.title": "Create a profile",
     "home.step1.desc":
       "Set the name, group, screen and locale; the engine builds the fingerprint from the seed.",
     "home.step2.title": "Attach a proxy if needed",
     "home.step2.desc":
-      "The app works without a proxy too. To use a different IP, paste your API key and you're done.",
+      "The app works without a proxy too. To use a different IP, enter your API key and you're done.",
     "home.step3.title": "Press Start",
     "home.step3.desc": "The browser opens with the selected profile's data.",
 
@@ -337,7 +332,6 @@ window.METAS_I18N = {
     "cta.band.button": "Download for Windows",
 
     /* Features --------------------------------------------------------- */
-    "features.eyebrow": "Features",
     "features.title": "What MetasBrowser does",
     "features.lead":
       "Runs on Windows 10/11 x64 with Firefox 159 inside. Here's what you get.",
@@ -359,7 +353,6 @@ window.METAS_I18N = {
     "features.f6.title": "Data on disk",
     "features.f6.desc":
       "No cloud account: profiles and settings stay in the app folder on your disk.",
-    "features.engine.eyebrow": "Engine",
     "features.engine.title": "Patched Firefox 159",
     "features.engine.desc":
       "Under the interface runs a patched Firefox 159 with a native fingerprint layer. On launch the engine reads the profile settings and opens a regular browser window.",
@@ -395,7 +388,6 @@ window.METAS_I18N = {
     "download.vt.aria": "Open VirusTotal",
 
     /* FAQ ------------------------------------------------------------- */
-    "faq.eyebrow": "FAQ",
     "faq.title": "Frequently asked questions",
     "faq.lead": "What to know before you start.",
     "faq.q1": "What is MetasBrowser?",

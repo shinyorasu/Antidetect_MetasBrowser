@@ -156,6 +156,11 @@ main,
   margin-top: 14px;
 }
 
+.section-head > h2:first-child,
+.engine-split > div > h2:first-child {
+  margin-top: 0;
+}
+
 .section-head-center {
   margin-inline: auto;
   text-align: center;
