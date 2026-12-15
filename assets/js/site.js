@@ -88,9 +88,15 @@
   function prepareInstaller() {
     var ready = installerConfigured();
     var url = (SITE.downloadUrl || "").trim();
+    var fileName = url.split("/").pop().split("?")[0].split("#")[0];
 
     $$("[data-installer]").forEach(function (el) {
       el.setAttribute("href", ready ? url : "contact.html");
+      if (ready) {
+        el.setAttribute("download", fileName || "MetasBrowser.zip");
+      } else {
+        el.removeAttribute("download");
+      }
     });
 
     $$("[data-installer-label]").forEach(function (el) {

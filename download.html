@@ -17,7 +17,7 @@
       property="og:description"
       content="Сборка MetasBrowser для Windows 10 и 11 x64. Ранний доступ."
     />
-    <meta property="og:image" content="assets/img/og.png?v=20261213-2" />
+    <meta property="og:image" content="assets/img/og.png?v=20261215-1" />
     <meta property="og:locale" content="ru_RU" />
     <meta property="og:locale:alternate" content="en_US" />
 
@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="assets/img/favicon.png" />
     <link rel="stylesheet" href="assets/fonts/inter/inter.css" />
     <link rel="stylesheet" href="assets/fonts/playfair/playfair.css" />
-    <link rel="stylesheet" href="assets/css/main.css?v=20261213-2" />
+    <link rel="stylesheet" href="assets/css/main.css?v=20261215-1" />
 
     <script>
       (function () {
@@ -53,9 +53,9 @@
       })();
     </script>
 
-    <script defer src="assets/js/config.js?v=20261213-2"></script>
-    <script defer src="assets/js/i18n.js?v=20261213-2"></script>
-    <script defer src="assets/js/site.js?v=20261213-2"></script>
+    <script defer src="assets/js/config.js?v=20261215-1"></script>
+    <script defer src="assets/js/i18n.js?v=20261215-1"></script>
+    <script defer src="assets/js/site.js?v=20261215-1"></script>
   </head>
 
   <body data-page="download">
@@ -115,7 +115,7 @@
           <p class="eyebrow" data-i18n="download.eyebrow">СКАЧАТЬ</p>
           <h1 data-i18n="download.title">MetasBrowser для Windows</h1>
           <p class="lead" data-i18n="download.lead">
-            Сборка для Windows 10/11 x64. Ранний доступ.
+            Portable-сборка для Windows 10/11 x64. Ранний доступ.
           </p>
         </div>
       </section>
@@ -134,12 +134,16 @@
               />
             </svg>
 
-            <h2 data-i18n="download.card.title">Установщик</h2>
-            <p data-i18n="download.card.desc">Установочный файл для Windows x64.</p>
+            <h2 data-i18n="download.card.title">Portable-сборка</h2>
+            <p data-i18n="download.card.desc">ZIP-архив с приложением для Windows x64.</p>
 
-            <a class="btn btn-large" href="contact.html" data-installer>
-              <span data-installer-label data-i18n="download.cta.pending"
-                >Получить раннюю сборку</span>
+            <a
+              class="btn btn-large"
+              href="downloads/MetasBrowser-0.1.0-portable.zip"
+              download="MetasBrowser-0.1.0-portable.zip"
+              data-installer
+            >
+              <span data-installer-label data-i18n="download.cta.ready">Скачать MetasBrowser</span>
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path
                   d="M12 3v12M7 10l5 5 5-5M5 21h14"
@@ -152,8 +156,8 @@
             </a>
 
             <p class="download-note" data-installer-note hidden data-i18n="download.pending">
-              Установщик пока не опубликован. Напишите нам: вышлем сборку и поможем с
-              установкой.
+              Архив пока не опубликован. Напишите нам: вышлем сборку и поможем с
+              запуском.
             </p>
 
             <div class="download-meta">
@@ -197,30 +201,32 @@
               <ul class="req-list">
                 <li data-i18n="download.req.1">Windows 10 или 11, 64-бит</li>
                 <li data-i18n="download.req.2">
-                  Компонент WebView2, обычно уже установлен
+                  Python 3.11+ и компонент WebView2
                 </li>
-                <li data-i18n="download.req.3">Интернет для первого запуска</li>
+                <li data-i18n="download.req.3">
+                  Интернет для первой загрузки движка
+                </li>
               </ul>
             </div>
 
             <div class="info-col reveal">
-              <h3 data-i18n="download.install.title">Установка</h3>
+              <h3 data-i18n="download.install.title">Запуск</h3>
               <ol class="install-list">
                 <li data-i18n="download.install.1">
-                  Скачайте и запустите установщик.
+                  Скачайте ZIP-архив и распакуйте его в папку.
                 </li>
                 <li data-i18n="download.install.2">
-                  Дождитесь завершения и откройте приложение.
+                  Перед первым запуском откройте setup-engine.cmd — он установит движок Firefox.
                 </li>
                 <li data-i18n="download.install.3">
-                  Создайте профиль и нажмите «Старт».
+                  Запустите MetasBrowser.exe, создайте профиль и нажмите «Старт».
                 </li>
               </ol>
             </div>
           </div>
 
           <p class="download-os-note">
-            <span data-i18n="download.help">Не получается установить?</span>
+            <span data-i18n="download.help">Не получается запустить?</span>
             <a class="link-underline" href="contact.html" data-i18n="download.help.cta"
               >Напишите нам</a>
           </p>

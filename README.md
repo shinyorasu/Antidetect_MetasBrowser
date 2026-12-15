@@ -23,14 +23,14 @@ python -m http.server 8000
 
 ## Что заменить перед публикацией
 
-### 1. Контакты и ссылка на установщик
+### 1. Контакты и ссылка на скачивание
 
 Файл: `assets/js/config.js`
 
 ```js
 window.METAS_SITE = {
   version: "0.1.0",
-  downloadUrl: "", // сюда ссылку на .exe или .msi
+  downloadUrl: "downloads/MetasBrowser-0.1.0-portable.zip", // архив приложения
   telegram: "metasbrowser", // без @
   email: "metasbrowserbusiness@gmail.com",
 };
@@ -39,13 +39,11 @@ window.METAS_SITE = {
 Контакты уже указаны: Telegram `t.me/metasbrowser` и почта
 `metasbrowserbusiness@gmail.com`. Меняйте их здесь, если появятся новые.
 
-Пока `downloadUrl` пустой, кнопка на странице «Скачать» честно предлагает получить
-раннюю сборку и ведёт на страницу контактов. Как только вы положите установщик в папку
-`downloads/` и укажете его имя, кнопка сама станет «Скачать установщик»:
-
-```js
-downloadUrl: "downloads/MetasBrowser-0.1.0-setup.exe",
-```
+В папке `downloads/` лежит готовая portable-сборка
+`MetasBrowser-0.1.0-portable.zip`. Кнопка «Скачать MetasBrowser» на странице
+«Скачать» скачивает этот ZIP. Чтобы заменить сборку, положите новый файл в
+`downloads/` и обновите `downloadUrl`. Если `downloadUrl` очистить, кнопка
+вернётся в режим раннего доступа и будет вести на страницу контактов.
 
 ### 2. Тексты
 
@@ -130,7 +128,7 @@ website/
     js/site.js          Язык, меню, анимации, ссылки
     fonts/              Локальные шрифты Manrope, Inter и Playfair Display
     img/                Логотип и OG-картинка
-  downloads/            Положите сюда установщик
+  downloads/            Архив приложения MetasBrowser-0.1.0-portable.zip
   robots.txt
   _headers              Заголовки безопасности для Netlify / Cloudflare
 ```
@@ -139,6 +137,7 @@ website/
 
 - Адаптивность от 320 до 1920 px, мобильное меню.
 - Кнопка «Скачать MetasBrowser» на главной прокручивает к блоку скачивания.
+- Кнопка «Скачать MetasBrowser» на странице «Скачать» скачивает `downloads/MetasBrowser-0.1.0-portable.zip`.
 - 3D-окно приложения в первом экране: полоса прогресса, автопереключение разделов и просмотр снимка на весь экран.
 - FAQ работает как аккордеон: открыт только один пункт.
 - На странице скачивания есть плашка VirusTotal.

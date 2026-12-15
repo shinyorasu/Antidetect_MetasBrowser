@@ -6,11 +6,10 @@ window.METAS_SITE = {
   // Версия, которая показывается на странице «Скачать».
   version: "0.1.0",
 
-  // Ссылка на установщик. Пример:
-  // downloadUrl: "downloads/MetasBrowser-0.1.0-x64-setup.exe"
+  // Ссылка на архив приложения. Файл лежит в website/downloads/.
   // Пока значение пустое, кнопка ведёт на страницу контактов
   // и предлагает получить раннюю сборку.
-  downloadUrl: "",
+  downloadUrl: "downloads/MetasBrowser-0.1.0-portable.zip",
 
   // Контакты.
   telegram: "metasbrowser",

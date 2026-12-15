@@ -1,9 +1,11 @@
-Положите сюда установщик, например:
+Готовая portable-сборка приложения лежит в этой папке:
 
-  MetasBrowser-0.1.0-setup.exe
+  MetasBrowser-0.1.0-portable.zip
 
-Затем откройте assets/js/config.js и укажите:
+Она подключена в assets/js/config.js:
 
-  downloadUrl: "downloads/MetasBrowser-0.1.0-setup.exe"
+  downloadUrl: "downloads/MetasBrowser-0.1.0-portable.zip"
 
-Кнопка «Скачать» на сайте включится автоматически.
+Кнопка «Скачать MetasBrowser» на странице download.html скачивает этот архив.
+
+Чтобы заменить сборку, положите новый файл в downloads/ и обновите downloadUrl в config.js.
