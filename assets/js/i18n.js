@@ -144,8 +144,6 @@ window.METAS_I18N = {
     "features.engine.fact1.value": "Firefox 159",
     "features.engine.fact2": "Платформа",
     "features.engine.fact2.value": "Windows 10/11 x64",
-    "features.engine.fact3": "Хранение",
-    "features.engine.fact3.value": "На диске",
 
     /* Скачать ---------------------------------------------------------- */
     "download.eyebrow": "Скачать",
@@ -369,8 +367,6 @@ window.METAS_I18N = {
     "features.engine.fact1.value": "Firefox 159",
     "features.engine.fact2": "Platform",
     "features.engine.fact2.value": "Windows 10/11 x64",
-    "features.engine.fact3": "Storage",
-    "features.engine.fact3.value": "On disk",
 
     /* Download -------------------------------------------------------- */
     "download.eyebrow": "Download",
