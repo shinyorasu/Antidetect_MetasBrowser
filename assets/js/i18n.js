@@ -39,7 +39,6 @@ window.METAS_I18N = {
       "Антидетект-браузер для Windows. Профили Firefox с отдельными данными и прокси.",
     "footer.product": "Продукт",
     "footer.support": "Поддержка",
-    "footer.rights": "Все права защищены.",
     "footer.telegram": "Telegram",
     "footer.email": "Почта",
     "cta.hero": "Скачать MetasBrowser",
@@ -56,7 +55,7 @@ window.METAS_I18N = {
     "home.title":
       "Каждый профиль&nbsp;—<br /><em class=\"shine\">бесплатный</em>",
     "home.lead":
-      "Создайте профиль, привяжите прокси и нажмите «Старт». Cookies, кэш и настройки хранятся в папке профиля, отпечаток применяется при запуске.",
+      "Создайте профиль, привяжите прокси и нажмите «Старт».",
     "home.visual.aria": "Схема профилей вокруг ядра",
     "home.f1.title": "Профили",
     "home.f1.desc": "У каждого профиля своя папка, cookies и кэш. Данные не общие.",
@@ -111,7 +110,7 @@ window.METAS_I18N = {
     /* CTA-блок --------------------------------------------------------- */
     "cta.band.title": "Скачать MetasBrowser",
     "cta.band.desc":
-      "Сборка для Windows 10/11 x64. Профили, прокси и отпечатки.",
+      "Сборка для Windows 10/11 x64.",
     "cta.band.button": "Скачать для Windows",
     "cta.band.alt": "Все возможности",
 
@@ -275,7 +274,6 @@ window.METAS_I18N = {
       "An anti-detect browser for Windows. Firefox profiles with separate data and proxies.",
     "footer.product": "Product",
     "footer.support": "Support",
-    "footer.rights": "All rights reserved.",
     "footer.telegram": "Telegram",
     "footer.email": "Email",
     "cta.hero": "Download MetasBrowser",
@@ -292,7 +290,7 @@ window.METAS_I18N = {
     "home.title":
       "Every profile&nbsp;—<br /><em class=\"shine\">free</em>",
     "home.lead":
-      "Create a profile, attach a proxy, press Start. Cookies, cache and settings stay in the profile folder; the fingerprint is applied at launch.",
+      "Create a profile, attach a proxy, press Start.",
     "home.visual.aria": "A diagram of profiles around a core",
     "home.f1.title": "Profiles",
     "home.f1.desc": "Every profile has its own folder, cookies and cache. Data is not shared.",
@@ -346,7 +344,7 @@ window.METAS_I18N = {
     /* CTA band --------------------------------------------------------- */
     "cta.band.title": "Download MetasBrowser",
     "cta.band.desc":
-      "Windows 10/11 x64 build. Profiles, proxies and fingerprints.",
+      "Windows 10/11 x64 build.",
     "cta.band.button": "Download for Windows",
     "cta.band.alt": "Explore features",
 
