@@ -195,9 +195,6 @@ window.METAS_I18N = {
     "faq.q9": "Как получить помощь?",
     "faq.a9":
       "Напишите в Telegram или на почту. Адреса есть на странице «Контакты».",
-    "faq.prompt.title": "Остались вопросы?",
-    "faq.prompt.text": "Напишите в Telegram или на почту.",
-    "faq.prompt.cta": "Написать",
 
     /* Контакты --------------------------------------------------------- */
     "contact.eyebrow": "Контакты",
@@ -412,9 +409,6 @@ window.METAS_I18N = {
     "faq.q9": "How do I get help?",
     "faq.a9":
       "Message us on Telegram or email. The addresses are on the contact page.",
-    "faq.prompt.title": "Still have questions?",
-    "faq.prompt.text": "Message us on Telegram or email.",
-    "faq.prompt.cta": "Contact",
 
     /* Contact --------------------------------------------------------- */
     "contact.eyebrow": "Contact",
