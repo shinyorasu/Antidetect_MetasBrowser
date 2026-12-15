@@ -106,8 +106,7 @@ window.METAS_I18N = {
 
     /* CTA-блок --------------------------------------------------------- */
     "cta.band.title": "Скачать MetasBrowser",
-    "cta.band.desc":
-      "Portable-сборка для Windows 10/11 x64.",
+    "cta.band.desc": "Windows 10/11 x64.",
     "cta.band.button": "Скачать для Windows",
 
     /* Возможности ------------------------------------------------------ */
@@ -313,7 +312,7 @@ window.METAS_I18N = {
 
     /* CTA band --------------------------------------------------------- */
     "cta.band.title": "Download MetasBrowser",
-    "cta.band.desc": "Portable build for Windows 10/11 x64.",
+    "cta.band.desc": "Windows 10/11 x64.",
     "cta.band.button": "Download for Windows",
 
     /* Features --------------------------------------------------------- */
