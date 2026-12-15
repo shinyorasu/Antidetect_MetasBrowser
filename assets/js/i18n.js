@@ -99,9 +99,9 @@ window.METAS_I18N = {
     "home.step1.title": "Создайте профиль",
     "home.step1.desc":
       "Укажите имя, группу, экран и локаль. Отпечаток генерируется из seed.",
-    "home.step2.title": "Подключите прокси",
+    "home.step2.title": "Подключите прокси при необходимости",
     "home.step2.desc":
-      "Вставьте ссылку SOCKS5 или HTTP. Проверьте задержку и страну.",
+      "Приложение работает и без прокси. Если нужен другой IP, вставьте ссылку SOCKS5 или HTTP и проверьте задержку и страну.",
     "home.step3.title": "Нажмите «Старт»",
     "home.step3.desc": "Откроется Firefox с данными выбранного профиля.",
 
@@ -320,8 +320,9 @@ window.METAS_I18N = {
     "home.step1.title": "Create a profile",
     "home.step1.desc":
       "Set a name, group, screen and locale. The fingerprint is generated from a seed.",
-    "home.step2.title": "Attach a proxy",
-    "home.step2.desc": "Paste a SOCKS5 or HTTP link. Check latency and country.",
+    "home.step2.title": "Attach a proxy if needed",
+    "home.step2.desc":
+      "The app works without a proxy too. To use a different IP, paste a SOCKS5 or HTTP link and check latency and country.",
     "home.step3.title": "Press Start",
     "home.step3.desc": "Firefox opens with the selected profile's data.",
 
