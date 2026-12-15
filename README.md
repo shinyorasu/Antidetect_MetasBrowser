@@ -68,13 +68,12 @@ window.METAS_SITE = {
 
 ### 5. Скриншоты 3D-окна
 
-В первом экране главной есть 3D-окно с пятью разделами приложения. Скриншоты лежат в `assets/img`:
+В первом экране главной есть 3D-окно с четырьмя разделами приложения. Скриншоты лежат в `assets/img`:
 
-- `app-profiles.png`
-- `app-groups.png`
-- `app-proxies.png`
-- `app-extensions.png`
-- `app-settings.png`
+- `app-profiles.png` и `app-profiles-en.png`
+- `app-proxies.png` и `app-proxies-en.png`
+- `app-extensions.png` и `app-extensions-en.png`
+- `app-settings.png` и `app-settings-en.png`
 
 Если интерфейс изменится, замените файлы с теми же именами. Лучший размер:
 2560 × 1440 px (16:9). Клик по окну или кнопка «Увеличить» открывает снимок

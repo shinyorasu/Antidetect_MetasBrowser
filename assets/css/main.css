@@ -1026,7 +1026,7 @@ main,
   position: relative;
   z-index: 3;
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 4px 22px;
   margin-top: 26px;
   padding-top: 14px;
@@ -2489,7 +2489,7 @@ html.reveal-armed .reveal.is-visible {
   }
 
   .stage-tabs {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 4px 16px;
     margin-top: 22px;
     padding-top: 12px;
