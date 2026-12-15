@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MetasBrowser — антидетект-браузер для Windows</title>
+    <meta
+      name="description"
+      content="Профили Firefox с отдельными cookies, кэшем и прокси. Сборка для Windows 10 и 11 x64."
+    />
+    <meta name="theme-color" content="#09090b" />
+    <meta name="color-scheme" content="dark" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="MetasBrowser — антидетект-браузер для Windows" />
+    <meta
+      property="og:description"
+      content="Профили Firefox с отдельными cookies, кэшем и прокси. Сборка для Windows 10 и 11 x64."
+    />
+    <meta property="og:image" content="assets/img/og.png?v=20261213-2" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <link rel="icon" href="assets/img/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/img/favicon.png" />
+    <link rel="stylesheet" href="assets/fonts/inter/inter.css" />
+    <link rel="stylesheet" href="assets/fonts/playfair/playfair.css" />
+    <link rel="stylesheet" href="assets/fonts/manrope/manrope.css" />
+    <link rel="stylesheet" href="assets/css/main.css?v=20261213-2" />
+
+    <script>
+      (function () {
+        var root = document.documentElement;
+        root.classList.add("js");
+        try {
+          var query = new URLSearchParams(location.search).get("lang");
+          var saved = localStorage.getItem("metas.lang");
+          var lang = query || saved;
+          if (lang !== "ru" && lang !== "en") {
+            lang =
+              (navigator.language || "ru").toLowerCase().indexOf("ru") === 0
+                ? "ru"
+                : "en";
+          }
+          root.lang = lang;
+          root.setAttribute("data-lang", lang);
+          if (lang === "en") {
+            root.classList.add("i18n-loading");
+          }
+          setTimeout(function () {
+            root.classList.remove("i18n-loading");
+          }, 1600);
+        } catch (error) {}
+      })();
+    </script>
+
+    <script defer src="assets/js/config.js?v=20261213-2"></script>
+    <script defer src="assets/js/i18n.js?v=20261213-2"></script>
+    <script defer src="assets/js/site.js?v=20261213-2"></script>
+  </head>
+
+  <body data-page="home">
+    <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержимому</a>
+    <div class="glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="index.html" aria-label="MetasBrowser">
+          <img src="assets/img/logo.png" alt="" width="30" height="30" />
+          <span>MetasBrowser</span>
+        </a>
+
+        <nav
+          class="nav-links"
+          id="site-nav"
+          aria-label="Основная навигация"
+          data-i18n-aria="nav.aria"
+        >
+          <a href="index.html" aria-current="page" data-i18n="nav.home">Главная</a>
+          <a href="features.html" data-i18n="nav.features">Возможности</a>
+          <a href="download.html" data-i18n="nav.download">Скачать</a>
+          <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          <a href="contact.html" data-i18n="nav.contact">Контакты</a>
+        </nav>
+
+        <div class="nav-actions">
+          <div
+            class="lang-switch"
+            role="group"
+            aria-label="Язык сайта"
+            data-i18n-aria="lang.aria"
+          >
+            <button type="button" data-lang-btn="ru" aria-pressed="true">RU</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+          </div>
+
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-nav"
+            aria-label="Открыть меню"
+            data-i18n-aria="nav.menu"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow rise d1" data-i18n="home.eyebrow">АНТИДЕТЕКТ-БРАУЗЕР ДЛЯ WINDOWS</p>
+
+            <h1 class="rise d2" data-i18n-html="home.title">Каждый профиль&nbsp;—<br /><em class="shine">бесплатный</em></h1>
+
+            <p class="lead rise d3" data-i18n="home.lead">Создайте профиль, привяжите прокси и нажмите «Старт». Cookies, кэш и настройки хранятся в папке профиля, отпечаток применяется при запуске.</p>
+
+            <div class="hero-ctas rise d4">
+              <a class="btn btn-large" href="#download">
+                <span data-i18n="cta.hero">Скачать MetasBrowser</span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M12 3v12M7 10l5 5 5-5M5 21h14"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a class="link-underline" href="#how" data-i18n="cta.how">Как это работает</a>
+            </div>
+
+          </div>
+
+          <div class="hero-visual rise d3">
+            <div
+            class="app-stage"
+            data-app-stage
+            role="group"
+            aria-label="Окно приложения MetasBrowser"
+            data-i18n-aria="home.stage.aria"
+          >
+            <div class="stage-grid" aria-hidden="true"></div>
+            <div class="stage-glow" aria-hidden="true"></div>
+
+            <div class="stage-device-wrap">
+              <div class="stage-device">
+                <div class="stage-window">
+                  <div class="stage-titlebar" aria-hidden="true">
+                    <span class="stage-app-title">
+                      <img src="assets/img/favicon.png" alt="" width="14" height="14" />
+                      <span>MetasBrowser</span>
+                    </span>
+                    <span class="stage-window-controls">
+                      <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M5 12h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                      </svg>
+                      <svg viewBox="0 0 24 24" fill="none">
+                        <rect x="6" y="6" width="12" height="12" stroke="currentColor" stroke-width="1.6" />
+                      </svg>
+                      <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                      </svg>
+                    </span>
+                  </div>
+
+                  <div class="stage-screen" id="app-stage-screen">
+                    <img class="stage-shot is-active" data-app-shot="profiles" src="assets/img/app-profiles.png?v=20261213-2" alt="" aria-hidden="true" />
+                    <img class="stage-shot" data-app-shot="groups" src="assets/img/app-groups.png?v=20261213-2" alt="" aria-hidden="true" />
+                    <img class="stage-shot" data-app-shot="proxies" src="assets/img/app-proxies.png?v=20261213-2" alt="" aria-hidden="true" />
+                    <img class="stage-shot" data-app-shot="extensions" src="assets/img/app-extensions.png?v=20261213-2" alt="" aria-hidden="true" />
+                    <img class="stage-shot" data-app-shot="settings" src="assets/img/app-settings.png?v=20261213-2" alt="" aria-hidden="true" />
+                    <button class="stage-open" type="button" data-stage-open aria-label="Открыть окно приложения на весь экран" data-i18n-aria="home.stage.zoomAria">
+                      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      <span data-i18n="home.stage.zoom">Увеличить</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="stage-tabs"
+              role="group"
+              aria-label="Разделы приложения"
+              data-i18n-aria="home.stage.tabsAria"
+            >
+              <button type="button" class="stage-tab is-active" data-app-tab="profiles" aria-pressed="true" aria-controls="app-stage-screen">
+                <span>01</span><span data-i18n="home.stage.profiles">Профили</span>
+              </button>
+              <button type="button" class="stage-tab" data-app-tab="groups" aria-pressed="false" aria-controls="app-stage-screen">
+                <span>02</span><span data-i18n="home.stage.groups">Группы</span>
+              </button>
+              <button type="button" class="stage-tab" data-app-tab="proxies" aria-pressed="false" aria-controls="app-stage-screen">
+                <span>03</span><span data-i18n="home.stage.proxies">Прокси</span>
+              </button>
+              <button type="button" class="stage-tab" data-app-tab="extensions" aria-pressed="false" aria-controls="app-stage-screen">
+                <span>04</span><span data-i18n="home.stage.extensions">Расширения</span>
+              </button>
+              <button type="button" class="stage-tab" data-app-tab="settings" aria-pressed="false" aria-controls="app-stage-screen">
+                <span>05</span><span data-i18n="home.stage.settings">Настройки</span>
+              </button>
+            </div>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tight">
+        <div class="container feature-strip">
+          <article class="feature reveal">
+            <h2 data-i18n="home.f1.title">Профили</h2>
+            <p data-i18n="home.f1.desc">У каждого профиля своя папка, cookies и кэш. Данные не общие.</p>
+          </article>
+          <article class="feature reveal">
+            <h2 data-i18n="home.f2.title">Автоматизация</h2>
+            <p data-i18n="home.f2.desc">Записывает действия, сохраняет сценарий и привязывает к профилю. Запускается после старта.</p>
+          </article>
+          <article class="feature reveal">
+            <h2 data-i18n="home.f3.title">Отпечатки</h2>
+            <p data-i18n="home.f3.desc">Canvas, WebGL, WebGPU, аудио, локаль, таймзона. Значения собираются из seed.</p>
+          </article>
+        </div>
+      </section>
+
+      
+
+      <section class="section" id="how">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow" data-i18n="home.how.eyebrow">КАК ЭТО РАБОТАЕТ</p>
+            <h2 data-i18n="home.how.title">Как запустить профиль</h2>
+          </div>
+
+          <div class="steps">
+            <article class="step reveal">
+              <span class="step-num" aria-hidden="true">01</span>
+              <h3 data-i18n="home.step1.title">Создайте профиль</h3>
+              <p data-i18n="home.step1.desc">Укажите имя, группу, экран и локаль. Отпечаток генерируется из seed.</p>
+            </article>
+            <article class="step reveal">
+              <span class="step-num" aria-hidden="true">02</span>
+              <h3 data-i18n="home.step2.title">Подключите прокси</h3>
+              <p data-i18n="home.step2.desc">Вставьте ссылку SOCKS5 или HTTP. Проверьте задержку и страну.</p>
+            </article>
+            <article class="step reveal">
+              <span class="step-num" aria-hidden="true">03</span>
+              <h3 data-i18n="home.step3.title">Нажмите «Старт»</h3>
+              <p data-i18n="home.step3.desc">Откроется Firefox с данными выбранного профиля.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="download-band reveal" id="download">
+            <div>
+              <h2 data-i18n="cta.band.title">Скачать MetasBrowser</h2>
+              <p data-i18n="cta.band.desc">Сборка для Windows 10/11 x64. Профили, прокси и отпечатки.</p>
+            </div>
+            <div class="download-actions">
+              <a class="btn btn-large" href="download.html" data-i18n="cta.band.button">Скачать для Windows</a>
+              <a class="link-underline" href="features.html" data-i18n="cta.band.alt">Все возможности</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="index.html" aria-label="MetasBrowser">
+              <img src="assets/img/logo.png" alt="" width="30" height="30" />
+              <span>MetasBrowser</span>
+            </a>
+            <p data-i18n="footer.tagline">Антидетект-браузер для Windows. Профили Firefox с отдельными данными и прокси.</p>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="footer.product">Продукт</h3>
+            <a href="features.html" data-i18n="nav.features">Возможности</a>
+            <a href="download.html" data-i18n="nav.download">Скачать</a>
+            <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="footer.support">Поддержка</h3>
+            <a href="contact.html" data-i18n="nav.contact">Контакты</a>
+            <a href="contact.html" data-contact="telegram" data-i18n="footer.telegram"
+              >Telegram</a>
+            <a href="contact.html" data-contact="email" data-i18n="footer.email"
+              >Почта</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            © <span data-year>2026</span> MetasBrowser.
+            <span data-i18n="footer.rights">Все права защищены.</span>
+          </p>
+
+          <div
+            class="lang-switch"
+            role="group"
+            aria-label="Язык сайта"
+            data-i18n-aria="lang.aria"
+          >
+            <button type="button" data-lang-btn="ru" aria-pressed="true">RU</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="stage-lightbox" data-stage-lightbox hidden>
+      <div class="stage-lightbox-backdrop" data-lightbox-close></div>
+      <div class="stage-lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="stage-lightbox-caption">
+        <div class="stage-lightbox-head">
+          <div class="stage-lightbox-id">
+            <img src="assets/img/favicon.png" alt="" width="22" height="22" />
+            <div>
+              <span class="stage-lightbox-brand">MetasBrowser</span>
+              <span class="stage-lightbox-caption" id="stage-lightbox-caption" data-lightbox-caption aria-live="polite">Профили</span>
+            </div>
+          </div>
+          <div class="stage-lightbox-tools">
+            <span class="stage-lightbox-counter" data-lightbox-counter>01 / 05</span>
+            <button class="stage-lightbox-btn" type="button" data-lightbox-prev aria-label="Предыдущий раздел" data-i18n-aria="home.stage.prev">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="stage-lightbox-btn" type="button" data-lightbox-next aria-label="Следующий раздел" data-i18n-aria="home.stage.next">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="stage-lightbox-btn stage-lightbox-close" type="button" data-lightbox-close aria-label="Закрыть" data-i18n-aria="home.stage.close">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="stage-lightbox-media" data-lightbox-media>
+          <img data-lightbox-image src="assets/img/app-profiles.png?v=20261213-2" alt="Интерфейс MetasBrowser" width="2560" height="1440" draggable="false" />
+        </div>
+        <div class="stage-lightbox-foot">
+          <span data-i18n="home.stage.hint">Проведите по снимку, чтобы рассмотреть детали</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
