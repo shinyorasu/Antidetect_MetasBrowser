@@ -122,7 +122,7 @@ window.METAS_I18N = {
       "Прокси можно взять из пула или добавить ссылкой: подойдут SOCKS5, HTTP и HTTPS. До старта приложение проверяет связь, задержку и выходной IP.",
     "features.f3.title": "Отпечатки",
     "features.f3.desc":
-      "Canvas, WebGL, WebGPU, аудио, экран, ядра CPU, локаль и таймзона берутся из seed профиля. Движок применяет их при каждом запуске.",
+      "Canvas, WebGL, WebGPU, аудио, экран, ядра CPU, локаль и таймзона берутся из seed профиля.",
     "features.f4.title": "Группы и поиск",
     "features.f4.desc":
       "Разложите профили по группам с цветом и описанием, а нужные ищите по имени или тегу и отбирайте по статусу.",
@@ -328,7 +328,7 @@ window.METAS_I18N = {
       "Pick a proxy from the pool or paste a link: SOCKS5, HTTP and HTTPS work. Before launch the app checks the connection, latency and exit IP.",
     "features.f3.title": "Fingerprints",
     "features.f3.desc":
-      "Canvas, WebGL, WebGPU, audio, screen, CPU cores, locale and timezone come from the profile seed. The engine applies them on every launch.",
+      "Canvas, WebGL, WebGPU, audio, screen, CPU cores, locale and timezone come from the profile seed.",
     "features.f4.title": "Groups and search",
     "features.f4.desc":
       "Sort profiles into groups with a color and description; find the right one by name or tag, or filter by status.",
