@@ -30,7 +30,7 @@ python -m http.server 8000
 ```js
 window.METAS_SITE = {
   version: "0.1.0",
-  downloadUrl: "downloads/MetasBrowser-0.1.0-portable.zip", // архив приложения
+  downloadUrl: "downloads/MetasBrowser.zip", // архив приложения
   telegram: "metasbrowser", // без @
   email: "metasbrowserbusiness@gmail.com",
 };
@@ -40,7 +40,7 @@ window.METAS_SITE = {
 `metasbrowserbusiness@gmail.com`. Меняйте их здесь, если появятся новые.
 
 В папке `downloads/` лежит готовая portable-сборка
-`MetasBrowser-0.1.0-portable.zip`. Кнопка «Скачать MetasBrowser» на странице
+`MetasBrowser.zip`. Кнопка «Скачать MetasBrowser» на странице
 «Скачать» скачивает этот ZIP. Чтобы заменить сборку, положите новый файл в
 `downloads/` и обновите `downloadUrl`. Если `downloadUrl` очистить, кнопка
 вернётся в режим раннего доступа и будет вести на страницу контактов.
@@ -128,7 +128,7 @@ website/
     js/site.js          Язык, меню, анимации, ссылки
     fonts/              Локальные шрифты Manrope, Inter и Playfair Display
     img/                Логотип и OG-картинка
-  downloads/            Архив приложения MetasBrowser-0.1.0-portable.zip
+  downloads/            Архив приложения MetasBrowser.zip
   robots.txt
   _headers              Заголовки безопасности для Netlify / Cloudflare
 ```
@@ -137,7 +137,7 @@ website/
 
 - Адаптивность от 320 до 1920 px, мобильное меню.
 - Кнопка «Скачать MetasBrowser» на главной прокручивает к блоку скачивания.
-- Кнопка «Скачать MetasBrowser» на странице «Скачать» скачивает `downloads/MetasBrowser-0.1.0-portable.zip`.
+- Кнопка «Скачать MetasBrowser» на странице «Скачать» скачивает `downloads/MetasBrowser.zip`.
 - 3D-окно приложения в первом экране: полоса прогресса, автопереключение разделов и просмотр снимка на весь экран.
 - FAQ работает как аккордеон: открыт только один пункт.
 - На странице скачивания есть плашка VirusTotal.

@@ -1,10 +1,10 @@
 Готовая portable-сборка приложения лежит в этой папке:
 
-  MetasBrowser-0.1.0-portable.zip
+  MetasBrowser.zip
 
 Она подключена в assets/js/config.js:
 
-  downloadUrl: "downloads/MetasBrowser-0.1.0-portable.zip"
+  downloadUrl: "downloads/MetasBrowser.zip"
 
 Кнопка «Скачать MetasBrowser» на странице download.html скачивает этот архив.
 
