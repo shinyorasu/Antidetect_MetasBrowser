@@ -17,7 +17,7 @@
       property="og:description"
       content="Установка, профили, отпечатки, прокси и локальный API MetasBrowser."
     />
-    <meta property="og:image" content="assets/img/og.png?v=20261215-22" />
+    <meta property="og:image" content="assets/img/og.png?v=20261215-23" />
     <meta property="og:locale" content="ru_RU" />
     <meta property="og:locale:alternate" content="en_US" />
 
@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="assets/img/favicon.png" />
     <link rel="stylesheet" href="assets/fonts/inter/inter.css" />
     <link rel="stylesheet" href="assets/fonts/playfair/playfair.css" />
-    <link rel="stylesheet" href="assets/css/main.css?v=20261215-22" />
+    <link rel="stylesheet" href="assets/css/main.css?v=20261215-23" />
 
     <script>
       (function () {
@@ -53,9 +53,9 @@
       })();
     </script>
 
-    <script defer src="assets/js/config.js?v=20261215-22"></script>
-    <script defer src="assets/js/i18n.js?v=20261215-22"></script>
-    <script defer src="assets/js/site.js?v=20261215-22"></script>
+    <script defer src="assets/js/config.js?v=20261215-23"></script>
+    <script defer src="assets/js/i18n.js?v=20261215-23"></script>
+    <script defer src="assets/js/site.js?v=20261215-23"></script>
   </head>
 
   <body data-page="download">
@@ -115,12 +115,12 @@
           <aside class="docs-toc" aria-label="Содержание">
             <h2>Содержание</h2>
             <nav>
-              <a href="#ru-install">Установка</a>
-              <a href="#ru-start">Начало работы</a>
-              <a href="#ru-profiles">Профили и отпечатки</a>
-              <a href="#ru-proxies">Прокси</a>
-              <a href="#ru-api">API</a>
-              <a href="#ru-data">Данные и ограничения</a>
+              <a href="download.html" aria-current="page">Установка</a>
+              <a href="docs-start.html">Начало работы</a>
+              <a href="docs-profiles.html">Профили и отпечатки</a>
+              <a href="docs-proxies.html">Прокси</a>
+              <a href="docs-api.html">API</a>
+              <a href="docs-data.html">Данные и ограничения</a>
             </nav>
           </aside>
 
@@ -156,230 +156,6 @@
                 профили не запустятся. Первая настройка требует интернета.
               </p>
             </section>
-
-            <section id="ru-start">
-              <h2>Начало работы</h2>
-              <ol>
-                <li>
-                  Нажмите «Новый профиль» и введите имя. Группу можно выбрать сразу или позже.
-                  Стартовый URL по умолчанию: <code>https://google.com</code>.
-                </li>
-                <li>
-                  Загляните на вкладку «Отпечаток»: там экран, CPU, Canvas, WebGL, медиа и
-                  остальные параметры.
-                </li>
-                <li>
-                  Нажмите «Старт» в строке профиля. Браузер откроется на основном мониторе в
-                  тёмной теме, с названием MetasBrowser.
-                </li>
-                <li>Кнопка «Стоп» закроет браузер и освободит профиль.</li>
-              </ol>
-            </section>
-
-            <section id="ru-profiles">
-              <h2>Профили и отпечатки</h2>
-              <p>
-                Профиль хранит cookies, кэш, настройки, прокси и seed в отдельной папке.
-              </p>
-              <div class="docs-table-wrap">
-                <table>
-                  <thead>
-                    <tr><th>Параметр</th><th>По умолчанию</th><th>Примечание</th></tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>Стартовый URL</td>
-                      <td><code>https://google.com</code></td>
-                      <td>Открывается сразу после запуска.</td>
-                    </tr>
-                    <tr>
-                      <td>Экран</td>
-                      <td>1920x1080</td>
-                      <td>
-                        В списке больше 80 разрешений, работает поиск. Для 1920x1080 DPR не
-                        поднимется выше 1.75.
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>Процессор</td>
-                      <td>8 ядер</td>
-                      <td>
-                        <code>navigator.hardwareConcurrency</code> меняется и в главном потоке,
-                        и в Web Worker.
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>Память</td>
-                      <td>8 ГБ</td>
-                      <td>
-                        Хранится только в профиле: браузер не отдаёт
-                        <code>navigator.deviceMemory</code>.
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>Шрифты</td>
-                      <td>Системные шрифты Windows</td>
-                      <td>При желании соберите свой набор вручную.</td>
-                    </tr>
-                    <tr>
-                      <td>Медиа</td>
-                      <td>Реальные устройства</td>
-                      <td>
-                        В ручном режиме отдельно задают число микрофонов, динамиков и камер: 0,
-                        1, 2 или 3.
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>MAC и имя устройства</td>
-                      <td>Выключены</td>
-                      <td>Метаданные профиля, сайты их не видят.</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p>
-                <strong>Canvas.</strong> В режиме «Шум» движок добавляет шум к
-                <code>toDataURL</code>, <code>getImageData</code> и <code>readPixels</code>.
-                Сырые хеши для одного seed совпадают от запуска к запуску. Режим «Реальный»
-                возвращает исходные пиксели.
-              </p>
-              <p>
-                <strong>WebGL.</strong> Режим «Реальный» берёт GPU из seed, «Вручную» позволяет
-                выбрать производителя и карту из каталога реальных GPU. Браузер всё равно
-                сообщает сайту бакет вендора вместо точной модели: NVIDIA GeForce GTX 980,
-                Radeon R9 200 или Intel HD Graphics.
-              </p>
-              <p>
-                <strong>Аудио и сеть.</strong> Аудио работает в режимах «Реальный» и «Шум».
-                WebRTC можно отключить. В режиме «Авто» timezone и locale следуют стране
-                прокси.
-              </p>
-              <p>Папки создаются вручную; папок по умолчанию нет.</p>
-            </section>
-
-            <section id="ru-proxies">
-              <h2>Прокси</h2>
-              <p>
-                Новый прокси создаётся через MetasNode в форме «Новый прокси» на вкладке «Сеть и
-                прокси»: API-ключ, проверка баланса, шлюз, страна, регион, город, ASN, тип
-                сессии, протокол, ОС и UDP.
-              </p>
-              <p>
-                После успешной проверки API-ключа в поле появляется зелёная галочка. Шлюзы:
-                Франция, США и Сингапур. Протоколы: HTTP и SOCKS5; UDP работает только через
-                SOCKS5.
-              </p>
-              <p>
-                Сессия бывает двух типов: ротация или Sticky. Интервал Sticky задают в минутах
-                или часах, по умолчанию 30 минут.
-              </p>
-              <p>
-                ОС: «Любой», Windows или Android.
-              </p>
-              <p>
-                Сохранённый прокси выберите в списке и нажмите «Проверить». Чтобы сменить прокси
-                у профиля, нажмите на ячейку прокси в таблице и выберите другой прокси или
-                «Без прокси».
-              </p>
-              <p>Без прокси профиль выходит через сеть хоста и не является анонимным.</p>
-            </section>
-
-            <section id="ru-api">
-              <h2>API</h2>
-              <p>
-                Локальный API слушает <code>http://127.0.0.1:51500</code>. Спецификация лежит по
-                пути <code>/docs</code>. Если включили API-ключ, передавайте его в заголовке
-                <code>x-api-key</code>.
-              </p>
-              <div class="docs-table-wrap">
-                <table>
-                  <thead>
-                    <tr><th>Метод</th><th>Путь</th><th>Назначение</th></tr>
-                  </thead>
-                  <tbody>
-                    <tr><td>GET</td><td><code>/health</code></td><td>Статус сервиса</td></tr>
-                    <tr>
-                      <td>GET, POST</td>
-                      <td><code>/v1/profiles</code></td>
-                      <td>Список и создание профилей</td>
-                    </tr>
-                    <tr>
-                      <td>GET, PUT, DELETE</td>
-                      <td><code>/v1/profiles/{id}</code></td>
-                      <td>Чтение, изменение и удаление профиля</td>
-                    </tr>
-                    <tr>
-                      <td>POST</td>
-                      <td><code>/v1/profiles/{id}/open</code></td>
-                      <td>Запуск браузера</td>
-                    </tr>
-                    <tr>
-                      <td>POST</td>
-                      <td><code>/v1/profiles/{id}/close</code></td>
-                      <td>Остановка браузера</td>
-                    </tr>
-                    <tr>
-                      <td>GET</td>
-                      <td><code>/v1/profiles/{id}/status</code></td>
-                      <td>Статус профиля</td>
-                    </tr>
-                    <tr>
-                      <td>POST, GET, DELETE</td>
-                      <td><code>/v1/profiles/{id}/playwright</code></td>
-                      <td>Запуск, информация и остановка Playwright endpoint</td>
-                    </tr>
-                    <tr>
-                      <td>POST</td>
-                      <td><code>/v1/profiles/{id}/automation</code></td>
-                      <td>Выполнение шагов автоматизации</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p>Пример создания профиля:</p>
-              <pre><code>POST http://127.0.0.1:51500/v1/profiles
-Content-Type: application/json
-
-{"name": "Demo"}</code></pre>
-            </section>
-
-            <section id="ru-data">
-              <h2>Данные и ограничения</h2>
-              <h3>Файлы</h3>
-              <pre><code>%APPDATA%\com.metasproxy.browser\
-  state.json
-  profiles\&lt;id&gt;\
-  launches\&lt;id&gt;.json
-  logs\&lt;id&gt;.log</code></pre>
-              <p>
-                В <code>state.json</code> хранятся профили, группы, прокси и настройки. Пароли
-                прокси лежат там открытым текстом.
-              </p>
-              <p>
-                Параметры движка меняются в настройках приложения: Python, Engine script, Binary
-                path, Launch timeout, порт и ключ API.
-              </p>
-              <h3>Ограничения</h3>
-              <ul>
-                <li>
-                  Приложение работает только на Windows.
-                </li>
-                <li>Браузер сообщает сайтам бакет вендора, а не точную модель GPU.</li>
-                <li>
-                  <code>navigator.deviceMemory</code> в браузере нет. Поле «Память» остаётся в
-                  профиле и сайтам не отдаётся.
-                </li>
-                <li>
-                  MAC-адрес и имя устройства тоже относятся к метаданным профиля; сайты их не
-                  получают.
-                </li>
-                <li>
-                  Playwright endpoint берёт отпечаток, прокси, locale и шрифты, но не cookies,
-                  localStorage и расширения профиля.
-                </li>
-                <li>Движок отправляет на GitHub анонимный счётчик запусков.</li>
-              </ul>
-            </section>
           </article>
         </div>
 
@@ -387,12 +163,12 @@ Content-Type: application/json
           <aside class="docs-toc" aria-label="Contents">
             <h2>Contents</h2>
             <nav>
-              <a href="#en-install">Installation</a>
-              <a href="#en-start">Getting started</a>
-              <a href="#en-profiles">Profiles and fingerprints</a>
-              <a href="#en-proxies">Proxies</a>
-              <a href="#en-api">API</a>
-              <a href="#en-data">Data and limits</a>
+              <a href="download.html" aria-current="page">Installation</a>
+              <a href="docs-start.html">Getting started</a>
+              <a href="docs-profiles.html">Profiles and fingerprints</a>
+              <a href="docs-proxies.html">Proxies</a>
+              <a href="docs-api.html">API</a>
+              <a href="docs-data.html">Data and limits</a>
             </nav>
           </aside>
 
@@ -427,225 +203,6 @@ Content-Type: application/json
                 WebView2 usually comes with Windows 11. Without the engine the interface opens,
                 but profiles won't start. You'll need internet for the first setup.
               </p>
-            </section>
-
-            <section id="en-start">
-              <h2>Getting started</h2>
-              <ol>
-                <li>
-                  Click New profile and enter a name. You can pick a group now or later. The
-                  default start URL is <code>https://google.com</code>.
-                </li>
-                <li>
-                  Check the Fingerprint tab for screen, CPU, Canvas, WebGL, media and the rest.
-                </li>
-                <li>
-                  Click Start in the profile row. The browser opens on the primary monitor with a
-                  dark theme and the title MetasBrowser.
-                </li>
-                <li>Stop closes the browser and releases the profile.</li>
-              </ol>
-            </section>
-
-            <section id="en-profiles">
-              <h2>Profiles and fingerprints</h2>
-              <p>
-                Each profile keeps cookies, cache, settings, proxy and seed in its own folder.
-              </p>
-              <div class="docs-table-wrap">
-                <table>
-                  <thead>
-                    <tr><th>Setting</th><th>Default</th><th>Notes</th></tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>Start URL</td>
-                      <td><code>https://google.com</code></td>
-                      <td>Opens right after launch.</td>
-                    </tr>
-                    <tr>
-                      <td>Screen</td>
-                      <td>1920x1080</td>
-                      <td>
-                        Searchable list of 80+ resolutions. For 1920x1080, DPR caps at 1.75.
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>CPU</td>
-                      <td>8 cores</td>
-                      <td>
-                        <code>navigator.hardwareConcurrency</code> changes in the main thread
-                        and in Web Workers.
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>Memory</td>
-                      <td>8 GB</td>
-                      <td>
-                        Stored in the profile only: the browser doesn't expose
-                        <code>navigator.deviceMemory</code>.
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>Fonts</td>
-                      <td>Windows system fonts</td>
-                      <td>You can pick a manual set instead.</td>
-                    </tr>
-                    <tr>
-                      <td>Media</td>
-                      <td>Real devices</td>
-                      <td>
-                        Manual mode sets microphones, speakers and cameras to 0, 1, 2 or 3.
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>MAC and device name</td>
-                      <td>Off</td>
-                      <td>Profile metadata; sites don't see it.</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p>
-                <strong>Canvas.</strong> Noise mode adds noise to <code>toDataURL</code>,
-                <code>getImageData</code> and <code>readPixels</code>. Raw hashes for the same
-                seed match from launch to launch. Real mode returns the original pixels.
-              </p>
-              <p>
-                <strong>WebGL.</strong> Real mode takes the GPU from the seed; Manual lets you
-                pick a vendor and card from a catalog of real GPUs. The browser still reports a
-                vendor bucket to sites instead of the exact model: NVIDIA GeForce GTX 980,
-                Radeon R9 200 or Intel HD Graphics.
-              </p>
-              <p>
-                <strong>Audio and network.</strong> Audio has Real and Noise modes. WebRTC can be
-                turned off. In Auto mode, timezone and locale follow the proxy country.
-              </p>
-              <p>Folders are created manually. There are no default folders.</p>
-            </section>
-
-            <section id="en-proxies">
-              <h2>Proxies</h2>
-              <p>
-                A new proxy starts in the New proxy form on the Network and proxy tab. The form
-                covers the MetasNode API key, balance check, gateway, country, region, city, ASN,
-                session type, protocol, OS and UDP.
-              </p>
-              <p>
-                After a successful API key check, a green check mark shows up in the field.
-                Gateways: France, USA, Singapore. Protocols: HTTP and SOCKS5; UDP works over
-                SOCKS5 only.
-              </p>
-              <p>
-                Session type is either Rotation or Sticky. You set the Sticky interval in minutes
-                or hours; the default is 30 minutes.
-              </p>
-              <p>
-                OS options: Any, Windows, Android.
-              </p>
-              <p>
-                To test a saved proxy, pick it from the list and click Check. To change a
-                profile's proxy, click the proxy cell in the table and choose another one or No
-                proxy.
-              </p>
-              <p>Without a proxy, the profile uses the host network and isn't anonymous.</p>
-            </section>
-
-            <section id="en-api">
-              <h2>API</h2>
-              <p>
-                The local API listens on <code>http://127.0.0.1:51500</code>. Its spec lives at
-                <code>/docs</code>. If you set an API key, send it in the
-                <code>x-api-key</code> header.
-              </p>
-              <div class="docs-table-wrap">
-                <table>
-                  <thead>
-                    <tr><th>Method</th><th>Path</th><th>Purpose</th></tr>
-                  </thead>
-                  <tbody>
-                    <tr><td>GET</td><td><code>/health</code></td><td>Service status</td></tr>
-                    <tr>
-                      <td>GET, POST</td>
-                      <td><code>/v1/profiles</code></td>
-                      <td>List and create profiles</td>
-                    </tr>
-                    <tr>
-                      <td>GET, PUT, DELETE</td>
-                      <td><code>/v1/profiles/{id}</code></td>
-                      <td>Read, update and delete a profile</td>
-                    </tr>
-                    <tr>
-                      <td>POST</td>
-                      <td><code>/v1/profiles/{id}/open</code></td>
-                      <td>Launch the browser</td>
-                    </tr>
-                    <tr>
-                      <td>POST</td>
-                      <td><code>/v1/profiles/{id}/close</code></td>
-                      <td>Stop the browser</td>
-                    </tr>
-                    <tr>
-                      <td>GET</td>
-                      <td><code>/v1/profiles/{id}/status</code></td>
-                      <td>Profile status</td>
-                    </tr>
-                    <tr>
-                      <td>POST, GET, DELETE</td>
-                      <td><code>/v1/profiles/{id}/playwright</code></td>
-                      <td>Start, inspect and stop the Playwright endpoint</td>
-                    </tr>
-                    <tr>
-                      <td>POST</td>
-                      <td><code>/v1/profiles/{id}/automation</code></td>
-                      <td>Run automation steps</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p>Create a profile:</p>
-              <pre><code>POST http://127.0.0.1:51500/v1/profiles
-Content-Type: application/json
-
-{"name": "Demo"}</code></pre>
-            </section>
-
-            <section id="en-data">
-              <h2>Data and limits</h2>
-              <h3>Files</h3>
-              <pre><code>%APPDATA%\com.metasproxy.browser\
-  state.json
-  profiles\&lt;id&gt;\
-  launches\&lt;id&gt;.json
-  logs\&lt;id&gt;.log</code></pre>
-              <p>
-                <code>state.json</code> keeps profiles, groups, proxies and settings. Proxy
-                passwords sit there in plain text.
-              </p>
-              <p>
-                Engine settings live in the app: Python, Engine script, Binary path, Launch
-                timeout, API port and API key.
-              </p>
-              <h3>Limits</h3>
-              <ul>
-                <li>
-                  The app runs on Windows only.
-                </li>
-                <li>The browser reports a vendor bucket to sites, not the exact GPU model.</li>
-                <li>
-                  The browser doesn't expose <code>navigator.deviceMemory</code>. The Memory field
-                  stays in the profile and never reaches sites.
-                </li>
-                <li>
-                  The MAC address and device name are profile metadata too; sites don't get
-                  them.
-                </li>
-                <li>
-                  The Playwright endpoint uses the fingerprint, proxy, locale and fonts, but
-                  skips the profile's cookies, localStorage and extensions.
-                </li>
-                <li>The engine sends an anonymous launch counter to GitHub.</li>
-              </ul>
             </section>
           </article>
         </div>
