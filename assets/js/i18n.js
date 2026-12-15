@@ -119,7 +119,7 @@ window.METAS_I18N = {
       "Каждый профиль получает отдельную папку на диске, поэтому cookies, кэш и настройки остаются раздельными, даже если открыть несколько окон сразу.",
     "features.f2.title": "Прокси",
     "features.f2.desc":
-      "Прокси можно взять из пула или добавить ссылкой: подойдут SOCKS5, HTTP и HTTPS. До старта приложение проверяет связь, задержку и выходной IP.",
+      "Прокси можно взять из пула или добавить ссылкой: подойдут SOCKS5, HTTP и HTTPS.",
     "features.f3.title": "Отпечатки",
     "features.f3.desc":
       "Canvas, WebGL, WebGPU, аудио, экран, ядра CPU, локаль и таймзона берутся из seed профиля.",
@@ -325,7 +325,7 @@ window.METAS_I18N = {
       "Each profile gets its own folder on disk, so cookies, cache and settings stay separate even when several windows run at once.",
     "features.f2.title": "Proxies",
     "features.f2.desc":
-      "Pick a proxy from the pool or paste a link: SOCKS5, HTTP and HTTPS work. Before launch the app checks the connection, latency and exit IP.",
+      "Pick a proxy from the pool or paste a link: SOCKS5, HTTP and HTTPS work.",
     "features.f3.title": "Fingerprints",
     "features.f3.desc":
       "Canvas, WebGL, WebGPU, audio, screen, CPU cores, locale and timezone come from the profile seed.",
