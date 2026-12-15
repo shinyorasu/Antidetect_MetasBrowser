@@ -103,7 +103,7 @@ window.METAS_I18N = {
       "Укажите имя, группу, экран и локаль: движок соберёт отпечаток из seed.",
     "home.step2.title": "Подключите прокси при необходимости",
     "home.step2.desc":
-      "Приложение работает и без прокси. Если нужен другой IP, вставьте ссылку SOCKS5 или HTTP и проверьте задержку и страну.",
+      "Приложение работает и без прокси. Если нужен другой IP, вставьте API key и готово.",
     "home.step3.title": "Нажмите «Старт»",
     "home.step3.desc": "Firefox откроется с данными выбранного профиля.",
 
@@ -329,7 +329,7 @@ window.METAS_I18N = {
       "Set the name, group, screen and locale; the engine builds the fingerprint from the seed.",
     "home.step2.title": "Attach a proxy if needed",
     "home.step2.desc":
-      "The app works without a proxy too. To use a different IP, paste a SOCKS5 or HTTP link and check latency and country.",
+      "The app works without a proxy too. To use a different IP, paste your API key and you're done.",
     "home.step3.title": "Press Start",
     "home.step3.desc": "Firefox opens with the selected profile's data.",
 
