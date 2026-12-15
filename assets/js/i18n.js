@@ -44,7 +44,6 @@ window.METAS_I18N = {
     "cta.hero": "Скачать MetasBrowser",
     "cta.windows": "Скачать для Windows",
     "cta.how": "Как это работает",
-    "cta.features": "Все возможности",
     "common.windows": "Windows 10 / 11 x64",
     "common.early": "Ранний доступ",
 
@@ -110,7 +109,6 @@ window.METAS_I18N = {
     "cta.band.desc":
       "Сборка для Windows 10/11 x64.",
     "cta.band.button": "Скачать для Windows",
-    "cta.band.alt": "Все возможности",
 
     /* Возможности ------------------------------------------------------ */
     "features.eyebrow": "Возможности",
@@ -265,7 +263,6 @@ window.METAS_I18N = {
     "cta.hero": "Download MetasBrowser",
     "cta.windows": "Download for Windows",
     "cta.how": "How it works",
-    "cta.features": "Explore features",
     "common.windows": "Windows 10 / 11 x64",
     "common.early": "Early access",
 
@@ -331,7 +328,6 @@ window.METAS_I18N = {
     "cta.band.desc":
       "Windows 10/11 x64 build.",
     "cta.band.button": "Download for Windows",
-    "cta.band.alt": "Explore features",
 
     /* Features --------------------------------------------------------- */
     "features.eyebrow": "Features",
