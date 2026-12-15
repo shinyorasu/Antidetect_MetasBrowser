@@ -105,7 +105,7 @@ window.METAS_I18N = {
     "home.step2.desc":
       "Приложение работает и без прокси. Если нужен другой IP, вставьте API key и готово.",
     "home.step3.title": "Нажмите «Старт»",
-    "home.step3.desc": "Firefox откроется с данными выбранного профиля.",
+    "home.step3.desc": "Браузер откроется с данными выбранного профиля.",
 
     /* CTA-блок --------------------------------------------------------- */
     "cta.band.title": "Скачать MetasBrowser",
@@ -331,7 +331,7 @@ window.METAS_I18N = {
     "home.step2.desc":
       "The app works without a proxy too. To use a different IP, paste your API key and you're done.",
     "home.step3.title": "Press Start",
-    "home.step3.desc": "Firefox opens with the selected profile's data.",
+    "home.step3.desc": "The browser opens with the selected profile's data.",
 
     /* CTA band --------------------------------------------------------- */
     "cta.band.title": "Download MetasBrowser",
