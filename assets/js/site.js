@@ -153,6 +153,13 @@
     root.lang = lang;
     root.setAttribute("data-lang", lang);
 
+    $$(".stage-shot").forEach(function (img) {
+      var src = img.getAttribute("data-src-" + lang);
+      if (src && img.getAttribute("src") !== src) {
+        img.setAttribute("src", src);
+      }
+    });
+
     $$("[data-i18n]").forEach(function (el) {
       var value = lookup(el.getAttribute("data-i18n"));
       if (value !== null) {
