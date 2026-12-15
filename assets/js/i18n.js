@@ -37,7 +37,7 @@ window.METAS_I18N = {
     "lang.aria": "Язык сайта",
     "skip": "Перейти к содержимому",
     "footer.tagline":
-      "Профили Firefox с отдельными cookies, прокси и отпечатками. Windows 10/11 x64.",
+      "Профили браузера с отдельными cookies, прокси и отпечатками. Windows 10/11 x64.",
     "footer.product": "Продукт",
     "footer.support": "Поддержка",
     "footer.telegram": "Telegram",
@@ -262,7 +262,7 @@ window.METAS_I18N = {
     "lang.aria": "Site language",
     "skip": "Skip to content",
     "footer.tagline":
-      "Firefox profiles with separate cookies, proxies and fingerprints. Windows 10/11 x64.",
+      "Browser profiles with separate cookies, proxies and fingerprints. Windows 10/11 x64.",
     "footer.product": "Product",
     "footer.support": "Support",
     "footer.telegram": "Telegram",
