@@ -8,7 +8,7 @@ window.METAS_I18N = {
     /* Метаданные ------------------------------------------------------- */
     "meta.home.title": "MetasBrowser: антидетект-браузер для Windows",
     "meta.home.desc":
-      "Профили Firefox со своими cookies, кэшем и прокси. Сборка для Windows 10 и 11 x64.",
+      "Профили Firefox со своими cookies, кэшем и прокси.",
     "meta.features.title": "MetasBrowser: возможности",
     "meta.features.desc":
       "Профили, прокси, отпечатки и группы в MetasBrowser.",
@@ -215,7 +215,7 @@ window.METAS_I18N = {
     /* Meta ------------------------------------------------------------- */
     "meta.home.title": "MetasBrowser: anti-detect browser for Windows",
     "meta.home.desc":
-      "Firefox profiles with their own cookies, cache and proxy. A Windows 10 and 11 x64 build.",
+      "Firefox profiles with their own cookies, cache and proxy.",
     "meta.features.title": "MetasBrowser: features",
     "meta.features.desc":
       "Profiles, proxies, fingerprints and groups in MetasBrowser.",
