@@ -1,5 +1,5 @@
 /* ==========================================================================
-   MetasBrowser site: language switch, menu, reveal, glow, download links.
+   MetasBrowser site: language switch, menu, reveal, download links.
    No dependencies. Everything is driven by assets/js/config.js and i18n.js.
    ========================================================================== */
 
@@ -135,13 +135,6 @@
 
     $$('[data-contact-value="email"]').forEach(function (el) {
       el.textContent = email;
-    });
-  }
-
-  function applyVersions() {
-    var version = String(SITE.version || "0.1.0");
-    $$("[data-version]").forEach(function (el) {
-      el.textContent = "v" + version;
     });
   }
 
@@ -306,62 +299,6 @@
     window.addEventListener("resize", update, { passive: true });
   }
 
-  function initGlow() {
-    var glow = $(".glow");
-    if (!glow) {
-      return;
-    }
-    var fine = window.matchMedia("(pointer: fine)").matches;
-    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!fine || reduced) {
-      return;
-    }
-
-    var tx = window.innerWidth * 0.72;
-    var ty = window.innerHeight * 0.22;
-    var cx = tx;
-    var cy = ty;
-    var targetAlpha = 0.4;
-    var alpha = 0.4;
-    var raf = 0;
-
-    function frame() {
-      cx += (tx - cx) * 0.12;
-      cy += (ty - cy) * 0.12;
-      alpha += (targetAlpha - alpha) * 0.08;
-      glow.style.setProperty("--mx", cx.toFixed(1) + "px");
-      glow.style.setProperty("--my", cy.toFixed(1) + "px");
-      glow.style.setProperty("--ga", alpha.toFixed(3));
-      var busy =
-        Math.abs(tx - cx) > 0.4 ||
-        Math.abs(ty - cy) > 0.4 ||
-        Math.abs(targetAlpha - alpha) > 0.01;
-      raf = busy ? window.requestAnimationFrame(frame) : 0;
-    }
-
-    window.addEventListener(
-      "pointermove",
-      function (event) {
-        tx = event.clientX;
-        ty = event.clientY;
-        targetAlpha = 0.9;
-        if (!raf) {
-          raf = window.requestAnimationFrame(frame);
-        }
-      },
-      { passive: true }
-    );
-
-    document.addEventListener("pointerleave", function () {
-      targetAlpha = 0.4;
-      if (!raf) {
-        raf = window.requestAnimationFrame(frame);
-      }
-    });
-
-    frame();
-  }
-
   function initFaq() {
     var items = $$(".faq-list details");
     if (!items.length) {
@@ -443,7 +380,7 @@
       if (lightboxImage.getAttribute("src") !== src) {
         lightboxImage.setAttribute("src", src);
       }
-      lightboxImage.alt = label ? label + " — MetasBrowser" : "MetasBrowser";
+      lightboxImage.alt = label ? label + ": MetasBrowser" : "MetasBrowser";
       if (lightboxCaption) {
         lightboxCaption.textContent = label;
       }
@@ -811,11 +748,9 @@
   function init() {
     prepareInstaller();
     applyContacts();
-    applyVersions();
     initLanguage();
     initMenu();
     initHeaderScroll();
-    initGlow();
     initFaq();
     initAppStage();
     initReveal();

@@ -6,22 +6,22 @@
 window.METAS_I18N = {
   ru: {
     /* Метаданные ------------------------------------------------------- */
-    "meta.home.title": "MetasBrowser — антидетект-браузер для Windows",
+    "meta.home.title": "MetasBrowser: антидетект-браузер для Windows",
     "meta.home.desc":
       "Профили Firefox с отдельными cookies, кэшем и прокси. Сборка для Windows 10 и 11 x64.",
-    "meta.features.title": "Возможности — MetasBrowser",
+    "meta.features.title": "MetasBrowser: возможности",
     "meta.features.desc":
-      "Профили, прокси, отпечатки и группы в MetasBrowser. Только то, что есть в сборке.",
+      "Профили, прокси, отпечатки и группы в MetasBrowser.",
     "meta.download.title": "Документация MetasBrowser",
     "meta.download.desc":
       "Установка, профили, отпечатки, прокси и локальный API MetasBrowser.",
-    "meta.faq.title": "FAQ — MetasBrowser",
+    "meta.faq.title": "MetasBrowser: FAQ",
     "meta.faq.desc":
       "Как запускаются профили, зачем нужен прокси и где лежат данные.",
-    "meta.contact.title": "Контакты — MetasBrowser",
+    "meta.contact.title": "MetasBrowser: контакты",
     "meta.contact.desc":
       "Telegram t.me/metasbrowser и почта metasbrowserbusiness@gmail.com.",
-    "meta.404.title": "Страница не найдена — MetasBrowser",
+    "meta.404.title": "MetasBrowser: страница не найдена",
     "meta.404.desc": "Такой страницы нет. Вернитесь на главную MetasBrowser.",
 
     /* Общее ------------------------------------------------------------ */
@@ -45,15 +45,13 @@ window.METAS_I18N = {
     "cta.windows": "Скачать для Windows",
     "cta.how": "Как это работает",
     "cta.features": "Все возможности",
-    "common.windows": "Windows 10 / 11 · x64",
-    "common.version": "Версия 0.1.0",
-    "common.beta": "Бета",
+    "common.windows": "Windows 10 / 11 x64",
     "common.early": "Ранний доступ",
 
     /* Главная ---------------------------------------------------------- */
-    "home.eyebrow": "АНТИДЕТЕКТ-БРАУЗЕР ДЛЯ WINDOWS",
+    "home.eyebrow": "Антидетект-браузер для Windows",
     "home.title":
-      "Каждый профиль&nbsp;—<br /><em class=\"shine\">бесплатный</em>",
+      "Каждый профиль<br /><em class=\"shine\">бесплатный</em>",
     "home.lead":
       "Создайте профиль, привяжите прокси и нажмите «Старт».",
     "home.visual.aria": "Схема профилей вокруг ядра",
@@ -96,7 +94,7 @@ window.METAS_I18N = {
     "home.mock.ready": "Остановлен",
     "home.mock.footer.profiles": "5 профилей",
     "home.mock.footer.running": "3 запущено",
-    "home.how.eyebrow": "КАК ЭТО РАБОТАЕТ",
+    "home.how.eyebrow": "Как это работает",
     "home.how.title": "Как запустить профиль",
     "home.step1.title": "Создайте профиль",
     "home.step1.desc":
@@ -115,10 +113,9 @@ window.METAS_I18N = {
     "cta.band.alt": "Все возможности",
 
     /* Возможности ------------------------------------------------------ */
-    "features.eyebrow": "ВОЗМОЖНОСТИ",
+    "features.eyebrow": "Возможности",
     "features.title": "Что умеет MetasBrowser",
-    "features.lead":
-      "Профили, прокси, отпечатки и группы. Только то, что есть в сборке.",
+    "features.lead": "Профили, прокси, отпечатки и группы.",
     "features.f1.title": "Профили",
     "features.f1.desc":
       "У каждого профиля своя папка на диске. Cookies, кэш и настройки не общие, даже если запустить несколько профилей сразу.",
@@ -137,29 +134,18 @@ window.METAS_I18N = {
     "features.f6.title": "Данные на диске",
     "features.f6.desc":
       "Профили и настройки лежат в папке приложения. Облачный аккаунт не нужен.",
-    "features.engine.eyebrow": "ДВИЖОК",
+    "features.engine.eyebrow": "Движок",
     "features.engine.title": "Firefox 159 с патчами",
     "features.engine.desc":
       "Внутри используется сборка Firefox с патчами и нативным слоем отпечатков. Настройки профиля применяются при запуске, работа идёт в обычном окне браузера.",
     "features.engine.fact1": "Версия",
     "features.engine.fact1.value": "Firefox 159",
     "features.engine.fact2": "Платформа",
-    "features.engine.fact2.value": "Windows 10/11 · x64",
+    "features.engine.fact2.value": "Windows 10/11 x64",
     "features.engine.fact3": "Хранение",
     "features.engine.fact3.value": "На диске",
-    "features.honest.eyebrow": "ОГРАНИЧЕНИЯ",
-    "features.honest.title": "Что сборка не делает",
-    "features.honest.desc":
-      "Она не заменяет прокси и не гарантирует обход проверок.",
-    "features.honest.1":
-      "Только Windows. Сборка работает на Windows 10/11 x64.",
-    "features.honest.2":
-      "Без прокси профиль выходит в сеть с вашего IP. Прокси нужен для смены адреса.",
-    "features.honest.3":
-      "Отпечаток не гарантирует обход проверок. Часть сайтов всё равно замечает автоматизацию.",
-
     /* Скачать ---------------------------------------------------------- */
-    "download.eyebrow": "СКАЧАТЬ",
+    "download.eyebrow": "Скачать",
     "download.title": "MetasBrowser для Windows",
     "download.lead": "Portable-сборка для Windows 10/11 x64. Ранний доступ.",
     "download.card.title": "Portable-сборка",
@@ -171,11 +157,10 @@ window.METAS_I18N = {
     "download.requirements.title": "Что нужно",
     "download.req.1": "Windows 10 или 11, 64-бит",
     "download.req.2": "Python 3.11+ и компонент WebView2",
-    "download.req.3": "Интернет для первой загрузки движка",
     "download.install.title": "Запуск",
     "download.install.1": "Скачайте ZIP-архив и распакуйте его в папку.",
     "download.install.2":
-      "Перед первым запуском откройте setup-engine.cmd — он установит движок Firefox.",
+      "Перед первым запуском откройте setup-engine.cmd: он установит движок Firefox.",
     "download.install.3":
       "Запустите MetasBrowser.exe, создайте профиль и нажмите «Старт».",
     "download.help": "Не получается запустить?",
@@ -221,7 +206,7 @@ window.METAS_I18N = {
     "faq.prompt.cta": "Написать",
 
     /* Контакты --------------------------------------------------------- */
-    "contact.eyebrow": "КОНТАКТЫ",
+    "contact.eyebrow": "Контакты",
     "contact.title": "Напишите нам",
     "contact.lead":
       "Пишите в Telegram или на почту по запуску и профилям.",
@@ -242,22 +227,22 @@ window.METAS_I18N = {
 
   en: {
     /* Meta ------------------------------------------------------------- */
-    "meta.home.title": "MetasBrowser — anti-detect browser for Windows",
+    "meta.home.title": "MetasBrowser: anti-detect browser for Windows",
     "meta.home.desc":
       "Firefox profiles with separate cookies, cache and proxies. A Windows 10/11 x64 build.",
-    "meta.features.title": "Features — MetasBrowser",
+    "meta.features.title": "MetasBrowser: features",
     "meta.features.desc":
-      "Profiles, proxies, fingerprints and groups in MetasBrowser. Only what is in the build.",
+      "Profiles, proxies, fingerprints and groups in MetasBrowser.",
     "meta.download.title": "MetasBrowser Documentation",
     "meta.download.desc":
       "Setup, profiles, fingerprints, proxies and the local API of MetasBrowser.",
-    "meta.faq.title": "FAQ — MetasBrowser",
+    "meta.faq.title": "MetasBrowser: FAQ",
     "meta.faq.desc":
       "How profiles start, why a proxy is needed, and where data is stored.",
-    "meta.contact.title": "Contact — MetasBrowser",
+    "meta.contact.title": "MetasBrowser: contact",
     "meta.contact.desc":
       "Telegram t.me/metasbrowser and email metasbrowserbusiness@gmail.com.",
-    "meta.404.title": "Page not found — MetasBrowser",
+    "meta.404.title": "MetasBrowser: page not found",
     "meta.404.desc": "This page does not exist. Go back to the MetasBrowser home page.",
 
     /* Common ----------------------------------------------------------- */
@@ -281,15 +266,13 @@ window.METAS_I18N = {
     "cta.windows": "Download for Windows",
     "cta.how": "How it works",
     "cta.features": "Explore features",
-    "common.windows": "Windows 10 / 11 · x64",
-    "common.version": "Version 0.1.0",
-    "common.beta": "Beta",
+    "common.windows": "Windows 10 / 11 x64",
     "common.early": "Early access",
 
     /* Home ------------------------------------------------------------- */
-    "home.eyebrow": "ANTI-DETECT BROWSER FOR WINDOWS",
+    "home.eyebrow": "Anti-detect browser for Windows",
     "home.title":
-      "Every profile&nbsp;—<br /><em class=\"shine\">free</em>",
+      "Every profile<br /><em class=\"shine\">free</em>",
     "home.lead":
       "Create a profile, attach a proxy, press Start.",
     "home.visual.aria": "A diagram of profiles around a core",
@@ -332,7 +315,7 @@ window.METAS_I18N = {
     "home.mock.ready": "Stopped",
     "home.mock.footer.profiles": "5 profiles",
     "home.mock.footer.running": "3 running",
-    "home.how.eyebrow": "HOW IT WORKS",
+    "home.how.eyebrow": "How it works",
     "home.how.title": "How to start a profile",
     "home.step1.title": "Create a profile",
     "home.step1.desc":
@@ -350,10 +333,9 @@ window.METAS_I18N = {
     "cta.band.alt": "Explore features",
 
     /* Features --------------------------------------------------------- */
-    "features.eyebrow": "FEATURES",
+    "features.eyebrow": "Features",
     "features.title": "What MetasBrowser does",
-    "features.lead":
-      "Profiles, proxies, fingerprints and groups. Only what is in the build.",
+    "features.lead": "Profiles, proxies, fingerprints and groups.",
     "features.f1.title": "Profiles",
     "features.f1.desc":
       "Every profile has its own folder on disk. Cookies, cache and settings are not shared, even when several profiles run at once.",
@@ -372,28 +354,18 @@ window.METAS_I18N = {
     "features.f6.title": "Data on disk",
     "features.f6.desc":
       "Profiles and settings live in the app folder. No cloud account required.",
-    "features.engine.eyebrow": "ENGINE",
+    "features.engine.eyebrow": "Engine",
     "features.engine.title": "Firefox 159 with patches",
     "features.engine.desc":
       "Inside is a patched Firefox build with a native fingerprint layer. Profile settings are applied at launch; you work in a regular browser window.",
     "features.engine.fact1": "Version",
     "features.engine.fact1.value": "Firefox 159",
     "features.engine.fact2": "Platform",
-    "features.engine.fact2.value": "Windows 10/11 · x64",
+    "features.engine.fact2.value": "Windows 10/11 x64",
     "features.engine.fact3": "Storage",
     "features.engine.fact3.value": "On disk",
-    "features.honest.eyebrow": "LIMITS",
-    "features.honest.title": "What the build does not do",
-    "features.honest.desc":
-      "It does not replace a proxy or guarantee bypassing checks.",
-    "features.honest.1": "Windows only. The build runs on Windows 10/11 x64.",
-    "features.honest.2":
-      "Without a proxy, the profile uses your IP. A proxy is required to change the address.",
-    "features.honest.3":
-      "A fingerprint does not guarantee bypassing checks. Some sites still detect automation.",
-
     /* Download -------------------------------------------------------- */
-    "download.eyebrow": "DOWNLOAD",
+    "download.eyebrow": "Download",
     "download.title": "MetasBrowser for Windows",
     "download.lead": "Portable build for Windows 10/11 x64. Early access.",
     "download.card.title": "Portable build",
@@ -405,7 +377,6 @@ window.METAS_I18N = {
     "download.requirements.title": "Requirements",
     "download.req.1": "Windows 10 or 11, 64-bit",
     "download.req.2": "Python 3.11+ and WebView2 runtime",
-    "download.req.3": "Internet for the first engine download",
     "download.install.title": "Getting started",
     "download.install.1": "Download the ZIP archive and extract it to a folder.",
     "download.install.2":
@@ -455,7 +426,7 @@ window.METAS_I18N = {
     "faq.prompt.cta": "Contact",
 
     /* Contact --------------------------------------------------------- */
-    "contact.eyebrow": "CONTACT",
+    "contact.eyebrow": "Contact",
     "contact.title": "Write to us",
     "contact.lead":
       "Message us on Telegram or email about setup and profiles.",
