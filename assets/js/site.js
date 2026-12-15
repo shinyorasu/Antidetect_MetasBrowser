@@ -705,6 +705,57 @@
     show(0);
   }
 
+  function initNavSpy() {
+    if (page !== "home") {
+      return;
+    }
+
+    var links = $$('.nav-links a[href^="#"]');
+    var targets = links
+      .map(function (link) {
+        var id = link.getAttribute("href").slice(1);
+        var el = document.getElementById(id);
+        return el ? { id: id, el: el, link: link } : null;
+      })
+      .filter(Boolean);
+
+    if (!targets.length) {
+      return;
+    }
+
+    function update() {
+      var active = targets[0].id;
+      var line = window.scrollY + 140;
+      var bottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 4;
+
+      if (bottom) {
+        active = targets[targets.length - 1].id;
+      } else {
+        targets.forEach(function (target) {
+          var top = target.el.getBoundingClientRect().top + window.scrollY;
+          if (top <= line) {
+            active = target.id;
+          }
+        });
+      }
+
+      targets.forEach(function (target) {
+        if (target.id === active) {
+          target.link.setAttribute("aria-current", "page");
+        } else {
+          target.link.removeAttribute("aria-current");
+        }
+      });
+    }
+
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update, { passive: true });
+    window.addEventListener("hashchange", update);
+  }
+
   function initReveal() {
     var elements = $$(".reveal");
     if (!elements.length) {
@@ -751,6 +802,7 @@
     initLanguage();
     initMenu();
     initHeaderScroll();
+    initNavSpy();
     initFaq();
     initAppStage();
     initReveal();
