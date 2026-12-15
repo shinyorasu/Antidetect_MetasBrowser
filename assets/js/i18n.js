@@ -12,9 +12,9 @@ window.METAS_I18N = {
     "meta.features.title": "Возможности — MetasBrowser",
     "meta.features.desc":
       "Профили, прокси, отпечатки и группы в MetasBrowser. Только то, что есть в сборке.",
-    "meta.download.title": "Скачать — MetasBrowser",
+    "meta.download.title": "Документация MetasBrowser",
     "meta.download.desc":
-      "Сборка MetasBrowser для Windows 10 и 11 x64. Ранний доступ.",
+      "Установка, профили, отпечатки, прокси и локальный API MetasBrowser.",
     "meta.faq.title": "FAQ — MetasBrowser",
     "meta.faq.desc":
       "Как запускаются профили, зачем нужен прокси и где лежат данные.",
@@ -28,7 +28,7 @@ window.METAS_I18N = {
     "nav.aria": "Основная навигация",
     "nav.home": "Главная",
     "nav.features": "Возможности",
-    "nav.download": "Скачать",
+    "nav.download": "Документация",
     "nav.faq": "FAQ",
     "nav.contact": "Контакты",
     "nav.menu": "Открыть меню",
@@ -248,8 +248,9 @@ window.METAS_I18N = {
     "meta.features.title": "Features — MetasBrowser",
     "meta.features.desc":
       "Profiles, proxies, fingerprints and groups in MetasBrowser. Only what is in the build.",
-    "meta.download.title": "Download — MetasBrowser",
-    "meta.download.desc": "A MetasBrowser build for Windows 10/11 x64. Early access.",
+    "meta.download.title": "MetasBrowser Documentation",
+    "meta.download.desc":
+      "Setup, profiles, fingerprints, proxies and the local API of MetasBrowser.",
     "meta.faq.title": "FAQ — MetasBrowser",
     "meta.faq.desc":
       "How profiles start, why a proxy is needed, and where data is stored.",
@@ -263,7 +264,7 @@ window.METAS_I18N = {
     "nav.aria": "Main navigation",
     "nav.home": "Home",
     "nav.features": "Features",
-    "nav.download": "Download",
+    "nav.download": "Documentation",
     "nav.faq": "FAQ",
     "nav.contact": "Contact",
     "nav.menu": "Open menu",

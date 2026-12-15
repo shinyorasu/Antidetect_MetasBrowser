@@ -3,21 +3,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Скачать — MetasBrowser</title>
+    <title>Документация MetasBrowser</title>
     <meta
       name="description"
-      content="Сборка MetasBrowser для Windows 10 и 11 x64. Ранний доступ."
+      content="Установка, профили, отпечатки, прокси и локальный API MetasBrowser."
     />
     <meta name="theme-color" content="#09090b" />
     <meta name="color-scheme" content="dark" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Скачать — MetasBrowser" />
+    <meta property="og:title" content="Документация MetasBrowser" />
     <meta
       property="og:description"
-      content="Сборка MetasBrowser для Windows 10 и 11 x64. Ранний доступ."
+      content="Установка, профили, отпечатки, прокси и локальный API MetasBrowser."
     />
-    <meta property="og:image" content="assets/img/og.png?v=20261215-2" />
+    <meta property="og:image" content="assets/img/og.png?v=20261213-2" />
     <meta property="og:locale" content="ru_RU" />
     <meta property="og:locale:alternate" content="en_US" />
 
@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="assets/img/favicon.png" />
     <link rel="stylesheet" href="assets/fonts/inter/inter.css" />
     <link rel="stylesheet" href="assets/fonts/playfair/playfair.css" />
-    <link rel="stylesheet" href="assets/css/main.css?v=20261215-2" />
+    <link rel="stylesheet" href="assets/css/main.css?v=20261215-3" />
 
     <script>
       (function () {
@@ -53,14 +53,13 @@
       })();
     </script>
 
-    <script defer src="assets/js/config.js?v=20261215-2"></script>
-    <script defer src="assets/js/i18n.js?v=20261215-2"></script>
-    <script defer src="assets/js/site.js?v=20261215-2"></script>
+    <script defer src="assets/js/config.js?v=20261213-2"></script>
+    <script defer src="assets/js/i18n.js?v=20261215-3"></script>
+    <script defer src="assets/js/site.js?v=20261213-2"></script>
   </head>
 
   <body data-page="download">
     <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержимому</a>
-    <div class="glow" aria-hidden="true"></div>
 
     <header class="site-header">
       <div class="container nav">
@@ -77,7 +76,7 @@
         >
           <a href="index.html" data-i18n="nav.home">Главная</a>
           <a href="features.html" data-i18n="nav.features">Возможности</a>
-          <a href="download.html" aria-current="page" data-i18n="nav.download">Скачать</a>
+          <a href="download.html" aria-current="page" data-i18n="nav.download">Документация</a>
           <a href="faq.html" data-i18n="nav.faq">FAQ</a>
           <a href="contact.html" data-i18n="nav.contact">Контакты</a>
         </nav>
@@ -109,129 +108,559 @@
       </div>
     </header>
 
-    <main id="main">
-      <section class="page-hero page-hero-center">
-        <div class="container">
-          <p class="eyebrow" data-i18n="download.eyebrow">СКАЧАТЬ</p>
-          <h1 data-i18n="download.title">MetasBrowser для Windows</h1>
-          <p class="lead" data-i18n="download.lead">
-            Portable-сборка для Windows 10/11 x64. Ранний доступ.
-          </p>
-        </div>
-      </section>
+    <main id="main" class="docs-main">
+      <div class="container docs-layout">
+        <div class="docs-lang" data-doc-lang="ru">
+          <aside class="docs-toc" aria-label="Содержание">
+            <h2>Содержание</h2>
+            <nav>
+              <a href="#ru-install">Установка</a>
+              <a href="#ru-start">Начало работы</a>
+              <a href="#ru-profiles">Профили и отпечатки</a>
+              <a href="#ru-proxies">Прокси</a>
+              <a href="#ru-api">API</a>
+              <a href="#ru-data">Данные и ограничения</a>
+            </nav>
+          </aside>
 
-      <section class="section">
-        <div class="container">
-          <div class="download-card reveal">
-            <div class="badge-row">
-              <span class="badge" data-i18n="common.early">Ранний доступ</span>
-              <span class="badge" data-version>v0.1.0</span>
-            </div>
+          <article class="docs-content">
+            <h1>Документация MetasBrowser</h1>
+            <p class="docs-meta">Версия 0.1.0 · Windows 10 и 11 x64</p>
 
-            <svg class="win-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path
-                d="M3 4.6 11 3.5v7.8H3V4.6Zm9-1.3 9-1.3v9.3h-9V3.3ZM3 12.7h8v7.8l-8-1.1v-6.7Zm9 0h9v9.3l-9-1.3v-8Z"
-              />
-            </svg>
-
-            <h2 data-i18n="download.card.title">Portable-сборка</h2>
-            <p data-i18n="download.card.desc">ZIP-архив с приложением для Windows x64.</p>
-
-            <a
-              class="btn btn-large"
-              href="downloads/MetasBrowser-0.1.0-portable.zip"
-              download="MetasBrowser-0.1.0-portable.zip"
-              data-installer
-            >
-              <span data-installer-label data-i18n="download.cta.ready">Скачать MetasBrowser</span>
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path
-                  d="M12 3v12M7 10l5 5 5-5M5 21h14"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-            </a>
-
-            <p class="download-note" data-installer-note hidden data-i18n="download.pending">
-              Архив пока не опубликован. Напишите нам: вышлем сборку и поможем с
-              запуском.
-            </p>
-
-            <div class="download-meta">
-              <span data-i18n="common.windows">Windows 10 / 11 · x64</span>
-              <span data-version>v0.1.0</span>
-              <span data-i18n="common.beta">Бета</span>
-            </div>
-
-            <a
-              class="vt-badge"
-              href="https://www.virustotal.com/gui/home/upload"
-              target="_blank"
-              rel="noopener"
-              aria-label="Открыть VirusTotal"
-              data-i18n-aria="download.vt.aria"
-            >
-              <span class="vt-mark" aria-hidden="true"><span>VT</span><i></i></span>
-              <span class="vt-copy">
-                <span class="vt-kicker" data-i18n="download.vt.label">VirusTotal</span>
-                <strong data-i18n="download.vt.desc">Проверить файл перед запуском</strong>
-                <span class="vt-url">virustotal.com</span>
-              </span>
-              <span class="vt-action">
-                <span data-i18n="download.vt.action">Открыть</span>
-                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path
-                    d="M7 17 17 7M9 7h8v8"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
-              </span>
-            </a>
-          </div>
-
-          <div class="info-grid">
-            <div class="info-col reveal">
-              <h3 data-i18n="download.requirements.title">Что нужно</h3>
-              <ul class="req-list">
-                <li data-i18n="download.req.1">Windows 10 или 11, 64-бит</li>
-                <li data-i18n="download.req.2">
-                  Python 3.11+ и компонент WebView2
+            <section id="ru-install">
+              <h2>Установка</h2>
+              <p>
+                MetasBrowser работает на Windows 10 и 11 x64. Для запуска профилей нужны
+                Python 3.11 или новее, WebView2 Runtime и движок Firefox 159.
+              </p>
+              <ol>
+                <li>
+                  Скачайте
+                  <a
+                    href="downloads/MetasBrowser-0.1.0-portable.zip"
+                    download="MetasBrowser-0.1.0-portable.zip"
+                    >архив MetasBrowser 0.1.0</a
+                  >
+                  (ZIP) и распакуйте его в любую папку.
                 </li>
-                <li data-i18n="download.req.3">
-                  Интернет для первой загрузки движка
+                <li>Установите Python 3.11 или новее, если его ещё нет.</li>
+                <li>
+                  Запустите <code>setup-engine.cmd</code>. Скрипт создаст <code>.venv</code>,
+                  установит <code>invisible-playwright</code> и скачает движок Firefox.
+                  Загрузка занимает около 240 МБ, на диске нужно около 550 МБ.
                 </li>
-              </ul>
-            </div>
-
-            <div class="info-col reveal">
-              <h3 data-i18n="download.install.title">Запуск</h3>
-              <ol class="install-list">
-                <li data-i18n="download.install.1">
-                  Скачайте ZIP-архив и распакуйте его в папку.
-                </li>
-                <li data-i18n="download.install.2">
-                  Перед первым запуском откройте setup-engine.cmd — он установит движок Firefox.
-                </li>
-                <li data-i18n="download.install.3">
-                  Запустите MetasBrowser.exe, создайте профиль и нажмите «Старт».
-                </li>
+                <li>Запустите <code>MetasBrowser.exe</code>.</li>
               </ol>
-            </div>
-          </div>
+              <p>
+                WebView2 Runtime обычно уже установлен в Windows 11. Без движка приложение
+                открывает интерфейс, но не запускает профили. Для первой настройки нужен
+                интернет.
+              </p>
+            </section>
 
-          <p class="download-os-note">
-            <span data-i18n="download.help">Не получается запустить?</span>
-            <a class="link-underline" href="contact.html" data-i18n="download.help.cta"
-              >Напишите нам</a>
-          </p>
+            <section id="ru-start">
+              <h2>Начало работы</h2>
+              <ol>
+                <li>
+                  Нажмите «Новый профиль», укажите имя и при необходимости группу. Стартовый
+                  URL по умолчанию: <code>https://google.com</code>.
+                </li>
+                <li>
+                  Откройте вкладку «Сеть и прокси» и подключите новый прокси через MetasNode
+                  или выберите сохранённый. Профиль может работать и без прокси.
+                </li>
+                <li>Проверьте параметры на вкладке «Отпечаток».</li>
+                <li>
+                  Нажмите «Старт» в строке профиля. Браузер откроется на основном мониторе в
+                  тёмной теме с названием MetasBrowser.
+                </li>
+                <li>Нажмите «Стоп», чтобы закрыть браузер и освободить профиль.</li>
+              </ol>
+            </section>
+
+            <section id="ru-profiles">
+              <h2>Профили и отпечатки</h2>
+              <p>
+                У каждого профиля отдельная папка с cookies, кэшем, настройками, прокси и seed.
+                Настройки отпечатка применяются движком при запуске.
+              </p>
+              <div class="docs-table-wrap">
+                <table>
+                  <thead>
+                    <tr><th>Параметр</th><th>По умолчанию</th><th>Примечание</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Стартовый URL</td>
+                      <td><code>https://google.com</code></td>
+                      <td>Открывается после запуска.</td>
+                    </tr>
+                    <tr>
+                      <td>Экран</td>
+                      <td>1920x1080</td>
+                      <td>
+                        Список из 80+ разрешений с поиском. Для 1920x1080 DPR ограничен
+                        значением 1.75.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Процессор</td>
+                      <td>8 ядер</td>
+                      <td>Применяется в главном потоке и Web Worker.</td>
+                    </tr>
+                    <tr>
+                      <td>Память</td>
+                      <td>8 ГБ</td>
+                      <td>
+                        Хранится в профиле. Firefox не отдаёт
+                        <code>navigator.deviceMemory</code>.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Шрифты</td>
+                      <td>Системные шрифты Windows</td>
+                      <td>Можно выбрать набор вручную.</td>
+                    </tr>
+                    <tr>
+                      <td>Медиа</td>
+                      <td>Реальные устройства</td>
+                      <td>
+                        Вручную задаётся количество микрофонов, динамиков и камер: 0, 1, 2 или
+                        3.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>MAC и имя устройства</td>
+                      <td>Выключены</td>
+                      <td>Метаданные профиля, сайтам не видны.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <ul>
+                <li>
+                  <strong>Canvas.</strong> Режим «Шум» добавляет шум к
+                  <code>toDataURL</code>, <code>getImageData</code> и
+                  <code>readPixels</code>. Для одного seed хеши совпадают между запусками.
+                  Режим «Реальный» возвращает исходные пиксели.
+                </li>
+                <li>
+                  <strong>WebGL.</strong> Режим «Реальный» берёт GPU из seed. В режиме
+                  «Вручную» выбираются производитель и видеокарта из каталога реальных GPU.
+                  Firefox 159 сообщает сайтам не точную модель, а бакет вендора: NVIDIA GeForce
+                  GTX 980, Radeon R9 200 или Intel HD Graphics.
+                </li>
+                <li><strong>Аудио.</strong> Режим «Реальный» или «Шум».</li>
+                <li>
+                  <strong>WebRTC, timezone, locale.</strong> WebRTC можно отключить. В режиме
+                  «Авто» timezone и locale берутся из страны прокси.
+                </li>
+                <li>Папки создаются вручную. Папок по умолчанию нет.</li>
+              </ul>
+            </section>
+
+            <section id="ru-proxies">
+              <h2>Прокси</h2>
+              <p>
+                Новый прокси создаётся в форме «Новый прокси» на вкладке «Сеть и прокси». В
+                форме доступны API-ключ MetasNode, проверка баланса, шлюз, страна, регион,
+                город, ASN, тип сессии, протокол, ОС и UDP.
+              </p>
+              <ul>
+                <li>После успешной проверки API-ключа в поле появляется зелёная галочка.</li>
+                <li>Шлюзы MetasNode: Франция, США, Сингапур.</li>
+                <li>Протоколы: HTTP и SOCKS5. UDP работает только через SOCKS5.</li>
+                <li>
+                  Тип сессии: ротация или Sticky. Интервал Sticky задаётся в минутах или
+                  часах, по умолчанию 30 минут.
+                </li>
+                <li>
+                  ОС: «Любой», Windows или Android. Для Windows недоступны VG, AG, регион
+                  Berat County и город Allambres.
+                </li>
+                <li>Сохранённый прокси можно выбрать и проверить кнопкой «Проверить».</li>
+                <li>
+                  Чтобы сменить прокси у профиля, нажмите на ячейку прокси в таблице и выберите
+                  другой прокси или «Без прокси».
+                </li>
+                <li>Без прокси профиль использует сеть хоста и не является анонимным.</li>
+              </ul>
+            </section>
+
+            <section id="ru-api">
+              <h2>API</h2>
+              <p>
+                Локальный API работает по адресу <code>http://127.0.0.1:51500</code>.
+                Спецификация доступна по пути <code>/docs</code>. Если задан API-ключ,
+                передавайте его в заголовке <code>x-api-key</code>.
+              </p>
+              <div class="docs-table-wrap">
+                <table>
+                  <thead>
+                    <tr><th>Метод</th><th>Путь</th><th>Назначение</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>GET</td><td><code>/health</code></td><td>Статус сервиса</td></tr>
+                    <tr>
+                      <td>GET, POST</td>
+                      <td><code>/v1/profiles</code></td>
+                      <td>Список и создание профилей</td>
+                    </tr>
+                    <tr>
+                      <td>GET, PUT, DELETE</td>
+                      <td><code>/v1/profiles/{id}</code></td>
+                      <td>Чтение, изменение и удаление профиля</td>
+                    </tr>
+                    <tr>
+                      <td>POST</td>
+                      <td><code>/v1/profiles/{id}/open</code></td>
+                      <td>Запуск браузера</td>
+                    </tr>
+                    <tr>
+                      <td>POST</td>
+                      <td><code>/v1/profiles/{id}/close</code></td>
+                      <td>Остановка браузера</td>
+                    </tr>
+                    <tr>
+                      <td>GET</td>
+                      <td><code>/v1/profiles/{id}/status</code></td>
+                      <td>Статус профиля</td>
+                    </tr>
+                    <tr>
+                      <td>POST, GET, DELETE</td>
+                      <td><code>/v1/profiles/{id}/playwright</code></td>
+                      <td>Запуск, информация и остановка Playwright endpoint</td>
+                    </tr>
+                    <tr>
+                      <td>POST</td>
+                      <td><code>/v1/profiles/{id}/automation</code></td>
+                      <td>Выполнение шагов автоматизации</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>Пример создания профиля:</p>
+              <pre><code>POST http://127.0.0.1:51500/v1/profiles
+Content-Type: application/json
+
+{"name": "Demo"}</code></pre>
+            </section>
+
+            <section id="ru-data">
+              <h2>Данные и ограничения</h2>
+              <h3>Файлы</h3>
+              <pre><code>%APPDATA%\com.metasproxy.browser\
+  state.json
+  profiles\&lt;id&gt;\
+  launches\&lt;id&gt;.json
+  logs\&lt;id&gt;.log</code></pre>
+              <p>
+                В <code>state.json</code> хранятся профили, группы, прокси и настройки. Пароли
+                прокси записываются в файл открытым текстом.
+              </p>
+              <p>
+                Параметры движка задаются в настройках приложения: Python, Engine script,
+                Binary path, Launch timeout, порт и ключ API.
+              </p>
+              <h3>Ограничения</h3>
+              <ul>
+                <li>
+                  Поддерживаются только Windows 10 и 11 x64 и движок Firefox 159. Chromium не
+                  поддерживается.
+                </li>
+                <li>Firefox 159 сообщает сайтам бакет вендора вместо точной модели GPU.</li>
+                <li>
+                  <code>navigator.deviceMemory</code> в Firefox отсутствует. Поле «Память»
+                  хранится только в профиле.
+                </li>
+                <li>
+                  MAC-адрес и имя устройства являются метаданными профиля и недоступны сайтам.
+                </li>
+                <li>
+                  Playwright endpoint использует отпечаток, прокси, locale и шрифты, но не
+                  cookies, localStorage и расширения профиля.
+                </li>
+                <li>Движок отправляет анонимный счётчик запусков на GitHub.</li>
+              </ul>
+            </section>
+          </article>
         </div>
-      </section>
+
+        <div class="docs-lang" data-doc-lang="en">
+          <aside class="docs-toc" aria-label="Contents">
+            <h2>Contents</h2>
+            <nav>
+              <a href="#en-install">Installation</a>
+              <a href="#en-start">Getting started</a>
+              <a href="#en-profiles">Profiles and fingerprints</a>
+              <a href="#en-proxies">Proxies</a>
+              <a href="#en-api">API</a>
+              <a href="#en-data">Data and limits</a>
+            </nav>
+          </aside>
+
+          <article class="docs-content">
+            <h1>MetasBrowser Documentation</h1>
+            <p class="docs-meta">Version 0.1.0 · Windows 10 and 11 x64</p>
+
+            <section id="en-install">
+              <h2>Installation</h2>
+              <p>
+                MetasBrowser runs on Windows 10 and 11 x64. Profiles require Python 3.11 or
+                newer, WebView2 Runtime and the Firefox 159 engine.
+              </p>
+              <ol>
+                <li>
+                  Download
+                  <a
+                    href="downloads/MetasBrowser-0.1.0-portable.zip"
+                    download="MetasBrowser-0.1.0-portable.zip"
+                    >the MetasBrowser 0.1.0 archive</a
+                  >
+                  (ZIP) and unpack it into any folder.
+                </li>
+                <li>Install Python 3.11 or newer if it is not installed yet.</li>
+                <li>
+                  Run <code>setup-engine.cmd</code>. It creates <code>.venv</code>, installs
+                  <code>invisible-playwright</code> and downloads the Firefox engine. The
+                  download is about 240 MB and takes about 550 MB on disk.
+                </li>
+                <li>Run <code>MetasBrowser.exe</code>.</li>
+              </ol>
+              <p>
+                WebView2 Runtime is usually already installed on Windows 11. Without the engine
+                the app opens its interface but cannot launch profiles. The first setup needs an
+                internet connection.
+              </p>
+            </section>
+
+            <section id="en-start">
+              <h2>Getting started</h2>
+              <ol>
+                <li>
+                  Click New profile, enter a name and optionally a group. The default start URL
+                  is <code>https://google.com</code>.
+                </li>
+                <li>
+                  Open the Network and proxy tab and attach a new MetasNode proxy or choose a
+                  saved one. A profile can also run without a proxy.
+                </li>
+                <li>Check the settings on the Fingerprint tab.</li>
+                <li>
+                  Click Start in the profile row. The browser opens on the primary monitor with
+                  a dark theme and the title MetasBrowser.
+                </li>
+                <li>Click Stop to close the browser and release the profile.</li>
+              </ol>
+            </section>
+
+            <section id="en-profiles">
+              <h2>Profiles and fingerprints</h2>
+              <p>
+                Each profile has a separate folder with cookies, cache, settings, proxy and seed.
+                The engine applies fingerprint settings at launch.
+              </p>
+              <div class="docs-table-wrap">
+                <table>
+                  <thead>
+                    <tr><th>Setting</th><th>Default</th><th>Notes</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Start URL</td>
+                      <td><code>https://google.com</code></td>
+                      <td>Opens after launch.</td>
+                    </tr>
+                    <tr>
+                      <td>Screen</td>
+                      <td>1920x1080</td>
+                      <td>
+                        Searchable list of 80+ resolutions. For 1920x1080, DPR is capped at
+                        1.75.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>CPU</td>
+                      <td>8 cores</td>
+                      <td>Applied in the main thread and Web Workers.</td>
+                    </tr>
+                    <tr>
+                      <td>Memory</td>
+                      <td>8 GB</td>
+                      <td>
+                        Stored in the profile. Firefox does not expose
+                        <code>navigator.deviceMemory</code>.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>Fonts</td>
+                      <td>Windows system fonts</td>
+                      <td>A manual set can be selected.</td>
+                    </tr>
+                    <tr>
+                      <td>Media</td>
+                      <td>Real devices</td>
+                      <td>
+                        Manual mode sets microphones, speakers and cameras to 0, 1, 2 or 3.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>MAC and device name</td>
+                      <td>Off</td>
+                      <td>Profile metadata, not visible to sites.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <ul>
+                <li>
+                  <strong>Canvas.</strong> Noise mode adds noise to <code>toDataURL</code>,
+                  <code>getImageData</code> and <code>readPixels</code>. For one seed, hashes
+                  match across launches. Real mode returns the original pixels.
+                </li>
+                <li>
+                  <strong>WebGL.</strong> Real mode takes the GPU from the seed. Manual mode
+                  selects a vendor and a video card from a catalog of real GPUs. Firefox 159
+                  reports a vendor bucket to sites instead of the exact model: NVIDIA GeForce
+                  GTX 980, Radeon R9 200 or Intel HD Graphics.
+                </li>
+                <li><strong>Audio.</strong> Real or Noise mode.</li>
+                <li>
+                  <strong>WebRTC, timezone, locale.</strong> WebRTC can be disabled. In Auto
+                  mode, timezone and locale follow the proxy country.
+                </li>
+                <li>Folders are created manually. There are no default folders.</li>
+              </ul>
+            </section>
+
+            <section id="en-proxies">
+              <h2>Proxies</h2>
+              <p>
+                A new proxy is created in the New proxy form on the Network and proxy tab. The
+                form provides the MetasNode API key, balance check, gateway, country, region,
+                city, ASN, session type, protocol, OS and UDP.
+              </p>
+              <ul>
+                <li>After a successful API key check, a green check mark appears in the field.</li>
+                <li>MetasNode gateways: France, USA, Singapore.</li>
+                <li>Protocols: HTTP and SOCKS5. UDP is available over SOCKS5 only.</li>
+                <li>
+                  Session type: Rotation or Sticky. The Sticky interval is set in minutes or
+                  hours, 30 minutes by default.
+                </li>
+                <li>
+                  OS: Any, Windows or Android. For Windows, VG, AG, the Berat County region and
+                  the Allambres city are not available.
+                </li>
+                <li>A saved proxy can be selected and tested with the Check button.</li>
+                <li>
+                  To change a profile proxy, click the proxy cell in the table and choose another
+                  proxy or No proxy.
+                </li>
+                <li>Without a proxy, a profile uses the host network and is not anonymous.</li>
+              </ul>
+            </section>
+
+            <section id="en-api">
+              <h2>API</h2>
+              <p>
+                The local API listens on <code>http://127.0.0.1:51500</code>. Its specification
+                is available at <code>/docs</code>. If an API key is set, pass it in the
+                <code>x-api-key</code> header.
+              </p>
+              <div class="docs-table-wrap">
+                <table>
+                  <thead>
+                    <tr><th>Method</th><th>Path</th><th>Purpose</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>GET</td><td><code>/health</code></td><td>Service status</td></tr>
+                    <tr>
+                      <td>GET, POST</td>
+                      <td><code>/v1/profiles</code></td>
+                      <td>List and create profiles</td>
+                    </tr>
+                    <tr>
+                      <td>GET, PUT, DELETE</td>
+                      <td><code>/v1/profiles/{id}</code></td>
+                      <td>Read, update and delete a profile</td>
+                    </tr>
+                    <tr>
+                      <td>POST</td>
+                      <td><code>/v1/profiles/{id}/open</code></td>
+                      <td>Launch the browser</td>
+                    </tr>
+                    <tr>
+                      <td>POST</td>
+                      <td><code>/v1/profiles/{id}/close</code></td>
+                      <td>Stop the browser</td>
+                    </tr>
+                    <tr>
+                      <td>GET</td>
+                      <td><code>/v1/profiles/{id}/status</code></td>
+                      <td>Profile status</td>
+                    </tr>
+                    <tr>
+                      <td>POST, GET, DELETE</td>
+                      <td><code>/v1/profiles/{id}/playwright</code></td>
+                      <td>Start, inspect and stop the Playwright endpoint</td>
+                    </tr>
+                    <tr>
+                      <td>POST</td>
+                      <td><code>/v1/profiles/{id}/automation</code></td>
+                      <td>Run automation steps</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>Profile creation request:</p>
+              <pre><code>POST http://127.0.0.1:51500/v1/profiles
+Content-Type: application/json
+
+{"name": "Demo"}</code></pre>
+            </section>
+
+            <section id="en-data">
+              <h2>Data and limits</h2>
+              <h3>Files</h3>
+              <pre><code>%APPDATA%\com.metasproxy.browser\
+  state.json
+  profiles\&lt;id&gt;\
+  launches\&lt;id&gt;.json
+  logs\&lt;id&gt;.log</code></pre>
+              <p>
+                <code>state.json</code> stores profiles, groups, proxies and settings. Proxy
+                passwords are stored in plain text.
+              </p>
+              <p>
+                Engine settings are set in the app: Python, Engine script, Binary path, Launch
+                timeout, API port and API key.
+              </p>
+              <h3>Limits</h3>
+              <ul>
+                <li>
+                  Windows 10 and 11 x64 only, with the Firefox 159 engine. Chromium is not
+                  supported.
+                </li>
+                <li>Firefox 159 reports a vendor bucket to sites instead of the exact GPU model.</li>
+                <li>
+                  Firefox does not expose <code>navigator.deviceMemory</code>. The Memory field
+                  is stored only in the profile.
+                </li>
+                <li>
+                  The MAC address and device name are profile metadata and are not available to
+                  sites.
+                </li>
+                <li>
+                  The Playwright endpoint uses the fingerprint, proxy, locale and fonts, but not
+                  the profile cookies, localStorage or extensions.
+                </li>
+                <li>The engine sends an anonymous launch counter to GitHub.</li>
+              </ul>
+            </section>
+          </article>
+        </div>
+      </div>
     </main>
 
     <footer class="site-footer">
@@ -243,15 +672,14 @@
               <span>MetasBrowser</span>
             </a>
             <p data-i18n="footer.tagline">
-              Антидетект-браузер для Windows. Профили Firefox с отдельными данными и
-              прокси.
+              Антидетект-браузер для Windows. Профили Firefox с отдельными данными и прокси.
             </p>
           </div>
 
           <div class="footer-col">
             <h3 data-i18n="footer.product">Продукт</h3>
             <a href="features.html" data-i18n="nav.features">Возможности</a>
-            <a href="download.html" data-i18n="nav.download">Скачать</a>
+            <a href="download.html" data-i18n="nav.download">Документация</a>
             <a href="faq.html" data-i18n="nav.faq">FAQ</a>
           </div>
 
@@ -259,16 +687,14 @@
             <h3 data-i18n="footer.support">Поддержка</h3>
             <a href="contact.html" data-i18n="nav.contact">Контакты</a>
             <a href="contact.html" data-contact="telegram" data-i18n="footer.telegram"
-              >Telegram</a>
-            <a href="contact.html" data-contact="email" data-i18n="footer.email"
-              >Почта</a>
+              >Telegram</a
+            >
+            <a href="contact.html" data-contact="email" data-i18n="footer.email">Почта</a>
           </div>
         </div>
 
         <div class="footer-bottom">
-          <p>
-            © <span data-year>2026</span> MetasBrowser.
-          </p>
+          <p>© <span data-year>2026</span> MetasBrowser.</p>
 
           <div
             class="lang-switch"
