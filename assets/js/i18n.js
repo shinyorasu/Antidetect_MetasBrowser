@@ -8,7 +8,7 @@ window.METAS_I18N = {
     /* Метаданные ------------------------------------------------------- */
     "meta.home.title": "MetasBrowser: антидетект-браузер для Windows",
     "meta.home.desc":
-      "Профили Firefox с отдельными cookies, кэшем и прокси. Сборка для Windows 10 и 11 x64.",
+      "Профили Firefox со своими cookies, кэшем и прокси. Сборка для Windows 10 и 11 x64.",
     "meta.features.title": "MetasBrowser: возможности",
     "meta.features.desc":
       "Профили, прокси, отпечатки и группы в MetasBrowser.",
@@ -17,12 +17,13 @@ window.METAS_I18N = {
       "Установка, профили, отпечатки, прокси и локальный API MetasBrowser.",
     "meta.faq.title": "MetasBrowser: FAQ",
     "meta.faq.desc":
-      "Как запускаются профили, зачем нужен прокси и где лежат данные.",
+      "Ответы на частые вопросы о запуске, прокси и данных.",
     "meta.contact.title": "MetasBrowser: контакты",
     "meta.contact.desc":
       "Telegram t.me/metasbrowser и почта metasbrowserbusiness@gmail.com.",
     "meta.404.title": "MetasBrowser: страница не найдена",
-    "meta.404.desc": "Такой страницы нет. Вернитесь на главную MetasBrowser.",
+    "meta.404.desc":
+      "Возможно, ссылка устарела. Вернитесь на главную MetasBrowser.",
 
     /* Общее ------------------------------------------------------------ */
     "nav.aria": "Основная навигация",
@@ -34,9 +35,9 @@ window.METAS_I18N = {
     "nav.menu": "Открыть меню",
     "nav.menuClose": "Закрыть меню",
     "lang.aria": "Язык сайта",
-    skip: "Перейти к содержимому",
+    "skip": "Перейти к содержимому",
     "footer.tagline":
-      "Антидетект-браузер для Windows. Профили Firefox с отдельными данными и прокси.",
+      "Профили Firefox с отдельными cookies, прокси и отпечатками. Windows 10/11 x64.",
     "footer.product": "Продукт",
     "footer.support": "Поддержка",
     "footer.telegram": "Telegram",
@@ -50,18 +51,19 @@ window.METAS_I18N = {
     /* Главная ---------------------------------------------------------- */
     "home.eyebrow": "Антидетект-браузер для Windows",
     "home.title":
-      "Каждый профиль<br /><em class=\"shine\">бесплатный</em>",
+      "Профили<br /><em class=\"shine\">бесплатно</em>",
     "home.lead":
-      "Создайте профиль, привяжите прокси и нажмите «Старт».",
+      "Профиль хранит собственные cookies, кэш, прокси и отпечаток. Нажмите «Старт», и Firefox откроется с этими настройками.",
     "home.visual.aria": "Схема профилей вокруг ядра",
     "home.f1.title": "Профили",
-    "home.f1.desc": "У каждого профиля своя папка, cookies и кэш. Данные не общие.",
+    "home.f1.desc":
+      "Каждый профиль живёт в отдельной папке со своими cookies, кэшем и настройками, поэтому два окна не смешают данные.",
     "home.f2.title": "Автоматизация",
     "home.f2.desc":
-      "Записывает действия, сохраняет сценарий и привязывает к профилю. Запускается после старта.",
+      "Запишите последовательность действий один раз; дальше сценарий запускается сам сразу после старта профиля.",
     "home.f3.title": "Отпечатки",
     "home.f3.desc":
-      "Canvas, WebGL, WebGPU, аудио, локаль, таймзона. Значения выводятся из seed.",
+      "Canvas, WebGL, WebGPU, аудио, локаль и таймзона собираются из seed профиля. При следующих запусках с тем же seed набор остаётся прежним.",
     "home.stage.aria": "Окно приложения MetasBrowser",
     "home.stage.tabsAria": "Разделы приложения",
     "home.stage.profiles": "Профили",
@@ -74,8 +76,8 @@ window.METAS_I18N = {
     "home.stage.close": "Закрыть",
     "home.stage.prev": "Предыдущий раздел",
     "home.stage.next": "Следующий раздел",
-    "home.stage.hint": "Проведите по снимку, чтобы рассмотреть детали",
-    "home.check.1": "Папка профиля на диске",
+    "home.stage.hint": "Потяните снимок, чтобы рассмотреть детали",
+    "home.check.1": "Отдельная папка профиля на диске",
     "home.check.2": "Проверка прокси до запуска",
     "home.check.3": "Группы, теги, поиск и фильтры",
     "home.check.4": "Импорт и экспорт профилей в JSON",
@@ -97,51 +99,53 @@ window.METAS_I18N = {
     "home.how.title": "Как запустить профиль",
     "home.step1.title": "Создайте профиль",
     "home.step1.desc":
-      "Укажите имя, группу, экран и локаль. Отпечаток генерируется из seed.",
+      "Укажите имя, группу, экран и локаль: движок соберёт отпечаток из seed.",
     "home.step2.title": "Подключите прокси при необходимости",
     "home.step2.desc":
       "Приложение работает и без прокси. Если нужен другой IP, вставьте ссылку SOCKS5 или HTTP и проверьте задержку и страну.",
     "home.step3.title": "Нажмите «Старт»",
-    "home.step3.desc": "Откроется Firefox с данными выбранного профиля.",
+    "home.step3.desc": "Firefox откроется с данными выбранного профиля.",
 
     /* CTA-блок --------------------------------------------------------- */
     "cta.band.title": "Скачать MetasBrowser",
     "cta.band.desc":
-      "Сборка для Windows 10/11 x64.",
+      "Portable-сборка для Windows 10/11 x64.",
     "cta.band.button": "Скачать для Windows",
 
     /* Возможности ------------------------------------------------------ */
     "features.eyebrow": "Возможности",
     "features.title": "Что умеет MetasBrowser",
-    "features.lead": "Профили, прокси, отпечатки и группы.",
+    "features.lead":
+      "Сборка для Windows 10/11 x64 на движке Firefox 159. Вот что в ней есть.",
     "features.f1.title": "Профили",
     "features.f1.desc":
-      "У каждого профиля своя папка на диске. Cookies, кэш и настройки не общие, даже если запустить несколько профилей сразу.",
+      "Каждый профиль получает отдельную папку на диске, поэтому cookies, кэш и настройки остаются раздельными, даже если открыть несколько окон сразу.",
     "features.f2.title": "Прокси",
     "features.f2.desc":
-      "SOCKS5, HTTP и HTTPS. Прокси можно выбрать из пула или добавить ссылкой. До старта проверяются связь, задержка и выходной IP.",
+      "Прокси можно взять из пула или добавить ссылкой: подойдут SOCKS5, HTTP и HTTPS. До старта приложение проверяет связь, задержку и выходной IP.",
     "features.f3.title": "Отпечатки",
     "features.f3.desc":
-      "Canvas, WebGL, WebGPU, аудио, таймзона, локаль, экран и ядра CPU. Значения выводятся из seed и применяются движком при запуске.",
+      "Canvas, WebGL, WebGPU, аудио, экран, ядра CPU, локаль и таймзона берутся из seed профиля. Движок применяет их при каждом запуске.",
     "features.f4.title": "Группы и поиск",
     "features.f4.desc":
-      "Группы с цветами и описаниями, поиск по имени и тегам, фильтры по статусу.",
+      "Разложите профили по группам с цветом и описанием, а нужные ищите по имени или тегу и отбирайте по статусу.",
     "features.f5.title": "Импорт и экспорт",
     "features.f5.desc":
-      "Профили переносятся в JSON. Настройки и привязка к прокси сохраняются.",
+      "Экспортируйте профили в JSON и импортируйте на другой машине: настройки и привязка к прокси сохранятся.",
     "features.f6.title": "Данные на диске",
     "features.f6.desc":
-      "Профили и настройки лежат в папке приложения. Облачный аккаунт не нужен.",
+      "Облачный аккаунт не нужен: профили и настройки лежат в папке приложения на вашем диске.",
     "features.engine.eyebrow": "Движок",
-    "features.engine.title": "Firefox 159 с патчами",
+    "features.engine.title": "Пропатченный Firefox 159",
     "features.engine.desc":
-      "Внутри используется сборка Firefox с патчами и нативным слоем отпечатков. Настройки профиля применяются при запуске, работа идёт в обычном окне браузера.",
+      "Под интерфейсом работает пропатченный Firefox 159 с нативным слоем отпечатков. При запуске движок читает настройки профиля и открывает обычное окно браузера.",
     "features.engine.fact1": "Версия",
     "features.engine.fact1.value": "Firefox 159",
     "features.engine.fact2": "Платформа",
     "features.engine.fact2.value": "Windows 10/11 x64",
     "features.engine.fact3": "Хранение",
     "features.engine.fact3.value": "На диске",
+
     /* Скачать ---------------------------------------------------------- */
     "download.eyebrow": "Скачать",
     "download.title": "MetasBrowser для Windows",
@@ -171,34 +175,33 @@ window.METAS_I18N = {
     /* FAQ -------------------------------------------------------------- */
     "faq.eyebrow": "FAQ",
     "faq.title": "Частые вопросы",
-    "faq.lead":
-      "Как запускаются профили, зачем нужен прокси и где лежат данные.",
+    "faq.lead": "Что стоит знать до первого запуска.",
     "faq.q1": "Что такое MetasBrowser?",
     "faq.a1":
-      "Антидетект-браузер для Windows. Запускает отдельные профили Firefox: у каждого свои cookies, настройки, прокси и отпечаток.",
+      "Браузер для Windows, который запускает каждый профиль Firefox в отдельной папке. У профиля свои cookies, настройки, прокси и отпечаток.",
     "faq.q2": "Чем отличается от обычного Firefox?",
     "faq.a2":
-      "Обычный Firefox использует один профиль и один набор данных. В MetasBrowser каждый профиль хранится отдельно и может работать через свой прокси.",
+      "Обычный Firefox держит один набор данных и один прокси на окно. MetasBrowser запускает несколько профилей одновременно, и у каждого отдельная папка и свой выход в сеть.",
     "faq.q3": "Нужен ли прокси?",
     "faq.a3":
-      "Для смены IP нужен прокси. Без него профиль использует ваше соединение, и сайты видят ваш адрес. Приложение предупреждает об этом перед запуском.",
+      "Да, если хотите сменить IP. Без прокси профиль выходит через ваше соединение, и сайты видят реальный адрес; приложение предупреждает об этом до старта.",
     "faq.q4": "Сохраняются ли cookies и логины?",
     "faq.a4":
-      "Да. Они лежат в папке профиля и остаются после перезапуска приложения.",
+      "Да, cookies и логины остаются в папке профиля и переживают перезапуск приложения.",
     "faq.q5": "Можно запускать несколько профилей сразу?",
     "faq.a5":
-      "Да. Каждый профиль открывается в отдельном окне Firefox. Данные одного профиля не попадают в другой.",
+      "Да, каждый профиль открывается в собственном окне Firefox, и данные из одного окна не попадают в другое.",
     "faq.q6": "Какая Windows нужна?",
-    "faq.a6": "Windows 10 или 11, 64-бит.",
+    "faq.a6": "Windows 10 или 11 x64.",
     "faq.q7": "Можно перенести профили?",
     "faq.a7":
-      "Да, через экспорт и импорт JSON. Настройки и привязка к прокси сохраняются.",
+      "Да. Экспортируйте профили в JSON и импортируйте на другом компьютере: настройки и привязка к прокси сохранятся.",
     "faq.q8": "Где хранятся данные?",
     "faq.a8":
-      "Профили и настройки лежат на вашем диске. Облачный аккаунт не нужен. Для работы нужен интернет: движок и сайты, которые вы открываете.",
+      "На вашем диске, в папке приложения. Облачный аккаунт не нужен. Интернет понадобится, чтобы скачать движок при первой настройке и открывать сайты.",
     "faq.q9": "Как получить помощь?",
     "faq.a9":
-      "Напишите в Telegram или на почту. Ссылки есть на странице «Контакты».",
+      "Напишите в Telegram или на почту. Адреса есть на странице «Контакты».",
     "faq.prompt.title": "Остались вопросы?",
     "faq.prompt.text": "Напишите в Telegram или на почту.",
     "faq.prompt.cta": "Написать",
@@ -207,19 +210,22 @@ window.METAS_I18N = {
     "contact.eyebrow": "Контакты",
     "contact.title": "Напишите нам",
     "contact.lead":
-      "Пишите в Telegram или на почту по запуску и профилям.",
+      "Вопросы по запуску, профилям и прокси можно задать в Telegram или на почту.",
     "contact.telegram.title": "Telegram",
-    "contact.telegram.desc": "Следить за обновлениями.",
+    "contact.telegram.desc": "Обновления сборки и анонсы.",
     "contact.email.title": "Почта",
-    "contact.email.desc": "Для вопросов и сотрудничества.",
+    "contact.email.desc":
+      "Пишите по любым вопросам, в том числе про сотрудничество.",
     "contact.note.title": "Сначала FAQ",
-    "contact.note.text": "Там ответы про запуск, прокси и профили.",
+    "contact.note.text":
+      "В FAQ уже есть ответы про запуск, прокси и хранение данных.",
     "contact.note.cta": "Открыть FAQ",
 
     /* 404 -------------------------------------------------------------- */
     "notfound.eyebrow": "404",
     "notfound.title": "Страница не найдена",
-    "notfound.lead": "Такой страницы нет. Проверьте адрес или вернитесь на главную.",
+    "notfound.lead":
+      "Возможно, ссылка устарела. Проверьте адрес или вернитесь на главную.",
     "notfound.cta": "На главную",
   },
 
@@ -227,21 +233,22 @@ window.METAS_I18N = {
     /* Meta ------------------------------------------------------------- */
     "meta.home.title": "MetasBrowser: anti-detect browser for Windows",
     "meta.home.desc":
-      "Firefox profiles with separate cookies, cache and proxies. A Windows 10/11 x64 build.",
+      "Firefox profiles with their own cookies, cache and proxy. A Windows 10 and 11 x64 build.",
     "meta.features.title": "MetasBrowser: features",
     "meta.features.desc":
       "Profiles, proxies, fingerprints and groups in MetasBrowser.",
     "meta.download.title": "MetasBrowser Documentation",
     "meta.download.desc":
-      "Setup, profiles, fingerprints, proxies and the local API of MetasBrowser.",
+      "How to install MetasBrowser, run profiles, set up proxies and use the local API.",
     "meta.faq.title": "MetasBrowser: FAQ",
     "meta.faq.desc":
-      "How profiles start, why a proxy is needed, and where data is stored.",
+      "Answers to common questions about profiles, proxies and data.",
     "meta.contact.title": "MetasBrowser: contact",
     "meta.contact.desc":
       "Telegram t.me/metasbrowser and email metasbrowserbusiness@gmail.com.",
     "meta.404.title": "MetasBrowser: page not found",
-    "meta.404.desc": "This page does not exist. Go back to the MetasBrowser home page.",
+    "meta.404.desc":
+      "The link may be outdated. Head back to the MetasBrowser home page.",
 
     /* Common ----------------------------------------------------------- */
     "nav.aria": "Main navigation",
@@ -253,9 +260,9 @@ window.METAS_I18N = {
     "nav.menu": "Open menu",
     "nav.menuClose": "Close menu",
     "lang.aria": "Site language",
-    skip: "Skip to content",
+    "skip": "Skip to content",
     "footer.tagline":
-      "An anti-detect browser for Windows. Firefox profiles with separate data and proxies.",
+      "Firefox profiles with separate cookies, proxies and fingerprints. Windows 10/11 x64.",
     "footer.product": "Product",
     "footer.support": "Support",
     "footer.telegram": "Telegram",
@@ -269,18 +276,19 @@ window.METAS_I18N = {
     /* Home ------------------------------------------------------------- */
     "home.eyebrow": "Anti-detect browser for Windows",
     "home.title":
-      "Every profile<br /><em class=\"shine\">free</em>",
+      "Profiles are<br /><em class=\"shine\">free</em>",
     "home.lead":
-      "Create a profile, attach a proxy, press Start.",
+      "Each profile keeps its own cookies, cache, proxy and fingerprint. Press Start, and Firefox opens with those settings already in place.",
     "home.visual.aria": "A diagram of profiles around a core",
     "home.f1.title": "Profiles",
-    "home.f1.desc": "Every profile has its own folder, cookies and cache. Data is not shared.",
+    "home.f1.desc":
+      "Each profile lives in its own folder with separate cookies, cache and settings, so two windows never mix data.",
     "home.f2.title": "Automation",
     "home.f2.desc":
-      "Records actions, saves a scenario and attaches it to a profile. Runs after the profile starts.",
+      "Record a sequence of actions once; after that the scenario runs by itself as soon as the profile starts.",
     "home.f3.title": "Fingerprints",
     "home.f3.desc":
-      "Canvas, WebGL, WebGPU, audio, locale, timezone. Values are derived from a seed.",
+      "Canvas, WebGL, WebGPU, audio, locale and timezone come from the profile seed. Launch the same seed again and the values stay the same.",
     "home.stage.aria": "MetasBrowser app window",
     "home.stage.tabsAria": "App sections",
     "home.stage.profiles": "Profiles",
@@ -293,8 +301,8 @@ window.METAS_I18N = {
     "home.stage.close": "Close",
     "home.stage.prev": "Previous section",
     "home.stage.next": "Next section",
-    "home.stage.hint": "Swipe the screenshot to see the details",
-    "home.check.1": "Profile folder on disk",
+    "home.stage.hint": "Drag the screenshot to pan around",
+    "home.check.1": "A separate profile folder on disk",
     "home.check.2": "Proxy check before launch",
     "home.check.3": "Groups, tags, search and filters",
     "home.check.4": "JSON profile import and export",
@@ -316,7 +324,7 @@ window.METAS_I18N = {
     "home.how.title": "How to start a profile",
     "home.step1.title": "Create a profile",
     "home.step1.desc":
-      "Set a name, group, screen and locale. The fingerprint is generated from a seed.",
+      "Set the name, group, screen and locale; the engine builds the fingerprint from the seed.",
     "home.step2.title": "Attach a proxy if needed",
     "home.step2.desc":
       "The app works without a proxy too. To use a different IP, paste a SOCKS5 or HTTP link and check latency and country.",
@@ -325,42 +333,43 @@ window.METAS_I18N = {
 
     /* CTA band --------------------------------------------------------- */
     "cta.band.title": "Download MetasBrowser",
-    "cta.band.desc":
-      "Windows 10/11 x64 build.",
+    "cta.band.desc": "Portable build for Windows 10/11 x64.",
     "cta.band.button": "Download for Windows",
 
     /* Features --------------------------------------------------------- */
     "features.eyebrow": "Features",
     "features.title": "What MetasBrowser does",
-    "features.lead": "Profiles, proxies, fingerprints and groups.",
+    "features.lead":
+      "Runs on Windows 10/11 x64 with Firefox 159 inside. Here's what you get.",
     "features.f1.title": "Profiles",
     "features.f1.desc":
-      "Every profile has its own folder on disk. Cookies, cache and settings are not shared, even when several profiles run at once.",
+      "Each profile gets its own folder on disk, so cookies, cache and settings stay separate even when several windows run at once.",
     "features.f2.title": "Proxies",
     "features.f2.desc":
-      "SOCKS5, HTTP and HTTPS. Pick a proxy from the pool or add it by link. Connection, latency and exit IP are checked before launch.",
+      "Pick a proxy from the pool or paste a link: SOCKS5, HTTP and HTTPS work. Before launch the app checks the connection, latency and exit IP.",
     "features.f3.title": "Fingerprints",
     "features.f3.desc":
-      "Canvas, WebGL, WebGPU, audio, timezone, locale, screen and CPU cores. Values are derived from a seed and applied by the engine at launch.",
+      "Canvas, WebGL, WebGPU, audio, screen, CPU cores, locale and timezone come from the profile seed. The engine applies them on every launch.",
     "features.f4.title": "Groups and search",
     "features.f4.desc":
-      "Groups with colors and descriptions, search by name and tags, filters by status.",
+      "Sort profiles into groups with a color and description; find the right one by name or tag, or filter by status.",
     "features.f5.title": "Import and export",
     "features.f5.desc":
-      "Profiles move as JSON. Settings and proxy links are preserved.",
+      "Export profiles as JSON and import them on another machine; settings and proxy assignments stay intact.",
     "features.f6.title": "Data on disk",
     "features.f6.desc":
-      "Profiles and settings live in the app folder. No cloud account required.",
+      "No cloud account: profiles and settings stay in the app folder on your disk.",
     "features.engine.eyebrow": "Engine",
-    "features.engine.title": "Firefox 159 with patches",
+    "features.engine.title": "Patched Firefox 159",
     "features.engine.desc":
-      "Inside is a patched Firefox build with a native fingerprint layer. Profile settings are applied at launch; you work in a regular browser window.",
+      "Under the interface runs a patched Firefox 159 with a native fingerprint layer. On launch the engine reads the profile settings and opens a regular browser window.",
     "features.engine.fact1": "Version",
     "features.engine.fact1.value": "Firefox 159",
     "features.engine.fact2": "Platform",
     "features.engine.fact2.value": "Windows 10/11 x64",
     "features.engine.fact3": "Storage",
     "features.engine.fact3.value": "On disk",
+
     /* Download -------------------------------------------------------- */
     "download.eyebrow": "Download",
     "download.title": "MetasBrowser for Windows",
@@ -370,7 +379,7 @@ window.METAS_I18N = {
     "download.cta.pending": "Get the early build",
     "download.cta.ready": "Download MetasBrowser",
     "download.pending":
-      "The archive is not published yet. Write to us and we will send the build and help with setup.",
+      "The archive isn't published yet. Write to us and we'll send the build and help you set it up.",
     "download.requirements.title": "Requirements",
     "download.req.1": "Windows 10 or 11, 64-bit",
     "download.req.2": "Python 3.11+ and WebView2 runtime",
@@ -390,34 +399,33 @@ window.METAS_I18N = {
     /* FAQ ------------------------------------------------------------- */
     "faq.eyebrow": "FAQ",
     "faq.title": "Frequently asked questions",
-    "faq.lead":
-      "How profiles start, why a proxy is needed, and where data is stored.",
+    "faq.lead": "What to know before you start.",
     "faq.q1": "What is MetasBrowser?",
     "faq.a1":
-      "An anti-detect browser for Windows. It runs separate Firefox profiles, each with its own cookies, settings, proxy and fingerprint.",
+      "A Windows browser that runs every Firefox profile from its own folder. Each profile has its own cookies, settings, proxy and fingerprint.",
     "faq.q2": "How is it different from regular Firefox?",
     "faq.a2":
-      "Regular Firefox uses one profile and one set of data. In MetasBrowser each profile is stored separately and can use its own proxy.",
+      "Regular Firefox keeps one set of data and one proxy per window. MetasBrowser runs several profiles side by side, each with its own folder and network route.",
     "faq.q3": "Do I need a proxy?",
     "faq.a3":
-      "Yes, to change your IP. Without a proxy the profile uses your connection and sites see your address. The app warns you before launch.",
+      "Yes, if you need a different IP. Without a proxy the profile goes out through your connection and sites see your real address; the app warns you before launch.",
     "faq.q4": "Are cookies and logins saved?",
     "faq.a4":
-      "Yes. They are stored in the profile folder and remain after a restart.",
+      "Yes. Cookies and logins stay in the profile folder and survive an app restart.",
     "faq.q5": "Can I run several profiles at once?",
     "faq.a5":
-      "Yes. Each profile opens in its own Firefox window. Data from one profile does not get into another.",
+      "Yes. Each profile opens in its own Firefox window, and data from one doesn't leak into another.",
     "faq.q6": "Which Windows version do I need?",
-    "faq.a6": "64-bit Windows 10 or 11.",
+    "faq.a6": "Windows 10 or 11 x64.",
     "faq.q7": "Can I move profiles?",
     "faq.a7":
-      "Yes, with JSON export and import. Settings and proxy links are preserved.",
+      "Yes. Export the profiles to JSON and import them on another machine; settings and proxy assignments come with them.",
     "faq.q8": "Where is data stored?",
     "faq.a8":
-      "Profiles and settings are stored on your disk. No cloud account is required. You need internet for the engine and the sites you open.",
+      "On your disk, in the app folder. There's no cloud account. You'll need internet to download the engine during setup and to open sites.",
     "faq.q9": "How do I get help?",
     "faq.a9":
-      "Message us on Telegram or email. The links are on the contact page.",
+      "Message us on Telegram or email. The addresses are on the contact page.",
     "faq.prompt.title": "Still have questions?",
     "faq.prompt.text": "Message us on Telegram or email.",
     "faq.prompt.cta": "Contact",
@@ -426,19 +434,22 @@ window.METAS_I18N = {
     "contact.eyebrow": "Contact",
     "contact.title": "Write to us",
     "contact.lead":
-      "Message us on Telegram or email about setup and profiles.",
+      "Questions about setup, profiles or proxies? Find us on Telegram or email.",
     "contact.telegram.title": "Telegram",
-    "contact.telegram.desc": "Follow updates.",
+    "contact.telegram.desc": "Build updates and announcements.",
     "contact.email.title": "Email",
-    "contact.email.desc": "For questions and partnerships.",
+    "contact.email.desc":
+      "For any questions, including partnership offers.",
     "contact.note.title": "Start with the FAQ",
-    "contact.note.text": "It covers setup, proxies and profiles.",
+    "contact.note.text":
+      "The FAQ already covers setup, proxies and where data lives.",
     "contact.note.cta": "Open the FAQ",
 
     /* 404 ------------------------------------------------------------- */
     "notfound.eyebrow": "404",
     "notfound.title": "Page not found",
-    "notfound.lead": "This page does not exist. Check the address or go back home.",
+    "notfound.lead":
+      "The link may be outdated. Check the address or head back home.",
     "notfound.cta": "Back home",
   },
 };
