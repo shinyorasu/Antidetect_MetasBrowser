@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://shinyorasu.github.io/metasbrowser.github.io/sitemap.xml

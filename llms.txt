@@ -1,0 +1,19 @@
+# MetasBrowser
+
+> MetasBrowser is a Windows browser that runs each Firefox profile in its own folder with separate cookies, cache, proxy and fingerprint.
+
+## Main pages
+
+- [Home](https://shinyorasu.github.io/metasbrowser.github.io/): product overview, feature list and download link.
+- [Download](https://shinyorasu.github.io/metasbrowser.github.io/#download): `MetasBrowser.zip` for Windows.
+- [FAQ](https://shinyorasu.github.io/metasbrowser.github.io/faq.html): answers about profiles, proxies, cookies, data storage and moving profiles.
+- [Contacts](https://shinyorasu.github.io/metasbrowser.github.io/contact.html): Telegram `t.me/metasbrowser` and email `metasbrowserbusiness@gmail.com`.
+
+## Documentation
+
+- [Installation](https://shinyorasu.github.io/metasbrowser.github.io/download.html): Windows requirements, archive download and first launch with `setup-engine.cmd`.
+- [Getting started](https://shinyorasu.github.io/metasbrowser.github.io/docs-start.html): create a profile, check the fingerprint tab and start or stop the browser.
+- [Profiles and fingerprints](https://shinyorasu.github.io/metasbrowser.github.io/docs-profiles.html): defaults and fingerprint parameters including Canvas, WebGL, audio, WebRTC and screen.
+- [Proxies](https://shinyorasu.github.io/metasbrowser.github.io/docs-proxies.html): MetasNode API key, gateways, protocols, session types and proxy checks.
+- [API](https://shinyorasu.github.io/metasbrowser.github.io/docs-api.html): local API on `http://127.0.0.1:51500`, endpoints, Playwright and automation steps.
+- [Data and limits](https://shinyorasu.github.io/metasbrowser.github.io/docs-data.html): storage paths in `%APPDATA%`, engine settings and application limits.

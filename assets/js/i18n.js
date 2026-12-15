@@ -8,22 +8,37 @@ window.METAS_I18N = {
     /* Метаданные ------------------------------------------------------- */
     "meta.home.title": "MetasBrowser: антидетект-браузер для Windows",
     "meta.home.desc":
-      "Профили Firefox со своими cookies, кэшем и прокси.",
+      "Профили Firefox для Windows с отдельными cookies, кэшем, прокси и отпечатком. Скачайте MetasBrowser и запускайте окна одновременно.",
     "meta.features.title": "MetasBrowser: возможности",
     "meta.features.desc":
       "Профили, прокси, отпечатки и группы в MetasBrowser.",
-    "meta.download.title": "Документация MetasBrowser",
+    "meta.download.title": "Установка MetasBrowser для Windows",
     "meta.download.desc":
-      "Установка, профили, отпечатки, прокси и локальный API MetasBrowser.",
-    "meta.faq.title": "MetasBrowser: FAQ",
+      "Установка MetasBrowser на Windows: скачайте ZIP-архив, подготовьте Python 3.11 или новее, WebView2 Runtime и запустите setup-engine.cmd.",
+    "meta.docs-start.title": "MetasBrowser: начало работы и первый профиль",
+    "meta.docs-start.desc":
+      "Как начать работу с MetasBrowser: создайте профиль, проверьте вкладку «Отпечаток», нажмите «Старт» и управляйте браузером кнопкой «Стоп».",
+    "meta.docs-profiles.title": "Профили и отпечатки в MetasBrowser",
+    "meta.docs-profiles.desc":
+      "Профили и отпечатки MetasBrowser: параметры экрана, процессора, памяти, шрифтов, Canvas, WebGL, аудио и WebRTC, а также значения по умолчанию.",
+    "meta.docs-proxies.title": "Настройка прокси в MetasBrowser для Windows",
+    "meta.docs-proxies.desc":
+      "Настройка прокси в MetasBrowser: API-ключ MetasNode, проверка баланса, шлюзы, регион, ASN, протоколы HTTP и SOCKS5, ротация или Sticky-сессия.",
+    "meta.docs-api.title": "Локальный API MetasBrowser для автоматизации",
+    "meta.docs-api.desc":
+      "Локальный API MetasBrowser на http://127.0.0.1:51500: маршруты /health и /v1/profiles, запуск и остановка браузера, Playwright и автоматизация.",
+    "meta.docs-data.title": "Данные и ограничения MetasBrowser",
+    "meta.docs-data.desc":
+      "Где MetasBrowser хранит профили и настройки в %APPDATA%, какие параметры движка доступны и какие ограничения действуют при работе на Windows.",
+    "meta.faq.title": "MetasBrowser FAQ: профили, прокси и данные",
     "meta.faq.desc":
-      "Ответы на частые вопросы о запуске, прокси и данных.",
-    "meta.contact.title": "MetasBrowser: контакты",
+      "Ответы на вопросы о MetasBrowser: чем он отличается от Firefox, нужен ли прокси, сохраняются ли cookies, как перенести профили и где хранятся данные.",
+    "meta.contact.title": "Контакты MetasBrowser: Telegram и почта",
     "meta.contact.desc":
-      "Telegram t.me/metasbrowser и почта metasbrowserbusiness@gmail.com.",
+      "Свяжитесь с MetasBrowser в Telegram t.me/metasbrowser или по почте metasbrowserbusiness@gmail.com: вопросы о запуске, профилях, прокси и сотрудничестве.",
     "meta.404.title": "MetasBrowser: страница не найдена",
     "meta.404.desc":
-      "Возможно, ссылка устарела. Вернитесь на главную MetasBrowser.",
+      "Страница не найдена: возможно, ссылка устарела. Проверьте адрес или вернитесь на главную страницу MetasBrowser, чтобы скачать приложение и открыть документацию.",
 
     /* Общее ------------------------------------------------------------ */
     "nav.aria": "Основная навигация",
@@ -214,22 +229,37 @@ window.METAS_I18N = {
     /* Meta ------------------------------------------------------------- */
     "meta.home.title": "MetasBrowser: anti-detect browser for Windows",
     "meta.home.desc":
-      "Firefox profiles with their own cookies, cache and proxy.",
+      "Firefox profiles for Windows with separate cookies, cache, proxies and fingerprints. Download MetasBrowser and run several browser windows side by side.",
     "meta.features.title": "MetasBrowser: features",
     "meta.features.desc":
       "Profiles, proxies, fingerprints and groups in MetasBrowser.",
-    "meta.download.title": "MetasBrowser Documentation",
+    "meta.download.title": "Install MetasBrowser for Windows",
     "meta.download.desc":
-      "How to install MetasBrowser, run profiles, set up proxies and use the local API.",
-    "meta.faq.title": "MetasBrowser: FAQ",
+      "How to install MetasBrowser on Windows: download the ZIP archive, prepare Python 3.11 or newer and WebView2 Runtime, then run setup-engine.cmd.",
+    "meta.docs-start.title": "MetasBrowser: getting started and first profile",
+    "meta.docs-start.desc":
+      "Getting started with MetasBrowser: create a profile, check the Fingerprint tab, click Start to open Firefox and use Stop to close the browser.",
+    "meta.docs-profiles.title": "Profiles and fingerprints in MetasBrowser",
+    "meta.docs-profiles.desc":
+      "MetasBrowser profiles and fingerprints: screen, CPU, memory, fonts, Canvas, WebGL, audio and WebRTC settings, plus the defaults stored in each profile folder.",
+    "meta.docs-proxies.title": "Proxy setup in MetasBrowser for Windows",
+    "meta.docs-proxies.desc":
+      "Proxy setup in MetasBrowser: MetasNode API key and balance check, gateways, country, ASN, HTTP and SOCKS5 protocols, plus rotation or Sticky sessions.",
+    "meta.docs-api.title": "MetasBrowser local API for browser automation",
+    "meta.docs-api.desc":
+      "MetasBrowser local API on http://127.0.0.1:51500: /health and /v1/profiles endpoints, browser launch and stop, Playwright and automation steps with x-api-key.",
+    "meta.docs-data.title": "MetasBrowser data storage and app limits",
+    "meta.docs-data.desc":
+      "Where MetasBrowser stores profiles and settings under %APPDATA%, which engine settings you can change and the limits that apply when running on Windows.",
+    "meta.faq.title": "MetasBrowser FAQ: profiles, proxies and data",
     "meta.faq.desc":
-      "Answers to common questions about profiles, proxies and data.",
-    "meta.contact.title": "MetasBrowser: contact",
+      "Answers about MetasBrowser: how it differs from Firefox, whether you need a proxy, how cookies are saved, how to move profiles and where data is stored.",
+    "meta.contact.title": "Contact MetasBrowser: Telegram and email",
     "meta.contact.desc":
-      "Telegram t.me/metasbrowser and email metasbrowserbusiness@gmail.com.",
-    "meta.404.title": "MetasBrowser: page not found",
+      "Reach MetasBrowser on Telegram at t.me/metasbrowser or by email at metasbrowserbusiness@gmail.com for questions about setup, profiles, proxies or partnership.",
+    "meta.404.title": "MetasBrowser: page not found (404)",
     "meta.404.desc":
-      "The link may be outdated. Head back to the MetasBrowser home page.",
+      "Page not found: the link may be outdated. Check the address or head back to the MetasBrowser home page to download the app and open the documentation.",
 
     /* Common ----------------------------------------------------------- */
     "nav.aria": "Main navigation",

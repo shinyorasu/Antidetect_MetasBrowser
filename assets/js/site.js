@@ -158,6 +158,10 @@
       if (src && img.getAttribute("src") !== src) {
         img.setAttribute("src", src);
       }
+      var label = lookup("home.stage." + img.getAttribute("data-app-shot"), lang);
+      if (label !== null) {
+        img.alt = label + ": MetasBrowser";
+      }
     });
 
     $$("[data-i18n]").forEach(function (el) {
@@ -195,6 +199,10 @@
       if (ogTitle) {
         ogTitle.setAttribute("content", title);
       }
+      var twitterTitle = $('meta[name="twitter:title"]');
+      if (twitterTitle) {
+        twitterTitle.setAttribute("content", title);
+      }
     }
 
     var description = lookup("meta." + page + ".desc");
@@ -205,6 +213,10 @@
     var ogDescription = $('meta[property="og:description"]');
     if (description !== null && ogDescription) {
       ogDescription.setAttribute("content", description);
+    }
+    var twitterDescription = $('meta[name="twitter:description"]');
+    if (description !== null && twitterDescription) {
+      twitterDescription.setAttribute("content", description);
     }
 
     var ogLocale = $('meta[property="og:locale"]');
