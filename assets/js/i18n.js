@@ -168,7 +168,6 @@ window.METAS_I18N = {
 
     /* FAQ -------------------------------------------------------------- */
     "faq.title": "Частые вопросы",
-    "faq.lead": "Что стоит знать до первого запуска.",
     "faq.q1": "Что такое MetasBrowser?",
     "faq.a1":
       "Браузер для Windows, который запускает каждый профиль Firefox в отдельной папке. У профиля свои cookies, настройки, прокси и отпечаток.",
@@ -382,7 +381,6 @@ window.METAS_I18N = {
 
     /* FAQ ------------------------------------------------------------- */
     "faq.title": "Frequently asked questions",
-    "faq.lead": "What to know before you start.",
     "faq.q1": "What is MetasBrowser?",
     "faq.a1":
       "A Windows browser that runs every Firefox profile from its own folder. Each profile has its own cookies, settings, proxy and fingerprint.",
