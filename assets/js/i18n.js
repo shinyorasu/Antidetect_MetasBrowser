@@ -132,13 +132,6 @@ window.METAS_I18N = {
     "features.f6.title": "Данные на диске",
     "features.f6.desc":
       "Облачный аккаунт не нужен: профили и настройки лежат в папке приложения на вашем диске.",
-    "features.engine.title": "Пропатченный Firefox 159",
-    "features.engine.desc":
-      "Под интерфейсом работает пропатченный Firefox 159 с нативным слоем отпечатков. При запуске движок читает настройки профиля и открывает обычное окно браузера.",
-    "features.engine.fact1": "Версия",
-    "features.engine.fact1.value": "Firefox 159",
-    "features.engine.fact2": "Платформа",
-    "features.engine.fact2.value": "Windows 10/11 x64",
 
     /* Скачать ---------------------------------------------------------- */
     "download.eyebrow": "Скачать",
@@ -345,13 +338,6 @@ window.METAS_I18N = {
     "features.f6.title": "Data on disk",
     "features.f6.desc":
       "No cloud account: profiles and settings stay in the app folder on your disk.",
-    "features.engine.title": "Patched Firefox 159",
-    "features.engine.desc":
-      "Under the interface runs a patched Firefox 159 with a native fingerprint layer. On launch the engine reads the profile settings and opens a regular browser window.",
-    "features.engine.fact1": "Version",
-    "features.engine.fact1.value": "Firefox 159",
-    "features.engine.fact2": "Platform",
-    "features.engine.fact2.value": "Windows 10/11 x64",
 
     /* Download -------------------------------------------------------- */
     "download.eyebrow": "Download",
