@@ -1,18 +1,235 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-lang="ru">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>MetasBrowser</title>
-    <meta http-equiv="refresh" content="0; url=index.html#faq" />
-    <link rel="canonical" href="index.html#faq" />
+    <title>MetasBrowser: FAQ</title>
+    <meta
+      name="description"
+      content="Ответы на частые вопросы о запуске, прокси и данных."
+    />
+    <meta name="theme-color" content="#09090b" />
+    <meta name="color-scheme" content="dark" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="MetasBrowser: FAQ" />
+    <meta
+      property="og:description"
+      content="Ответы на частые вопросы о запуске, прокси и данных."
+    />
+    <meta property="og:image" content="assets/img/og.png?v=20261215-20" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <link rel="icon" href="assets/img/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/img/favicon.png" />
+    <link rel="stylesheet" href="assets/fonts/inter/inter.css" />
+    <link rel="stylesheet" href="assets/fonts/playfair/playfair.css" />
+    <link rel="stylesheet" href="assets/css/main.css?v=20261215-20" />
+
     <script>
-      location.replace("index.html" + location.search + "#faq");
+      (function () {
+        var root = document.documentElement;
+        root.classList.add("js");
+        try {
+          var query = new URLSearchParams(location.search).get("lang");
+          var saved = localStorage.getItem("metas.lang");
+          var lang = query || saved;
+          if (lang !== "ru" && lang !== "en") {
+            lang =
+              (navigator.language || "ru").toLowerCase().indexOf("ru") === 0
+                ? "ru"
+                : "en";
+          }
+          root.lang = lang;
+          root.setAttribute("data-lang", lang);
+          if (lang === "en") {
+            root.classList.add("i18n-loading");
+          }
+          setTimeout(function () {
+            root.classList.remove("i18n-loading");
+          }, 1600);
+        } catch (error) {}
+      })();
     </script>
+
+    <script defer src="assets/js/config.js?v=20261215-20"></script>
+    <script defer src="assets/js/i18n.js?v=20261215-20"></script>
+    <script defer src="assets/js/site.js?v=20261215-20"></script>
   </head>
-  <body>
-    <p>
-      <a href="index.html#faq">Перейти к разделу FAQ</a>
-    </p>
+
+  <body data-page="faq">
+    <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержимому</a>
+
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="index.html" aria-label="MetasBrowser">
+          <img src="assets/img/logo.png" alt="" width="30" height="30" />
+          <span>MetasBrowser</span>
+        </a>
+
+        <nav
+          class="nav-links"
+          id="site-nav"
+          aria-label="Основная навигация"
+          data-i18n-aria="nav.aria"
+        >
+          <a href="index.html#home" data-i18n="nav.home">Главная</a>
+          <a href="index.html#features" data-i18n="nav.features">Возможности</a>
+          <a href="index.html#download" data-i18n="nav.download">Скачать</a>
+          <a href="faq.html" aria-current="page" data-i18n="nav.faq">FAQ</a>
+          <a href="download.html" data-i18n="nav.docs">Документация</a>
+          <a href="contact.html" data-i18n="nav.contact">Контакты</a>
+        </nav>
+
+        <div class="nav-actions">
+          <div
+            class="lang-switch"
+            role="group"
+            aria-label="Язык сайта"
+            data-i18n-aria="lang.aria"
+          >
+            <button type="button" data-lang-btn="ru" aria-pressed="true">RU</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+          </div>
+
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-nav"
+            aria-label="Открыть меню"
+            data-i18n-aria="nav.menu"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero page-hero-center">
+        <div class="container">
+          <h1 data-i18n="faq.title">Частые вопросы</h1>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="faq-list">
+            <details class="reveal" name="faq">
+              <summary data-i18n="faq.q1">Что такое MetasBrowser?</summary>
+              <div class="faq-answer">
+                <p data-i18n="faq.a1">Браузер для Windows, который запускает каждый профиль Firefox в отдельной папке. У профиля свои cookies, настройки, прокси и отпечаток.</p>
+              </div>
+            </details>
+
+            <details class="reveal" name="faq">
+              <summary data-i18n="faq.q2">Чем отличается от обычного Firefox?</summary>
+              <div class="faq-answer">
+                <p data-i18n="faq.a2">Обычный Firefox держит один набор данных и один прокси на окно. MetasBrowser запускает несколько профилей одновременно, и у каждого отдельная папка и свой выход в сеть.</p>
+              </div>
+            </details>
+
+            <details class="reveal" name="faq">
+              <summary data-i18n="faq.q3">Нужен ли прокси?</summary>
+              <div class="faq-answer">
+                <p data-i18n="faq.a3">Да, если хотите сменить IP. Без прокси профиль выходит через ваше соединение, и сайты видят реальный адрес; приложение предупреждает об этом до старта.</p>
+              </div>
+            </details>
+
+            <details class="reveal" name="faq">
+              <summary data-i18n="faq.q4">Сохраняются ли cookies и логины?</summary>
+              <div class="faq-answer">
+                <p data-i18n="faq.a4">Да, cookies и логины остаются в папке профиля и переживают перезапуск приложения.</p>
+              </div>
+            </details>
+
+            <details class="reveal" name="faq">
+              <summary data-i18n="faq.q5">Можно запускать несколько профилей сразу?</summary>
+              <div class="faq-answer">
+                <p data-i18n="faq.a5">Да, каждый профиль открывается в собственном окне Firefox, и данные из одного окна не попадают в другое.</p>
+              </div>
+            </details>
+
+            <details class="reveal" name="faq">
+              <summary data-i18n="faq.q6">Какая Windows нужна?</summary>
+              <div class="faq-answer">
+                <p data-i18n="faq.a6">Windows 10 или 11 x64.</p>
+              </div>
+            </details>
+
+            <details class="reveal" name="faq">
+              <summary data-i18n="faq.q7">Можно перенести профили?</summary>
+              <div class="faq-answer">
+                <p data-i18n="faq.a7">Да. Экспортируйте профили в JSON и импортируйте на другом компьютере: настройки и привязка к прокси сохранятся.</p>
+              </div>
+            </details>
+
+            <details class="reveal" name="faq">
+              <summary data-i18n="faq.q8">Где хранятся данные?</summary>
+              <div class="faq-answer">
+                <p data-i18n="faq.a8">На вашем диске, в папке приложения. Облачный аккаунт не нужен. Интернет понадобится, чтобы скачать движок при первой настройке и открывать сайты.</p>
+              </div>
+            </details>
+
+            <details class="reveal" name="faq">
+              <summary data-i18n="faq.q9">Как получить помощь?</summary>
+              <div class="faq-answer">
+                <p data-i18n="faq.a9">Напишите в Telegram или на почту. Адреса есть на странице «Контакты».</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="index.html" aria-label="MetasBrowser">
+              <img src="assets/img/logo.png" alt="" width="30" height="30" />
+              <span>MetasBrowser</span>
+            </a>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="footer.product">Продукт</h3>
+            <a href="index.html#features" data-i18n="nav.features">Возможности</a>
+            <a href="download.html" data-i18n="nav.docs">Документация</a>
+            <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="footer.support">Поддержка</h3>
+            <a href="contact.html" data-i18n="nav.contact">Контакты</a>
+            <a href="contact.html" data-contact="telegram" data-i18n="footer.telegram"
+              >Telegram</a>
+            <a href="contact.html" data-contact="email" data-i18n="footer.email"
+              >Почта</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            © <span data-year>2026</span> MetasBrowser.
+          </p>
+
+          <div
+            class="lang-switch"
+            role="group"
+            aria-label="Язык сайта"
+            data-i18n-aria="lang.aria"
+          >
+            <button type="button" data-lang-btn="ru" aria-pressed="true">RU</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
