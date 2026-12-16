@@ -1790,13 +1790,14 @@ body.lightbox-open {
 
 .feature-index {
   display: block;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
   color: var(--accent-text);
-  font-family: "Manrope", var(--sans);
-  font-size: 10.5px;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.16em;
+  font-family: var(--serif);
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
 }
 
 .feature-block h2,
