@@ -479,6 +479,31 @@ main,
   font-size: 17px;
 }
 
+.btn-download {
+  text-align: left;
+}
+
+.btn-label {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.btn-title {
+  display: block;
+}
+
+.btn-meta {
+  display: block;
+  color: rgba(255, 255, 255, 0.78);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+}
+
 .btn-ghost {
   background-color: transparent;
   color: var(--accent-text);
