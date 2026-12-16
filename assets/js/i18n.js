@@ -73,11 +73,8 @@ window.METAS_I18N = {
     "common.early": "Ранний доступ",
 
     /* Главная ---------------------------------------------------------- */
-    "home.eyebrow": "Антидетект-браузер для Windows",
     "home.title":
-      "Профили<br /><em class=\"shine\">бесплатно</em>",
-    "home.lead":
-      "Профиль хранит собственные cookies, кэш, прокси и отпечаток. Нажмите «Старт», и Firefox откроется с этими настройками.",
+      "Антидетект<br /><em class=\"shine\">бесплатный</em> браузер",
     "home.visual.aria": "Схема профилей вокруг ядра",
     "home.f1.title": "Профили",
     "home.f1.desc":
@@ -95,8 +92,6 @@ window.METAS_I18N = {
     "home.stage.proxies": "Прокси",
     "home.stage.extensions": "Расширения",
     "home.stage.settings": "Настройки",
-    "home.stage.zoom": "Увеличить",
-    "home.stage.zoomAria": "Открыть окно приложения на весь экран",
     "home.stage.close": "Закрыть",
     "home.stage.prev": "Предыдущий раздел",
     "home.stage.next": "Следующий раздел",
@@ -274,11 +269,8 @@ window.METAS_I18N = {
     "common.early": "Early access",
 
     /* Home ------------------------------------------------------------- */
-    "home.eyebrow": "Anti-detect browser for Windows",
     "home.title":
-      "Profiles are<br /><em class=\"shine\">free</em>",
-    "home.lead":
-      "Each profile keeps its own cookies, cache, proxy and fingerprint. Press Start, and Firefox opens with those settings already in place.",
+      "Anti-detect<br /><em class=\"shine\">free</em> browser",
     "home.visual.aria": "A diagram of profiles around a core",
     "home.f1.title": "Profiles",
     "home.f1.desc":
@@ -296,8 +288,6 @@ window.METAS_I18N = {
     "home.stage.proxies": "Proxies",
     "home.stage.extensions": "Extensions",
     "home.stage.settings": "Settings",
-    "home.stage.zoom": "Enlarge",
-    "home.stage.zoomAria": "Open the app window full screen",
     "home.stage.close": "Close",
     "home.stage.prev": "Previous section",
     "home.stage.next": "Next section",
