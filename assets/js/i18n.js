@@ -50,6 +50,8 @@ window.METAS_I18N = {
     "nav.menu": "Открыть меню",
     "nav.menuClose": "Закрыть меню",
     "lang.aria": "Язык сайта",
+    "theme.toDark": "Включить тёмную тему",
+    "theme.toLight": "Включить светлую тему",
     "skip": "Перейти к содержимому",
     "footer.desc":
       "Профили Firefox для Windows: свои cookies, кэш, прокси и отпечаток.",
@@ -249,6 +251,8 @@ window.METAS_I18N = {
     "nav.menu": "Open menu",
     "nav.menuClose": "Close menu",
     "lang.aria": "Site language",
+    "theme.toDark": "Switch to dark theme",
+    "theme.toLight": "Switch to light theme",
     "skip": "Skip to content",
     "footer.desc":
       "Firefox profiles for Windows with separate cookies, cache, proxies and fingerprints.",

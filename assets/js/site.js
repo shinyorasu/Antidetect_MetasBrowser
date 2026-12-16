@@ -11,6 +11,7 @@
   var SUPPORTED = ["ru", "en"];
   var page = document.body.getAttribute("data-page") || "home";
   var current = "ru";
+  var currentTheme = "light";
   var root = document.documentElement;
 
   function $(selector, scope) {
@@ -38,6 +39,53 @@
   function t(key) {
     var value = lookup(key);
     return value === null ? key : value;
+  }
+
+  function updateThemeControls() {
+    var label = lookup(
+      currentTheme === "dark" ? "theme.toLight" : "theme.toDark"
+    );
+    if (label === null) {
+      label = currentTheme === "dark" ? "Switch to light theme" : "Switch to dark theme";
+    }
+    $$("[data-theme-toggle]").forEach(function (button) {
+      button.setAttribute("aria-label", label);
+      button.setAttribute("title", label);
+    });
+  }
+
+  function applyTheme(theme) {
+    currentTheme = theme === "dark" ? "dark" : "light";
+    root.setAttribute("data-theme", currentTheme);
+    root.style.colorScheme = currentTheme;
+    var meta = $('meta[name="theme-color"]');
+    if (meta) {
+      meta.setAttribute("content", currentTheme === "dark" ? "#09090b" : "#f7f8fa");
+    }
+    try {
+      localStorage.setItem("metas.theme", currentTheme);
+    } catch (error) {
+      /* ignore */
+    }
+    updateThemeControls();
+  }
+
+  function initTheme() {
+    var saved = "light";
+    try {
+      var value = localStorage.getItem("metas.theme");
+      if (value === "dark" || value === "light") {
+        saved = value;
+      }
+    } catch (error) {
+      /* storage can be blocked */
+    }
+    applyTheme(saved);
+    $$("[data-theme-toggle]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        applyTheme(currentTheme === "dark" ? "light" : "dark");
+      });
+    });
   }
 
   function detectLang() {
@@ -245,6 +293,7 @@
 
     setMenuLabel();
     saveLang(lang);
+    updateThemeControls();
     root.classList.remove("i18n-loading");
   }
 
@@ -570,64 +619,6 @@
       });
     }
 
-    function initStageParallax() {
-      var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      var fine = window.matchMedia("(pointer: fine)").matches;
-      if (reduced || !fine) {
-        return;
-      }
-
-      var tx = 0;
-      var ty = 0;
-      var cx = 0;
-      var cy = 0;
-      var raf = 0;
-
-      function frame() {
-        cx += (tx - cx) * 0.1;
-        cy += (ty - cy) * 0.1;
-        stage.style.setProperty("--tilt-y", (cx * 2.2).toFixed(2) + "deg");
-        stage.style.setProperty("--tilt-x", (-cy * 1.6).toFixed(2) + "deg");
-        if (Math.abs(tx - cx) > 0.01 || Math.abs(ty - cy) > 0.01) {
-          raf = window.requestAnimationFrame(frame);
-        } else {
-          raf = 0;
-        }
-      }
-
-      function kick() {
-        if (!raf) {
-          raf = window.requestAnimationFrame(frame);
-        }
-      }
-
-      stage.addEventListener(
-        "pointermove",
-        function (event) {
-          var rect = stage.getBoundingClientRect();
-          if (!rect.width || !rect.height) {
-            return;
-          }
-          tx = Math.max(
-            -1,
-            Math.min(1, ((event.clientX - rect.left) / rect.width - 0.5) * 2)
-          );
-          ty = Math.max(
-            -1,
-            Math.min(1, ((event.clientY - rect.top) / rect.height - 0.5) * 2)
-          );
-          kick();
-        },
-        { passive: true }
-      );
-
-      stage.addEventListener("pointerleave", function () {
-        tx = 0;
-        ty = 0;
-        kick();
-      });
-    }
-
     function setProgress(value) {
       progress = Math.min(1, Math.max(0, value));
       stage.style.setProperty(
@@ -733,7 +724,6 @@
     }
 
     initLightbox();
-    initStageParallax();
     show(0);
   }
 
@@ -831,6 +821,7 @@
   function init() {
     prepareInstaller();
     applyContacts();
+    initTheme();
     initLanguage();
     initMenu();
     initHeaderScroll();
