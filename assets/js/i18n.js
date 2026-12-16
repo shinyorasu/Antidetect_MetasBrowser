@@ -33,9 +33,9 @@ window.METAS_I18N = {
     "meta.faq.title": "MetasBrowser FAQ: профили, прокси и данные",
     "meta.faq.desc":
       "Ответы на вопросы о MetasBrowser: чем он отличается от Firefox, нужен ли прокси, сохраняются ли cookies, как перенести профили и где хранятся данные.",
-    "meta.contact.title": "Контакты MetasBrowser: Telegram и почта",
+    "meta.contact.title": "Контакты MetasBrowser: Telegram, сообщество и почта",
     "meta.contact.desc":
-      "Свяжитесь с MetasBrowser в Telegram t.me/metasbrowser или по почте metasbrowserbusiness@gmail.com: вопросы о запуске, профилях, прокси и сотрудничестве.",
+      "Свяжитесь с MetasBrowser в Telegram @metasbrowserbot или по почте metasbrowserbusiness@gmail.com. Сообщество MetasNodeFREE: обновления и анонсы.",
     "meta.404.title": "MetasBrowser: страница не найдена",
     "meta.404.desc":
       "Страница не найдена: возможно, ссылка устарела. Проверьте адрес или вернитесь на главную страницу MetasBrowser, чтобы скачать приложение и открыть документацию.",
@@ -52,10 +52,21 @@ window.METAS_I18N = {
     "nav.menuClose": "Закрыть меню",
     "lang.aria": "Язык сайта",
     "skip": "Перейти к содержимому",
+    "footer.desc":
+      "Профили Firefox для Windows: свои cookies, кэш, прокси и отпечаток.",
     "footer.product": "Продукт",
-    "footer.support": "Поддержка",
-    "footer.telegram": "Telegram",
-    "footer.email": "Почта",
+    "footer.docs": "Документация",
+    "footer.contact": "Связь",
+    "footer.community": "Сообщество",
+    "footer.tgBotAria": "Написать в Telegram @metasbrowserbot",
+    "footer.emailAria": "Написать на почту metasbrowserbusiness@gmail.com",
+    "footer.communityAria": "Открыть сообщество MetasNodeFREE в Telegram",
+    "footer.docsInstall": "Установка",
+    "footer.docsStart": "Начало работы",
+    "footer.docsProfiles": "Профили и отпечатки",
+    "footer.docsProxies": "Прокси",
+    "footer.docsApi": "API",
+    "footer.docsData": "Данные и ограничения",
     "cta.hero": "Скачать MetasBrowser",
     "cta.windows": "Скачать для Windows",
     "cta.how": "Как это работает",
@@ -207,10 +218,12 @@ window.METAS_I18N = {
     "contact.lead":
       "Вопросы по запуску, профилям и прокси можно задать в Telegram или на почту.",
     "contact.telegram.title": "Telegram",
-    "contact.telegram.desc": "Обновления сборки и анонсы.",
+    "contact.telegram.desc": "Связь по запуску, профилям и прокси.",
     "contact.email.title": "Почта",
     "contact.email.desc":
       "Пишите по любым вопросам, в том числе про сотрудничество.",
+    "contact.community.title": "Сообщество",
+    "contact.community.desc": "Обновления сборки и анонсы.",
     "contact.note.title": "Сначала FAQ",
     "contact.note.text":
       "В FAQ уже есть ответы про запуск, прокси и хранение данных.",
@@ -253,9 +266,9 @@ window.METAS_I18N = {
     "meta.faq.title": "MetasBrowser FAQ: profiles, proxies and data",
     "meta.faq.desc":
       "Answers about MetasBrowser: how it differs from Firefox, whether you need a proxy, how cookies are saved, how to move profiles and where data is stored.",
-    "meta.contact.title": "Contact MetasBrowser: Telegram and email",
+    "meta.contact.title": "Contact MetasBrowser: Telegram, community and email",
     "meta.contact.desc":
-      "Reach MetasBrowser on Telegram at t.me/metasbrowser or by email at metasbrowserbusiness@gmail.com for questions about setup, profiles, proxies or partnership.",
+      "Reach MetasBrowser on Telegram at @metasbrowserbot or by email at metasbrowserbusiness@gmail.com. The MetasNodeFREE community posts updates and announcements.",
     "meta.404.title": "MetasBrowser: page not found (404)",
     "meta.404.desc":
       "Page not found: the link may be outdated. Check the address or head back to the MetasBrowser home page to download the app and open the documentation.",
@@ -272,10 +285,21 @@ window.METAS_I18N = {
     "nav.menuClose": "Close menu",
     "lang.aria": "Site language",
     "skip": "Skip to content",
+    "footer.desc":
+      "Firefox profiles for Windows with separate cookies, cache, proxies and fingerprints.",
     "footer.product": "Product",
-    "footer.support": "Support",
-    "footer.telegram": "Telegram",
-    "footer.email": "Email",
+    "footer.docs": "Documentation",
+    "footer.contact": "Contact",
+    "footer.community": "Community",
+    "footer.tgBotAria": "Message @metasbrowserbot on Telegram",
+    "footer.emailAria": "Email metasbrowserbusiness@gmail.com",
+    "footer.communityAria": "Open the MetasNodeFREE community on Telegram",
+    "footer.docsInstall": "Installation",
+    "footer.docsStart": "Getting started",
+    "footer.docsProfiles": "Profiles and fingerprints",
+    "footer.docsProxies": "Proxies",
+    "footer.docsApi": "API",
+    "footer.docsData": "Data and limits",
     "cta.hero": "Download MetasBrowser",
     "cta.windows": "Download for Windows",
     "cta.how": "How it works",
@@ -427,10 +451,12 @@ window.METAS_I18N = {
     "contact.lead":
       "Questions about setup, profiles or proxies? Find us on Telegram or email.",
     "contact.telegram.title": "Telegram",
-    "contact.telegram.desc": "Build updates and announcements.",
+    "contact.telegram.desc": "Questions about setup, profiles or proxies.",
     "contact.email.title": "Email",
     "contact.email.desc":
       "For any questions, including partnership offers.",
+    "contact.community.title": "Community",
+    "contact.community.desc": "Build updates and announcements.",
     "contact.note.title": "Start with the FAQ",
     "contact.note.text":
       "The FAQ already covers setup, proxies and where data lives.",

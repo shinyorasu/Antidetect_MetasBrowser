@@ -113,11 +113,20 @@
 
   function applyContacts() {
     var telegram = String(SITE.telegram || "").replace(/^@/, "").trim();
+    var community = String(SITE.community || "").replace(/^@/, "").trim();
     var email = String(SITE.email || "").trim();
 
     if (telegram) {
       $$('[data-contact="telegram"]').forEach(function (el) {
         el.setAttribute("href", "https://t.me/" + telegram);
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener");
+      });
+    }
+
+    if (community) {
+      $$('[data-contact="community"]').forEach(function (el) {
+        el.setAttribute("href", "https://t.me/" + community);
         el.setAttribute("target", "_blank");
         el.setAttribute("rel", "noopener");
       });
@@ -131,6 +140,10 @@
 
     $$('[data-contact-value="telegram"]').forEach(function (el) {
       el.textContent = telegram ? "t.me/" + telegram : "";
+    });
+
+    $$('[data-contact-value="community"]').forEach(function (el) {
+      el.textContent = community ? "t.me/" + community : "";
     });
 
     $$('[data-contact-value="email"]').forEach(function (el) {

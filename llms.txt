@@ -7,7 +7,7 @@
 - [Home](https://shinyorasu.github.io/metasbrowser.github.io/): product overview, feature list and download link.
 - [Download](https://shinyorasu.github.io/metasbrowser.github.io/#download): `MetasBrowser.zip` for Windows.
 - [FAQ](https://shinyorasu.github.io/metasbrowser.github.io/faq.html): answers about profiles, proxies, cookies, data storage and moving profiles.
-- [Contacts](https://shinyorasu.github.io/metasbrowser.github.io/contact.html): Telegram `t.me/metasbrowser` and email `metasbrowserbusiness@gmail.com`.
+- [Contacts](https://shinyorasu.github.io/metasbrowser.github.io/contact.html): Telegram bot `@metasbrowserbot`, community `t.me/MetasNodeFREE` and email `metasbrowserbusiness@gmail.com`.
 
 ## Documentation
 

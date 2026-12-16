@@ -31,13 +31,14 @@ python -m http.server 8000
 window.METAS_SITE = {
   version: "0.1.0",
   downloadUrl: "downloads/MetasBrowser.zip", // архив приложения
-  telegram: "metasbrowser", // без @
+  telegram: "metasbrowserbot", // связь в Telegram, без @
+  community: "MetasNodeFREE", // сообщество в Telegram, без @
   email: "metasbrowserbusiness@gmail.com",
 };
 ```
 
-Контакты уже указаны: Telegram `t.me/metasbrowser` и почта
-`metasbrowserbusiness@gmail.com`. Меняйте их здесь, если появятся новые.
+Контакты уже указаны: Telegram-бот `@metasbrowserbot`, сообщество
+`t.me/MetasNodeFREE` и почта `metasbrowserbusiness@gmail.com`. Меняйте их здесь, если появятся новые.
 
 В папке `downloads/` лежит готовая portable-сборка
 `MetasBrowser.zip`. Кнопка «Скачать MetasBrowser» на странице
@@ -61,7 +62,7 @@ window.METAS_SITE = {
 `assets/img/og.png` уже готова (1200 × 630). В HTML-страницах `og:image` и `twitter:image` указывают на полный адрес:
 
 ```html
-<meta property="og:image" content="https://shinyorasu.github.io/metasbrowser.github.io/assets/img/og.png?v=20261215-31" />
+<meta property="og:image" content="https://shinyorasu.github.io/metasbrowser.github.io/assets/img/og.png?v=20261215-32" />
 ```
 
 Если сайт переедет на другой домен, замените `https://shinyorasu.github.io/metasbrowser.github.io/` во всех HTML-файлах (включая JSON-LD), а также в `sitemap.xml`, `robots.txt` и `llms.txt`.

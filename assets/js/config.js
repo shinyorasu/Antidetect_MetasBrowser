@@ -11,7 +11,8 @@ window.METAS_SITE = {
   // и предлагает получить раннюю сборку.
   downloadUrl: "downloads/MetasBrowser.zip",
 
-  // Контакты.
-  telegram: "metasbrowser",
+  // Контакты и сообщество.
+  telegram: "metasbrowserbot",
+  community: "MetasNodeFREE",
   email: "metasbrowserbusiness@gmail.com",
 };
