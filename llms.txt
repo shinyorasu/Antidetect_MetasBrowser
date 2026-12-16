@@ -1,6 +1,14 @@
 # MetasBrowser
 
-> MetasBrowser is a Windows browser that runs each Firefox profile in its own folder with separate cookies, cache, proxy and fingerprint.
+> MetasBrowser is a free Windows browser that runs each Firefox profile in its own folder with separate cookies, cache, proxy and fingerprint.
+
+## Key facts
+
+- Price: free (0 RUB); no paid plans listed.
+- Platform: Windows 10 and Windows 11 (x64).
+- Download: direct `MetasBrowser.exe`, no archive or extra scripts.
+- Data: profiles, settings and fingerprints stay on the local disk; no cloud account is required.
+- Language: Russian and English interface on the website.
 
 ## Main pages
 
@@ -17,3 +25,8 @@
 - [Proxies](https://shinyorasu.github.io/metasbrowser.github.io/docs-proxies.html): MetasNode API key, gateways, protocols, session types and proxy checks.
 - [API](https://shinyorasu.github.io/metasbrowser.github.io/docs-api.html): local API on `http://127.0.0.1:51500`, endpoints, Playwright and automation steps.
 - [Data and limits](https://shinyorasu.github.io/metasbrowser.github.io/docs-data.html): storage paths in `%APPDATA%`, engine settings and application limits.
+
+## Machine-readable files
+
+- [Pricing](https://shinyorasu.github.io/metasbrowser.github.io/pricing.md): free plan, platform, download link and included features.
+- [Sitemap](https://shinyorasu.github.io/metasbrowser.github.io/sitemap.xml): list of indexable pages.
