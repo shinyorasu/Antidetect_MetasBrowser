@@ -70,6 +70,9 @@ window.METAS_I18N = {
     "footer.docsData": "Данные и ограничения",
     "cta.hero": "Скачать MetasBrowser",
     "cta.heroMeta": "для Windows 10/11 x64",
+    "cta.band.title": "Скачать MetasBrowser",
+    "cta.band.desc": "Windows 10/11 x64.",
+    "cta.band.button": "Скачать для Windows",
     "cta.windows": "Скачать для Windows",
     "cta.how": "Как это работает",
     "common.windows": "Windows 10 / 11 x64",
@@ -184,7 +187,7 @@ window.METAS_I18N = {
     "contact.lead":
       "Вопросы по запуску, профилям и прокси можно задать в Telegram или на почту.",
     "contact.telegram.title": "Telegram",
-    "contact.telegram.desc": "Связь по запуску, профилям и прокси.",
+    "contact.telegram.desc": "Обновления и вопросы.",
     "contact.email.title": "Почта",
     "contact.email.desc":
       "Пишите по любым вопросам, в том числе про сотрудничество.",
@@ -269,6 +272,9 @@ window.METAS_I18N = {
     "footer.docsData": "Data and limits",
     "cta.hero": "Download MetasBrowser",
     "cta.heroMeta": "for Windows 10/11 x64",
+    "cta.band.title": "Download MetasBrowser",
+    "cta.band.desc": "Windows 10/11 x64.",
+    "cta.band.button": "Download for Windows",
     "cta.windows": "Download for Windows",
     "cta.how": "How it works",
     "common.windows": "Windows 10 / 11 x64",
@@ -383,7 +389,7 @@ window.METAS_I18N = {
     "contact.lead":
       "Questions about setup, profiles or proxies? Find us on Telegram or email.",
     "contact.telegram.title": "Telegram",
-    "contact.telegram.desc": "Questions about setup, profiles or proxies.",
+    "contact.telegram.desc": "Updates and questions.",
     "contact.email.title": "Email",
     "contact.email.desc":
       "For any questions, including partnership offers.",
