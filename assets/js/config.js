@@ -15,4 +15,7 @@ window.METAS_SITE = {
   telegram: "metasbrowserbot",
   community: "MetasNodeFREE",
   email: "metasbrowserbusiness@gmail.com",
+
+  // Номер счётчика Яндекс.Метрики. 0 отключает отправку целей.
+  metrikaId: 115149559,
 };

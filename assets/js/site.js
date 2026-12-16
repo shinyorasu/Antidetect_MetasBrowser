@@ -811,6 +811,65 @@
     });
   }
 
+  function initAnalytics() {
+    var id = Number(SITE.metrikaId);
+    if (!id || id < 1) {
+      return;
+    }
+
+    function goalForLink(link) {
+      if (!link || !link.getAttribute) {
+        return "";
+      }
+      var href = link.getAttribute("href") || "";
+      var contact = link.getAttribute("data-contact");
+      if (
+        link.hasAttribute("data-installer") ||
+        /\/MetasBrowser\.exe(?:[?#]|$)/i.test(href)
+      ) {
+        return "download_exe";
+      }
+      if (
+        contact === "telegram" ||
+        /^https?:\/\/(?:t\.me|telegram\.me)\/metasbrowser(?:bot)?\/?(?:[?#]|$)/i.test(
+          href
+        )
+      ) {
+        return "click_telegram";
+      }
+      if (
+        contact === "community" ||
+        /^https?:\/\/(?:t\.me|telegram\.me)\/MetasNodeFREE\/?(?:[?#]|$)/i.test(
+          href
+        )
+      ) {
+        return "click_community";
+      }
+      if (contact === "email" || /^mailto:/i.test(href)) {
+        return "click_email";
+      }
+      return "";
+    }
+
+    function track(event) {
+      if (!event.target || !event.target.closest) {
+        return;
+      }
+      var link = event.target.closest("a");
+      var goal = goalForLink(link);
+      if (goal && typeof window.ym === "function") {
+        window.ym(id, "reachGoal", goal);
+      }
+    }
+
+    document.addEventListener("click", track);
+    document.addEventListener("auxclick", function (event) {
+      if (event.button === 1) {
+        track(event);
+      }
+    });
+  }
+
   function initYear() {
     var year = new Date().getFullYear();
     $$("[data-year]").forEach(function (el) {
@@ -829,6 +888,7 @@
     initFaq();
     initAppStage();
     initReveal();
+    initAnalytics();
     initYear();
   }
 
