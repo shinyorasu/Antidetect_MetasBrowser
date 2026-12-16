@@ -9,7 +9,7 @@ window.METAS_SITE = {
   // Ссылка на архив приложения. Файл лежит в website/downloads/.
   // Пока значение пустое, кнопка ведёт на страницу контактов
   // и предлагает получить раннюю сборку.
-  downloadUrl: "downloads/MetasBrowser.zip",
+  downloadUrl: "downloads/MetasBrowser.exe",
 
   // Контакты и сообщество.
   telegram: "metasbrowserbot",

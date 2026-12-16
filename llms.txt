@@ -5,13 +5,13 @@
 ## Main pages
 
 - [Home](https://shinyorasu.github.io/metasbrowser.github.io/): product overview, feature list and download link.
-- [Download](https://shinyorasu.github.io/metasbrowser.github.io/#download): `MetasBrowser.zip` for Windows.
+- [Download](https://shinyorasu.github.io/metasbrowser.github.io/downloads/MetasBrowser.exe): `MetasBrowser.exe` for Windows.
 - [FAQ](https://shinyorasu.github.io/metasbrowser.github.io/faq.html): answers about profiles, proxies, cookies, data storage and moving profiles.
 - [Contacts](https://shinyorasu.github.io/metasbrowser.github.io/contact.html): Telegram bot `@metasbrowserbot`, community `t.me/MetasNodeFREE` and email `metasbrowserbusiness@gmail.com`.
 
 ## Documentation
 
-- [Installation](https://shinyorasu.github.io/metasbrowser.github.io/download.html): Windows requirements, archive download and first launch with `setup-engine.cmd`.
+- [Installation](https://shinyorasu.github.io/metasbrowser.github.io/download.html): Windows requirements, direct `MetasBrowser.exe` download and first launch.
 - [Getting started](https://shinyorasu.github.io/metasbrowser.github.io/docs-start.html): create a profile, check the fingerprint tab and start or stop the browser.
 - [Profiles and fingerprints](https://shinyorasu.github.io/metasbrowser.github.io/docs-profiles.html): defaults and fingerprint parameters including Canvas, WebGL, audio, WebRTC and screen.
 - [Proxies](https://shinyorasu.github.io/metasbrowser.github.io/docs-proxies.html): MetasNode API key, gateways, protocols, session types and proxy checks.

@@ -1843,18 +1843,6 @@ body.lightbox-open {
   border-color: var(--accent-text);
 }
 
-.feature-index {
-  display: block;
-  margin-bottom: 12px;
-  color: var(--accent-text);
-  font-family: var(--serif);
-  font-size: 22px;
-  font-style: italic;
-  font-weight: 600;
-  line-height: 1;
-  letter-spacing: 0;
-}
-
 .feature-block h2,
 .feature-block h3 {
   margin-bottom: 10px;

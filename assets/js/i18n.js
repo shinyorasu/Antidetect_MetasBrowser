@@ -14,7 +14,7 @@ window.METAS_I18N = {
       "Профили, прокси, отпечатки и группы в MetasBrowser.",
     "meta.download.title": "Установка MetasBrowser для Windows",
     "meta.download.desc":
-      "Установка MetasBrowser на Windows: скачайте ZIP-архив, подготовьте Python 3.11 или новее, WebView2 Runtime и запустите setup-engine.cmd.",
+      "Установка MetasBrowser на Windows 10/11 x64: скачайте MetasBrowser.exe и запустите файл. Распаковка архива и дополнительные скрипты не нужны.",
     "meta.docs-start.title": "MetasBrowser: начало работы и первый профиль",
     "meta.docs-start.desc":
       "Как начать работу с MetasBrowser: создайте профиль, проверьте вкладку «Отпечаток», нажмите «Старт» и управляйте браузером кнопкой «Стоп».",
@@ -44,7 +44,6 @@ window.METAS_I18N = {
     "nav.aria": "Основная навигация",
     "nav.home": "Главная",
     "nav.features": "Возможности",
-    "nav.download": "Скачать",
     "nav.docs": "Документация",
     "nav.faq": "FAQ",
     "nav.contact": "Контакты",
@@ -131,9 +130,6 @@ window.METAS_I18N = {
     "home.step3.desc": "Браузер откроется с данными выбранного профиля.",
 
     /* CTA-блок --------------------------------------------------------- */
-    "cta.band.title": "Скачать MetasBrowser",
-    "cta.band.desc": "Windows 10/11 x64.",
-    "cta.band.button": "Скачать для Windows",
 
     /* Возможности ------------------------------------------------------ */
     "features.title": "Что умеет MetasBrowser",
@@ -156,32 +152,6 @@ window.METAS_I18N = {
     "features.f6.title": "Данные на диске",
     "features.f6.desc":
       "Облачный аккаунт не нужен: профили и настройки лежат в папке приложения на вашем диске.",
-
-    /* Скачать ---------------------------------------------------------- */
-    "download.eyebrow": "Скачать",
-    "download.title": "MetasBrowser для Windows",
-    "download.lead": "Portable-сборка для Windows 10/11 x64. Ранний доступ.",
-    "download.card.title": "Portable-сборка",
-    "download.card.desc": "ZIP-архив с приложением для Windows x64.",
-    "download.cta.pending": "Получить раннюю сборку",
-    "download.cta.ready": "Скачать MetasBrowser",
-    "download.pending":
-      "Архив пока не опубликован. Напишите нам: вышлем сборку и поможем с запуском.",
-    "download.requirements.title": "Что нужно",
-    "download.req.1": "Windows 10 или 11, 64-бит",
-    "download.req.2": "Python 3.11+ и компонент WebView2",
-    "download.install.title": "Запуск",
-    "download.install.1": "Скачайте ZIP-архив и распакуйте его в папку.",
-    "download.install.2":
-      "Перед первым запуском откройте setup-engine.cmd: он установит движок Firefox.",
-    "download.install.3":
-      "Запустите MetasBrowser.exe, создайте профиль и нажмите «Старт».",
-    "download.help": "Не получается запустить?",
-    "download.help.cta": "Напишите нам",
-    "download.vt.label": "VirusTotal",
-    "download.vt.desc": "Проверить файл перед запуском",
-    "download.vt.action": "Открыть",
-    "download.vt.aria": "Открыть VirusTotal",
 
     /* FAQ -------------------------------------------------------------- */
     "faq.title": "Частые вопросы",
@@ -247,7 +217,7 @@ window.METAS_I18N = {
       "Profiles, proxies, fingerprints and groups in MetasBrowser.",
     "meta.download.title": "Install MetasBrowser for Windows",
     "meta.download.desc":
-      "How to install MetasBrowser on Windows: download the ZIP archive, prepare Python 3.11 or newer and WebView2 Runtime, then run setup-engine.cmd.",
+      "Install MetasBrowser on Windows 10/11 x64: download MetasBrowser.exe and run the file. No archive unpacking or extra setup scripts are needed.",
     "meta.docs-start.title": "MetasBrowser: getting started and first profile",
     "meta.docs-start.desc":
       "Getting started with MetasBrowser: create a profile, check the Fingerprint tab, click Start to open Firefox and use Stop to close the browser.",
@@ -277,7 +247,6 @@ window.METAS_I18N = {
     "nav.aria": "Main navigation",
     "nav.home": "Home",
     "nav.features": "Features",
-    "nav.download": "Download",
     "nav.docs": "Documentation",
     "nav.faq": "FAQ",
     "nav.contact": "Contact",
@@ -364,9 +333,6 @@ window.METAS_I18N = {
     "home.step3.desc": "The browser opens with the selected profile's data.",
 
     /* CTA band --------------------------------------------------------- */
-    "cta.band.title": "Download MetasBrowser",
-    "cta.band.desc": "Windows 10/11 x64.",
-    "cta.band.button": "Download for Windows",
 
     /* Features --------------------------------------------------------- */
     "features.title": "What MetasBrowser does",
@@ -389,32 +355,6 @@ window.METAS_I18N = {
     "features.f6.title": "Data on disk",
     "features.f6.desc":
       "No cloud account: profiles and settings stay in the app folder on your disk.",
-
-    /* Download -------------------------------------------------------- */
-    "download.eyebrow": "Download",
-    "download.title": "MetasBrowser for Windows",
-    "download.lead": "Portable build for Windows 10/11 x64. Early access.",
-    "download.card.title": "Portable build",
-    "download.card.desc": "ZIP archive with the Windows x64 app.",
-    "download.cta.pending": "Get the early build",
-    "download.cta.ready": "Download MetasBrowser",
-    "download.pending":
-      "The archive isn't published yet. Write to us and we'll send the build and help you set it up.",
-    "download.requirements.title": "Requirements",
-    "download.req.1": "Windows 10 or 11, 64-bit",
-    "download.req.2": "Python 3.11+ and WebView2 runtime",
-    "download.install.title": "Getting started",
-    "download.install.1": "Download the ZIP archive and extract it to a folder.",
-    "download.install.2":
-      "Before the first launch, run setup-engine.cmd to install the Firefox engine.",
-    "download.install.3":
-      "Run MetasBrowser.exe, create a profile and press Start.",
-    "download.help": "Trouble launching?",
-    "download.help.cta": "Contact us",
-    "download.vt.label": "VirusTotal",
-    "download.vt.desc": "Check the file before running",
-    "download.vt.action": "Open",
-    "download.vt.aria": "Open VirusTotal",
 
     /* FAQ ------------------------------------------------------------- */
     "faq.title": "Frequently asked questions",
