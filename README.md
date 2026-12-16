@@ -61,7 +61,7 @@ window.METAS_SITE = {
 `assets/img/og.png` уже готова (1200 × 630). В HTML-страницах `og:image` и `twitter:image` указывают на полный адрес:
 
 ```html
-<meta property="og:image" content="https://shinyorasu.github.io/metasbrowser.github.io/assets/img/og.png?v=20261215-29" />
+<meta property="og:image" content="https://shinyorasu.github.io/metasbrowser.github.io/assets/img/og.png?v=20261215-30" />
 ```
 
 Если сайт переедет на другой домен, замените `https://shinyorasu.github.io/metasbrowser.github.io/` во всех HTML-файлах (включая JSON-LD), а также в `sitemap.xml`, `robots.txt` и `llms.txt`.

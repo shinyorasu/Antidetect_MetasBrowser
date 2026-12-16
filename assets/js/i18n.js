@@ -126,8 +126,7 @@ window.METAS_I18N = {
 
     /* Возможности ------------------------------------------------------ */
     "features.title": "Что умеет MetasBrowser",
-    "features.lead":
-      "Сборка для Windows 10/11 x64 на движке Firefox 159. Вот что в ней есть.",
+    "features.lead": "Сборка для Windows 10/11 x64. Вот что в ней есть.",
     "features.f1.title": "Профили",
     "features.f1.desc":
       "Каждый профиль получает отдельную папку на диске, поэтому cookies, кэш и настройки остаются раздельными, даже если открыть несколько окон сразу.",
@@ -347,8 +346,7 @@ window.METAS_I18N = {
 
     /* Features --------------------------------------------------------- */
     "features.title": "What MetasBrowser does",
-    "features.lead":
-      "Runs on Windows 10/11 x64 with Firefox 159 inside. Here's what you get.",
+    "features.lead": "Runs on Windows 10/11 x64. Here's what you get.",
     "features.f1.title": "Profiles",
     "features.f1.desc":
       "Each profile gets its own folder on disk, so cookies, cache and settings stay separate even when several windows run at once.",
