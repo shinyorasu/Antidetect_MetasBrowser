@@ -945,7 +945,7 @@ main,
 
 .stage-screen {
   position: relative;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 1721 / 1009;
   overflow: hidden;
   background: #09090b;
   cursor: zoom-in;
@@ -1330,7 +1330,7 @@ body.lightbox-open {
   }
 
   .stage-lightbox-media img {
-    width: 1280px;
+    width: auto;
     max-width: none;
     max-height: none;
     margin: 0;

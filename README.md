@@ -61,7 +61,7 @@ window.METAS_SITE = {
 `assets/img/og.png` уже готова (1200 × 630). В HTML-страницах `og:image` и `twitter:image` указывают на полный адрес:
 
 ```html
-<meta property="og:image" content="https://shinyorasu.github.io/metasbrowser.github.io/assets/img/og.png?v=20261215-26" />
+<meta property="og:image" content="https://shinyorasu.github.io/metasbrowser.github.io/assets/img/og.png?v=20261215-28" />
 ```
 
 Если сайт переедет на другой домен, замените `https://shinyorasu.github.io/metasbrowser.github.io/` во всех HTML-файлах (включая JSON-LD), а также в `sitemap.xml`, `robots.txt` и `llms.txt`.
@@ -75,10 +75,11 @@ window.METAS_SITE = {
 - `app-extensions.png` и `app-extensions-en.png`
 - `app-settings.png` и `app-settings-en.png`
 
-Если интерфейс изменится, замените файлы с теми же именами. Лучший размер:
-2560 × 1440 px (16:9). Клик по окну или кнопка «Увеличить» открывает снимок
-на весь экран. Порядок вкладок и подписи находятся в `index.html`, интервал
-автопереключения: в `assets/js/site.js` (переменная `interval`, сейчас 5 секунд).
+Если интерфейс изменится, замените файлы с теми же именами. Текущие снимки
+обрезаны по области приложения без сайдбара и элементов Windows: 1721 × 1009 px.
+Клик по окну или кнопка «Увеличить» открывает снимок на весь экран. Порядок
+вкладок и подписи находятся в `index.html`, интервал автопереключения: в
+`assets/js/site.js` (переменная `interval`, сейчас 5 секунд).
 
 ## Как опубликовать бесплатно
 
