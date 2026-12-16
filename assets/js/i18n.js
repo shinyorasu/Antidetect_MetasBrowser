@@ -124,8 +124,7 @@ window.METAS_I18N = {
     "home.step1.desc":
       "Укажите имя, группу, экран и локаль: движок соберёт отпечаток из seed.",
     "home.step2.title": "Подключите прокси при необходимости",
-    "home.step2.desc":
-      "Приложение работает и без прокси. Если нужен другой IP, введите API key и готово.",
+    "home.step2.desc": "Приложение работает и без прокси.",
     "home.step3.title": "Нажмите «Старт»",
     "home.step3.desc": "Браузер откроется с данными выбранного профиля.",
 
@@ -327,8 +326,7 @@ window.METAS_I18N = {
     "home.step1.desc":
       "Set the name, group, screen and locale; the engine builds the fingerprint from the seed.",
     "home.step2.title": "Attach a proxy if needed",
-    "home.step2.desc":
-      "The app works without a proxy too. To use a different IP, enter your API key and you're done.",
+    "home.step2.desc": "The app works without a proxy too.",
     "home.step3.title": "Press Start",
     "home.step3.desc": "The browser opens with the selected profile's data.",
 
