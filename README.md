@@ -6,7 +6,7 @@ Windows 10 и 11 x64
 
 MetasBrowser запускает профили браузера на Windows. Для работы понадобятся Python 3.11 или новее, WebView2 Runtime и скачанный движок.
 
-1. Скачайте [архив MetasBrowser](https://shinyorasu.github.io/metasbrowser.github.io/downloads/MetasBrowser.zip) (ZIP) и распакуйте в любую папку.
+1. Скачайте [архив MetasBrowser](https://shinyorasu.github.io/Antidetect_MetasBrowser/downloads/MetasBrowser.zip) (ZIP) и распакуйте в любую папку.
 2. Если Python 3.11 или новее ещё не установлен, поставьте его с python.org.
 3. Запустите `setup-engine.cmd`. Скрипт создаст `.venv`, установит `invisible-playwright` и скачает движок браузера: около 240 МБ загрузки и примерно 550 МБ на диске.
 4. Запустите `MetasBrowser.exe`.
