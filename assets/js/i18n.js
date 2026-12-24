@@ -6,39 +6,29 @@
 window.METAS_I18N = {
   ru: {
     /* Метаданные ------------------------------------------------------- */
-    "meta.home.title": "MetasBrowser: антидетект-браузер для Windows",
-    "meta.home.desc":
-      "Профили Firefox для Windows с отдельными cookies, кэшем, прокси и отпечатком. Скачайте MetasBrowser и запускайте окна одновременно.",
+    "meta.home.title": "Антидетект браузер бесплатно для Windows | MetasBrowser",
+    "meta.home.desc": "Бесплатный антидетект браузер MetasBrowser для Windows 10/11: отдельные профили Firefox, cookies, кэш, прокси и отпечатки. Скачайте MetasBrowser.exe.",
     "meta.features.title": "MetasBrowser: возможности",
     "meta.features.desc":
       "Профили, прокси, отпечатки и группы в MetasBrowser.",
-    "meta.download.title": "Установка MetasBrowser для Windows",
-    "meta.download.desc":
-      "Установка MetasBrowser на Windows 10/11 x64: скачайте MetasBrowser.exe и запустите файл. Распаковка архива и дополнительные скрипты не нужны.",
-    "meta.docs-start.title": "MetasBrowser: начало работы и первый профиль",
-    "meta.docs-start.desc":
-      "Как начать работу с MetasBrowser: создайте профиль, проверьте вкладку «Отпечаток», нажмите «Старт» и управляйте браузером кнопкой «Стоп».",
-    "meta.docs-profiles.title": "Профили и отпечатки в MetasBrowser",
-    "meta.docs-profiles.desc":
-      "Профили и отпечатки MetasBrowser: параметры экрана, процессора, памяти, шрифтов, Canvas, WebGL, аудио и WebRTC, а также значения по умолчанию.",
-    "meta.docs-proxies.title": "Настройка прокси в MetasBrowser для Windows",
-    "meta.docs-proxies.desc":
-      "Настройка прокси в MetasBrowser: API-ключ MetasNode, проверка баланса, шлюзы, регион, ASN, протоколы HTTP и SOCKS5, ротация или Sticky-сессия.",
-    "meta.docs-api.title": "Локальный API MetasBrowser для автоматизации",
-    "meta.docs-api.desc":
-      "Локальный API MetasBrowser на http://127.0.0.1:51500: маршруты /health и /v1/profiles, запуск и остановка браузера, Playwright и автоматизация.",
-    "meta.docs-data.title": "Данные и ограничения MetasBrowser",
-    "meta.docs-data.desc":
-      "Где MetasBrowser хранит профили и настройки в %APPDATA%, какие параметры движка доступны и какие ограничения действуют при работе на Windows.",
-    "meta.faq.title": "MetasBrowser FAQ: профили, прокси и данные",
-    "meta.faq.desc":
-      "Ответы на вопросы о MetasBrowser: чем он отличается от Firefox, нужен ли прокси, сохраняются ли cookies, как перенести профили и где хранятся данные.",
+    "meta.download.title": "Антидетект браузер MetasBrowser: скачать для Windows",
+    "meta.download.desc": "Как скачать и установить антидетект браузер MetasBrowser на Windows 10/11 x64: запустите MetasBrowser.exe. Распаковка архива и дополнительные скрипты не нужны.",
+    "meta.docs-start.title": "Антидетект браузер MetasBrowser: начало работы",
+    "meta.docs-start.desc": "Как начать работу в антидетект браузере MetasBrowser: создайте профиль, проверьте вкладку «Отпечаток», нажмите «Старт» и управляйте браузером кнопкой «Стоп».",
+    "meta.docs-profiles.title": "Профили и отпечатки антидетект браузера MetasBrowser",
+    "meta.docs-profiles.desc": "Профили и отпечатки антидетект браузера MetasBrowser: параметры экрана, процессора, памяти, шрифтов, Canvas, WebGL, аудио и WebRTC, значения по умолчанию.",
+    "meta.docs-proxies.title": "Прокси в антидетект браузере MetasBrowser для Windows",
+    "meta.docs-proxies.desc": "Настройка прокси в антидетект браузере MetasBrowser: API-ключ MetasNode, шлюзы, регион, ASN, протоколы HTTP и SOCKS5, ротация или Sticky-сессия.",
+    "meta.docs-api.title": "API антидетект браузера MetasBrowser для автоматизации",
+    "meta.docs-api.desc": "Локальный API антидетект браузера MetasBrowser на http://127.0.0.1:51500: маршруты /health и /v1/profiles, запуск браузера, Playwright и автоматизация.",
+    "meta.docs-data.title": "Данные и ограничения антидетект браузера MetasBrowser",
+    "meta.docs-data.desc": "Где антидетект браузер MetasBrowser хранит профили и настройки в %APPDATA%, какие параметры движка доступны и какие ограничения действуют при работе на Windows.",
+    "meta.faq.title": "Антидетект браузер MetasBrowser: FAQ, профили и прокси",
+    "meta.faq.desc": "Ответы на вопросы об антидетект браузере MetasBrowser: чем он отличается от Firefox, нужен ли прокси, где хранятся cookies, профили и данные.",
     "meta.contact.title": "Контакты MetasBrowser: Telegram, сообщество и почта",
-    "meta.contact.desc":
-      "Свяжитесь с MetasBrowser в Telegram @metasbrowserbot или по почте metasbrowserbusiness@gmail.com. Сообщество MetasNodeFREE: обновления и анонсы.",
+    "meta.contact.desc": "Свяжитесь с MetasBrowser в Telegram @metasbrowserbot или по почте metasbrowserbusiness@gmail.com. Сообщество MetasNodeFREE: обновления и анонсы.",
     "meta.404.title": "MetasBrowser: страница не найдена",
-    "meta.404.desc":
-      "Страница не найдена: возможно, ссылка устарела. Проверьте адрес или вернитесь на главную страницу MetasBrowser, чтобы скачать приложение и открыть документацию.",
+    "meta.404.desc": "Страница не найдена: возможно, ссылка устарела. Проверьте адрес или вернитесь на главную страницу MetasBrowser, чтобы скачать приложение и открыть документацию.",
 
     /* Общее ------------------------------------------------------------ */
     "nav.aria": "Основная навигация",
@@ -155,8 +145,7 @@ window.METAS_I18N = {
     /* FAQ -------------------------------------------------------------- */
     "faq.title": "Частые вопросы",
     "faq.q1": "Что такое MetasBrowser?",
-    "faq.a1":
-      "Браузер для Windows, который запускает каждый профиль Firefox в отдельной папке. У профиля свои cookies, настройки, прокси и отпечаток.",
+    "faq.a1": "MetasBrowser: бесплатный антидетект браузер для Windows, который запускает каждый профиль Firefox в отдельной папке. У профиля свои cookies, настройки, прокси и отпечаток.",
     "faq.q2": "Чем отличается от обычного Firefox?",
     "faq.a2":
       "Обычный Firefox держит один набор данных и один прокси на окно. MetasBrowser запускает несколько профилей одновременно, и у каждого отдельная папка и свой выход в сеть.",
@@ -208,39 +197,29 @@ window.METAS_I18N = {
 
   en: {
     /* Meta ------------------------------------------------------------- */
-    "meta.home.title": "MetasBrowser: anti-detect browser for Windows",
-    "meta.home.desc":
-      "Firefox profiles for Windows with separate cookies, cache, proxies and fingerprints. Download MetasBrowser and run several browser windows side by side.",
+    "meta.home.title": "Free anti-detect browser for Windows | MetasBrowser",
+    "meta.home.desc": "MetasBrowser: free anti-detect browser for Windows 10/11 with separate Firefox profiles, cookies, cache, proxies and fingerprints. Download MetasBrowser.exe.",
     "meta.features.title": "MetasBrowser: features",
     "meta.features.desc":
       "Profiles, proxies, fingerprints and groups in MetasBrowser.",
-    "meta.download.title": "Install MetasBrowser for Windows",
-    "meta.download.desc":
-      "Install MetasBrowser on Windows 10/11 x64: download MetasBrowser.exe and run the file. No archive unpacking or extra setup scripts are needed.",
-    "meta.docs-start.title": "MetasBrowser: getting started and first profile",
-    "meta.docs-start.desc":
-      "Getting started with MetasBrowser: create a profile, check the Fingerprint tab, click Start to open Firefox and use Stop to close the browser.",
-    "meta.docs-profiles.title": "Profiles and fingerprints in MetasBrowser",
-    "meta.docs-profiles.desc":
-      "MetasBrowser profiles and fingerprints: screen, CPU, memory, fonts, Canvas, WebGL, audio and WebRTC settings, plus the defaults stored in each profile folder.",
-    "meta.docs-proxies.title": "Proxy setup in MetasBrowser for Windows",
-    "meta.docs-proxies.desc":
-      "Proxy setup in MetasBrowser: MetasNode API key and balance check, gateways, country, ASN, HTTP and SOCKS5 protocols, plus rotation or Sticky sessions.",
-    "meta.docs-api.title": "MetasBrowser local API for browser automation",
-    "meta.docs-api.desc":
-      "MetasBrowser local API on http://127.0.0.1:51500: /health and /v1/profiles endpoints, browser launch and stop, Playwright and automation steps with x-api-key.",
-    "meta.docs-data.title": "MetasBrowser data storage and app limits",
-    "meta.docs-data.desc":
-      "Where MetasBrowser stores profiles and settings under %APPDATA%, which engine settings you can change and the limits that apply when running on Windows.",
-    "meta.faq.title": "MetasBrowser FAQ: profiles, proxies and data",
-    "meta.faq.desc":
-      "Answers about MetasBrowser: how it differs from Firefox, whether you need a proxy, how cookies are saved, how to move profiles and where data is stored.",
+    "meta.download.title": "Install MetasBrowser: free anti-detect browser for Windows",
+    "meta.download.desc": "Download and install the free MetasBrowser anti-detect browser on Windows 10/11 x64: run MetasBrowser.exe. No archive unpacking or extra setup scripts needed.",
+    "meta.docs-start.title": "Anti-detect browser MetasBrowser: getting started",
+    "meta.docs-start.desc": "Getting started with the MetasBrowser anti-detect browser: create a profile, check the Fingerprint tab, click Start to open Firefox and use Stop to close it.",
+    "meta.docs-profiles.title": "Anti-detect browser profiles and fingerprints | MetasBrowser",
+    "meta.docs-profiles.desc": "MetasBrowser anti-detect browser profiles and fingerprints: screen, CPU, memory, fonts, Canvas, WebGL, audio, WebRTC and profile defaults.",
+    "meta.docs-proxies.title": "Proxy setup for the MetasBrowser anti-detect browser",
+    "meta.docs-proxies.desc": "Proxy setup in the MetasBrowser anti-detect browser: MetasNode API key, gateways, country, ASN, HTTP and SOCKS5 protocols, rotation or Sticky sessions.",
+    "meta.docs-api.title": "Anti-detect browser API for automation | MetasBrowser",
+    "meta.docs-api.desc": "MetasBrowser local API for the anti-detect browser on http://127.0.0.1:51500: /health and /v1/profiles endpoints, Playwright automation and x-api-key.",
+    "meta.docs-data.title": "Anti-detect browser data and limits | MetasBrowser",
+    "meta.docs-data.desc": "Where the MetasBrowser anti-detect browser stores profiles and settings under %APPDATA%, which engine settings you can change and the limits on Windows.",
+    "meta.faq.title": "Anti-detect browser FAQ: profiles and proxies | MetasBrowser",
+    "meta.faq.desc": "MetasBrowser anti-detect browser FAQ: how it differs from Firefox, proxies, cookies, moving profiles and where profiles and data are stored on Windows.",
     "meta.contact.title": "Contact MetasBrowser: Telegram, community and email",
-    "meta.contact.desc":
-      "Reach MetasBrowser on Telegram at @metasbrowserbot or by email at metasbrowserbusiness@gmail.com. The MetasNodeFREE community posts updates and announcements.",
+    "meta.contact.desc": "Reach MetasBrowser on Telegram at @metasbrowserbot or by email at metasbrowserbusiness@gmail.com. The MetasNodeFREE community posts updates and announcements.",
     "meta.404.title": "MetasBrowser: page not found (404)",
-    "meta.404.desc":
-      "Page not found: the link may be outdated. Check the address or head back to the MetasBrowser home page to download the app and open the documentation.",
+    "meta.404.desc": "Page not found: the link may be outdated. Check the address or head back to the MetasBrowser home page to download the app and open the documentation.",
 
     /* Common ----------------------------------------------------------- */
     "nav.aria": "Main navigation",
@@ -357,8 +336,7 @@ window.METAS_I18N = {
     /* FAQ ------------------------------------------------------------- */
     "faq.title": "Frequently asked questions",
     "faq.q1": "What is MetasBrowser?",
-    "faq.a1":
-      "A Windows browser that runs every Firefox profile from its own folder. Each profile has its own cookies, settings, proxy and fingerprint.",
+    "faq.a1": "MetasBrowser is a free anti-detect browser for Windows that runs each Firefox profile in its own folder. Every profile has its own cookies, settings, proxy and fingerprint.",
     "faq.q2": "How is it different from regular Firefox?",
     "faq.a2":
       "Regular Firefox keeps one set of data and one proxy per window. MetasBrowser runs several profiles side by side, each with its own folder and network route.",

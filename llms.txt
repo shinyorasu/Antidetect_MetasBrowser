@@ -9,24 +9,25 @@
 - Download: direct `MetasBrowser.exe`, no archive or extra scripts.
 - Data: profiles, settings and fingerprints stay on the local disk; no cloud account is required.
 - Language: Russian and English interface on the website.
+- Search names: антидетект браузер, антидетект браузер бесплатный, anti-detect browser, free anti-detect browser.
 
 ## Main pages
 
-- [Home](https://shinyorasu.github.io/metasbrowser.github.io/): product overview, feature list and download link.
-- [Download](https://shinyorasu.github.io/metasbrowser.github.io/downloads/MetasBrowser.exe): `MetasBrowser.exe` for Windows.
-- [FAQ](https://shinyorasu.github.io/metasbrowser.github.io/faq.html): answers about profiles, proxies, cookies, data storage and moving profiles.
-- [Contacts](https://shinyorasu.github.io/metasbrowser.github.io/contact.html): Telegram bot `@metasbrowserbot`, community `t.me/MetasNodeFREE` and email `metasbrowserbusiness@gmail.com`.
+- [Home](https://shinyorasu.github.io/Antidetect_MetasBrowser/): product overview, feature list and download link.
+- [Download](https://shinyorasu.github.io/Antidetect_MetasBrowser/downloads/MetasBrowser.exe): `MetasBrowser.exe` for Windows.
+- [FAQ](https://shinyorasu.github.io/Antidetect_MetasBrowser/faq.html): answers about profiles, proxies, cookies, data storage and moving profiles.
+- [Contacts](https://shinyorasu.github.io/Antidetect_MetasBrowser/contact.html): Telegram bot `@metasbrowserbot`, community `t.me/MetasNodeFREE` and email `metasbrowserbusiness@gmail.com`.
 
 ## Documentation
 
-- [Installation](https://shinyorasu.github.io/metasbrowser.github.io/download.html): Windows requirements, direct `MetasBrowser.exe` download and first launch.
-- [Getting started](https://shinyorasu.github.io/metasbrowser.github.io/docs-start.html): create a profile, check the fingerprint tab and start or stop the browser.
-- [Profiles and fingerprints](https://shinyorasu.github.io/metasbrowser.github.io/docs-profiles.html): defaults and fingerprint parameters including Canvas, WebGL, audio, WebRTC and screen.
-- [Proxies](https://shinyorasu.github.io/metasbrowser.github.io/docs-proxies.html): MetasNode API key, gateways, protocols, session types and proxy checks.
-- [API](https://shinyorasu.github.io/metasbrowser.github.io/docs-api.html): local API on `http://127.0.0.1:51500`, endpoints, Playwright and automation steps.
-- [Data and limits](https://shinyorasu.github.io/metasbrowser.github.io/docs-data.html): storage paths in `%APPDATA%`, engine settings and application limits.
+- [Installation](https://shinyorasu.github.io/Antidetect_MetasBrowser/download.html): Windows requirements, direct `MetasBrowser.exe` download and first launch.
+- [Getting started](https://shinyorasu.github.io/Antidetect_MetasBrowser/docs-start.html): create a profile, check the fingerprint tab and start or stop the browser.
+- [Profiles and fingerprints](https://shinyorasu.github.io/Antidetect_MetasBrowser/docs-profiles.html): defaults and fingerprint parameters including Canvas, WebGL, audio, WebRTC and screen.
+- [Proxies](https://shinyorasu.github.io/Antidetect_MetasBrowser/docs-proxies.html): MetasNode API key, gateways, protocols, session types and proxy checks.
+- [API](https://shinyorasu.github.io/Antidetect_MetasBrowser/docs-api.html): local API on `http://127.0.0.1:51500`, endpoints, Playwright and automation steps.
+- [Data and limits](https://shinyorasu.github.io/Antidetect_MetasBrowser/docs-data.html): storage paths in `%APPDATA%`, engine settings and application limits.
 
 ## Machine-readable files
 
-- [Pricing](https://shinyorasu.github.io/metasbrowser.github.io/pricing.md): free plan, platform, download link and included features.
-- [Sitemap](https://shinyorasu.github.io/metasbrowser.github.io/sitemap.xml): list of indexable pages.
+- [Pricing](https://shinyorasu.github.io/Antidetect_MetasBrowser/pricing.md): free plan, platform, download link and included features.
+- [Sitemap](https://shinyorasu.github.io/Antidetect_MetasBrowser/sitemap.xml): list of indexable pages.
