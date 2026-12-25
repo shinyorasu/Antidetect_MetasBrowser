@@ -4,9 +4,9 @@ Windows 10/11 x64
 
 ## Установка
 
-MetasBrowser работает на Windows 10/11 x64. Скачайте [MetasBrowser.exe](https://shinyorasu.github.io/Antidetect_MetasBrowser/downloads/MetasBrowser.exe) и запустите файл.
+MetasBrowser работает на Windows 10/11 x64. Скачайте [MetasBrowser.zip](https://shinyorasu.github.io/Antidetect_MetasBrowser/downloads/MetasBrowser.zip), распакуйте архив в любую папку и запустите MetasBrowser.exe.
 
-При первом запуске приложение само скачает и установит окружение движка и движок Firefox (около 300 МБ). Ход установки показывается в окне приложения. Python, архив и дополнительные скрипты вручную устанавливать не нужно.
+При первом запуске приложение само скачает и установит окружение движка и движок Firefox (около 300 МБ). Ход установки показывается в окне приложения. Python и дополнительные скрипты вручную устанавливать не нужно.
 
 ## Начало работы
 
