@@ -141,7 +141,7 @@
     $$("[data-installer]").forEach(function (el) {
       el.setAttribute("href", ready ? url : "contact.html");
       if (ready) {
-        el.setAttribute("download", fileName || "MetasBrowser.exe");
+        el.setAttribute("download", fileName || "MetasBrowser.zip");
       } else {
         el.removeAttribute("download");
       }

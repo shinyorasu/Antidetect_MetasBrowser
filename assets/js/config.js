@@ -6,10 +6,10 @@ window.METAS_SITE = {
   // Версия, которая показывается на странице «Скачать».
   version: "0.1.0",
 
-  // Ссылка на архив приложения. Файл лежит в website/downloads/.
+  // Ссылка на архив приложения. Файл лежит в downloads/.
   // Пока значение пустое, кнопка ведёт на страницу контактов
   // и предлагает получить раннюю сборку.
-  downloadUrl: "downloads/MetasBrowser.exe",
+  downloadUrl: "downloads/MetasBrowser.zip",
 
   // Контакты и сообщество.
   telegram: "metasbrowserbot",

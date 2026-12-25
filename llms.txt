@@ -6,7 +6,7 @@
 
 - Price: free (0 RUB); no paid plans listed.
 - Platform: Windows 10 and Windows 11 (x64).
-- Download: direct `MetasBrowser.exe`, no archive or extra scripts.
+- Download: `MetasBrowser.zip`; extract it and run `MetasBrowser.exe`. No Python or extra scripts needed.
 - Data: profiles, settings and fingerprints stay on the local disk; no cloud account is required.
 - Language: Russian and English interface on the website.
 - Search names: антидетект браузер, антидетект браузер бесплатный, anti-detect browser, free anti-detect browser.
@@ -14,13 +14,13 @@
 ## Main pages
 
 - [Home](https://shinyorasu.github.io/Antidetect_MetasBrowser/): product overview, feature list and download link.
-- [Download](https://shinyorasu.github.io/Antidetect_MetasBrowser/downloads/MetasBrowser.exe): `MetasBrowser.exe` for Windows.
+- [Download](https://shinyorasu.github.io/Antidetect_MetasBrowser/downloads/MetasBrowser.zip): `MetasBrowser.zip` for Windows (contains `MetasBrowser.exe` and `README.txt`).
 - [FAQ](https://shinyorasu.github.io/Antidetect_MetasBrowser/faq.html): answers about profiles, proxies, cookies, data storage and moving profiles.
 - [Contacts](https://shinyorasu.github.io/Antidetect_MetasBrowser/contact.html): Telegram bot `@metasbrowserbot`, community `t.me/MetasNodeFREE` and email `metasbrowserbusiness@gmail.com`.
 
 ## Documentation
 
-- [Installation](https://shinyorasu.github.io/Antidetect_MetasBrowser/download.html): Windows requirements, direct `MetasBrowser.exe` download and first launch.
+- [Installation](https://shinyorasu.github.io/Antidetect_MetasBrowser/download.html): Windows requirements, `MetasBrowser.zip` download, extraction and first launch.
 - [Getting started](https://shinyorasu.github.io/Antidetect_MetasBrowser/docs-start.html): create a profile, check the fingerprint tab and start or stop the browser.
 - [Profiles and fingerprints](https://shinyorasu.github.io/Antidetect_MetasBrowser/docs-profiles.html): defaults and fingerprint parameters including Canvas, WebGL, audio, WebRTC and screen.
 - [Proxies](https://shinyorasu.github.io/Antidetect_MetasBrowser/docs-proxies.html): MetasNode API key, gateways, protocols, session types and proxy checks.

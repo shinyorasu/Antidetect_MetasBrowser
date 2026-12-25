@@ -7,12 +7,12 @@ window.METAS_I18N = {
   ru: {
     /* Метаданные ------------------------------------------------------- */
     "meta.home.title": "Антидетект браузер бесплатно для Windows | MetasBrowser",
-    "meta.home.desc": "Бесплатный антидетект браузер MetasBrowser для Windows 10/11: отдельные профили Firefox, cookies, кэш, прокси и отпечатки. Скачайте MetasBrowser.exe.",
+    "meta.home.desc": "Бесплатный антидетект браузер MetasBrowser для Windows 10/11: отдельные профили Firefox, cookies, кэш, прокси и отпечатки. Скачайте MetasBrowser.zip.",
     "meta.features.title": "MetasBrowser: возможности",
     "meta.features.desc":
       "Профили, прокси, отпечатки и группы в MetasBrowser.",
     "meta.download.title": "Антидетект браузер MetasBrowser: скачать для Windows",
-    "meta.download.desc": "Как скачать и установить антидетект браузер MetasBrowser на Windows 10/11 x64: запустите MetasBrowser.exe. При первом запуске приложение само установит движок; Python и дополнительные скрипты не нужны.",
+    "meta.download.desc": "Как скачать и установить антидетект браузер MetasBrowser на Windows 10/11 x64: скачайте MetasBrowser.zip, распакуйте и запустите MetasBrowser.exe. При первом запуске приложение само установит движок; Python и дополнительные скрипты не нужны.",
     "meta.docs-start.title": "Антидетект браузер MetasBrowser: начало работы",
     "meta.docs-start.desc": "Как начать работу в антидетект браузере MetasBrowser: создайте профиль, проверьте вкладку «Отпечаток», нажмите «Старт» и управляйте браузером кнопкой «Стоп».",
     "meta.docs-profiles.title": "Профили и отпечатки антидетект браузера MetasBrowser",
@@ -198,12 +198,12 @@ window.METAS_I18N = {
   en: {
     /* Meta ------------------------------------------------------------- */
     "meta.home.title": "Free anti-detect browser for Windows | MetasBrowser",
-    "meta.home.desc": "MetasBrowser: free anti-detect browser for Windows 10/11 with separate Firefox profiles, cookies, cache, proxies and fingerprints. Download MetasBrowser.exe.",
+    "meta.home.desc": "MetasBrowser: free anti-detect browser for Windows 10/11 with separate Firefox profiles, cookies, cache, proxies and fingerprints. Download MetasBrowser.zip.",
     "meta.features.title": "MetasBrowser: features",
     "meta.features.desc":
       "Profiles, proxies, fingerprints and groups in MetasBrowser.",
     "meta.download.title": "Install MetasBrowser: free anti-detect browser for Windows",
-    "meta.download.desc": "Download and install the free MetasBrowser anti-detect browser on Windows 10/11 x64: run MetasBrowser.exe. On first launch the app installs the engine automatically; no Python or extra scripts needed.",
+    "meta.download.desc": "Download and install the free MetasBrowser anti-detect browser on Windows 10/11 x64: download MetasBrowser.zip, extract it and run MetasBrowser.exe. On first launch the app installs the engine automatically; no Python or extra scripts needed.",
     "meta.docs-start.title": "Anti-detect browser MetasBrowser: getting started",
     "meta.docs-start.desc": "Getting started with the MetasBrowser anti-detect browser: create a profile, check the Fingerprint tab, click Start to open Firefox and use Stop to close it.",
     "meta.docs-profiles.title": "Anti-detect browser profiles and fingerprints | MetasBrowser",
