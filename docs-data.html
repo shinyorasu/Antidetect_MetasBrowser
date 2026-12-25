@@ -316,14 +316,23 @@
   state.json
   profiles\&lt;id&gt;\
   launches\&lt;id&gt;.json
-  logs\&lt;id&gt;.log</code></pre>
+  logs\&lt;id&gt;.log
+
+%LOCALAPPDATA%\com.metasproxy.browser\engine-runtime\
+  python\
+  engine\
+  setup.log
+
+%LOCALAPPDATA%\invisible-playwright\
+  Cache\</code></pre>
               <p>
                 В <code>state.json</code> хранятся профили, группы, прокси и настройки. Пароли
                 прокси лежат там открытым текстом.
               </p>
               <p>
-                Параметры движка меняются в настройках приложения: Python, Engine script, Binary
-                path, Launch timeout, порт и ключ API.
+                Окружение движка и движок Firefox устанавливаются автоматически при первом запуске
+                приложения. Вручную устанавливать Python, запускать скрипты и настраивать пути
+                движка не нужно. В настройках приложения меняются порт и ключ локального API.
               </p>
               <h3>Ограничения</h3>
               <ul>
@@ -371,14 +380,23 @@
   state.json
   profiles\&lt;id&gt;\
   launches\&lt;id&gt;.json
-  logs\&lt;id&gt;.log</code></pre>
+  logs\&lt;id&gt;.log
+
+%LOCALAPPDATA%\com.metasproxy.browser\engine-runtime\
+  python\
+  engine\
+  setup.log
+
+%LOCALAPPDATA%\invisible-playwright\
+  Cache\</code></pre>
               <p>
                 <code>state.json</code> keeps profiles, groups, proxies and settings. Proxy
                 passwords sit there in plain text.
               </p>
               <p>
-                Engine settings live in the app: Python, Engine script, Binary path, Launch
-                timeout, API port and API key.
+                The engine runtime and the Firefox engine are installed automatically on first
+                launch. There is no manual Python installation, setup script or engine path to
+                configure. The app settings expose the local API port and API key.
               </p>
               <h3>Limits</h3>
               <ul>

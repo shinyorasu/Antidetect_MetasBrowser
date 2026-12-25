@@ -12,7 +12,7 @@ window.METAS_I18N = {
     "meta.features.desc":
       "Профили, прокси, отпечатки и группы в MetasBrowser.",
     "meta.download.title": "Антидетект браузер MetasBrowser: скачать для Windows",
-    "meta.download.desc": "Как скачать и установить антидетект браузер MetasBrowser на Windows 10/11 x64: запустите MetasBrowser.exe. Распаковка архива и дополнительные скрипты не нужны.",
+    "meta.download.desc": "Как скачать и установить антидетект браузер MetasBrowser на Windows 10/11 x64: запустите MetasBrowser.exe. При первом запуске приложение само установит движок; Python и дополнительные скрипты не нужны.",
     "meta.docs-start.title": "Антидетект браузер MetasBrowser: начало работы",
     "meta.docs-start.desc": "Как начать работу в антидетект браузере MetasBrowser: создайте профиль, проверьте вкладку «Отпечаток», нажмите «Старт» и управляйте браузером кнопкой «Стоп».",
     "meta.docs-profiles.title": "Профили и отпечатки антидетект браузера MetasBrowser",
@@ -165,7 +165,7 @@ window.METAS_I18N = {
       "Да. Экспортируйте профили в JSON и импортируйте на другом компьютере: настройки и привязка к прокси сохранятся.",
     "faq.q8": "Где хранятся данные?",
     "faq.a8":
-      "На вашем диске, в папке приложения. Облачный аккаунт не нужен. Интернет понадобится, чтобы скачать движок при первой настройке и открывать сайты.",
+      "На вашем диске, в папках приложения. Облачный аккаунт не нужен. Интернет понадобится при первом запуске, чтобы автоматически скачать движок, и для открытия сайтов.",
     "faq.q9": "Как получить помощь?",
     "faq.a9":
       "Напишите в Telegram или на почту. Адреса есть на странице «Контакты».",
@@ -203,7 +203,7 @@ window.METAS_I18N = {
     "meta.features.desc":
       "Profiles, proxies, fingerprints and groups in MetasBrowser.",
     "meta.download.title": "Install MetasBrowser: free anti-detect browser for Windows",
-    "meta.download.desc": "Download and install the free MetasBrowser anti-detect browser on Windows 10/11 x64: run MetasBrowser.exe. No archive unpacking or extra setup scripts needed.",
+    "meta.download.desc": "Download and install the free MetasBrowser anti-detect browser on Windows 10/11 x64: run MetasBrowser.exe. On first launch the app installs the engine automatically; no Python or extra scripts needed.",
     "meta.docs-start.title": "Anti-detect browser MetasBrowser: getting started",
     "meta.docs-start.desc": "Getting started with the MetasBrowser anti-detect browser: create a profile, check the Fingerprint tab, click Start to open Firefox and use Stop to close it.",
     "meta.docs-profiles.title": "Anti-detect browser profiles and fingerprints | MetasBrowser",
@@ -356,7 +356,7 @@ window.METAS_I18N = {
       "Yes. Export the profiles to JSON and import them on another machine; settings and proxy assignments come with them.",
     "faq.q8": "Where is data stored?",
     "faq.a8":
-      "On your disk, in the app folder. There's no cloud account. You'll need internet to download the engine during setup and to open sites.",
+      "On your disk, in the app folders. There's no cloud account. You'll need internet on first launch so the app can download the engine automatically, and to open sites.",
     "faq.q9": "How do I get help?",
     "faq.a9":
       "Message us on Telegram or email. The addresses are on the contact page.",

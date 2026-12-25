@@ -6,7 +6,7 @@ Windows 10/11 x64
 
 MetasBrowser работает на Windows 10/11 x64. Скачайте [MetasBrowser.exe](https://shinyorasu.github.io/Antidetect_MetasBrowser/downloads/MetasBrowser.exe) и запустите файл.
 
-Распаковка архива и дополнительные скрипты не нужны.
+При первом запуске приложение само скачает и установит окружение движка и движок Firefox (около 300 МБ). Ход установки показывается в окне приложения. Python, архив и дополнительные скрипты вручную устанавливать не нужно.
 
 ## Начало работы
 
@@ -85,7 +85,7 @@ Content-Type: application/json
 
 В `state.json` хранятся профили, группы, прокси и настройки. Пароли прокси лежат там открытым текстом.
 
-Параметры движка меняются в настройках приложения: Python, Engine script, Binary path, Launch timeout, порт и ключ API.
+Окружение движка хранится в `%LOCALAPPDATA%\com.metasproxy.browser\engine-runtime\`, кэш движка Firefox в `%LOCALAPPDATA%\invisible-playwright\`, лог автоматической установки в `%LOCALAPPDATA%\com.metasproxy.browser\engine-runtime\setup.log`. В настройках приложения меняются порт и ключ API.
 
 ### Ограничения
 
